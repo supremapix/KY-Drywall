@@ -12,19 +12,29 @@ const questions = [
   ['Qual material devo usar na minha obra?', 'A escolha depende do ambiente, da aplicação e das especificações do projeto. Informe se o uso é interno ou externo e consulte a ficha técnica do fabricante. Dimensionamento e desempenho devem ser validados pelo responsável técnico.'],
   ['Posso retirar os materiais na loja?', 'Converse com a equipe para confirmar os itens disponíveis, a separação do pedido e as condições de retirada na loja do Cajuru.'],
   ['A KY atende outras cidades?', 'A loja fica em Curitiba. Para atendimento na Região Metropolitana, informe o endereço e consulte as condições de entrega, frete e prazo.'],
+  ['Qual a diferença entre Drywall e Steel Frame?', 'O Drywall é o sistema de paredes, forros e revestimentos internos com placas de gesso acartonado. O Steel Frame é a estrutura da construção, com perfis de aço galvanizado. A KY fornece os materiais dos dois sistemas — consulte a equipe sobre a especificação do seu projeto.'],
+  ['A KY vende só o material ou também executa a obra?', 'A KY é loja de materiais: o fornecimento é o escopo da cotação. A execução deve ser tratada como escopo separado, com o responsável técnico da obra.'],
 ];
+const faqSchema = {
+  '@type': 'FAQPage',
+  mainEntity: questions.map(([question, answer]) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
 export default function Home() {
   const [category, setCategory] = useState('Placas');
   const [openQuestion, setOpenQuestion] = useState<number | null>(0);
   const featured = PRODUCTS.filter(p => p.category === category).slice(0, 4);
   const whatsapp = `https://wa.me/${COMPANY_INFO.whatsapp}?text=${encodeURIComponent('Olá! Vim pelo site e gostaria de consultar materiais para minha obra.')}`;
   return <div className="ky-new-home">
-    <EnhancedSEO title="KY Drywall & Steel Frame | Materiais em Curitiba" description="Sua loja de materiais para Drywall, Steel Frame e construção a seco no Cajuru, Curitiba. Conheça o catálogo e consulte a equipe sobre sua obra." canonical={BASE_URL} ogImage={`${BASE_URL}/og-ky-drywall.png`} />
+    <EnhancedSEO title="KY Drywall & Steel Frame | Materiais em Curitiba" description="Sua loja de materiais para Drywall, Steel Frame e construção a seco no Cajuru, Curitiba. Conheça o catálogo e consulte a equipe sobre sua obra." canonical={BASE_URL} ogImage={`${BASE_URL}/og-ky-drywall.png`} schema={faqSchema} />
     <section className="ky-r-hero" aria-labelledby="ky-home-title">
       <div className="ky-r-hero-copy">
         <span className="ky-r-kicker"><span /> CAJURU, CURITIBA</span>
-        <h1 id="ky-home-title">Sua obra<br />começa <em>aqui.</em></h1>
-        <p className="ky-r-hero-subtitle">Drywall. Steel Frame.<br />Materiais para construir a seco.</p>
+        <h1 id="ky-home-title">Drywall e Steel Frame<br />em <em>Curitiba.</em></h1>
+        <p className="ky-r-hero-subtitle">Sua obra começa aqui.<br />Materiais para construir a seco.</p>
         <p className="ky-r-hero-description">Da estrutura ao acabamento, encontre os materiais e converse com quem está perto da sua obra.</p>
         <div className="ky-r-hero-actions"><a className="ky-r-btn" href={whatsapp} target="_blank" rel="noreferrer">Pedir uma cotação <ArrowUpRight size={20}/></a><Link className="ky-r-text-link" to="/produtos">Conhecer o catálogo <ArrowRight size={18}/></Link></div>
         <a className="ky-r-hero-phone" href="tel:+554135284232"><Phone size={17}/> {COMPANY_INFO.phone}</a>

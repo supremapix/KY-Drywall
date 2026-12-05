@@ -55,6 +55,12 @@ const LocationPage: React.FC<LocationPageProps> = ({ type, overrideSlug }) => {
     ? PRODUCTS.filter(p => ['pl1', 'pl2', 'pl3', 'pe1', 'm1', 'pa1'].includes(p.id))
     : PRODUCTS.filter(p => ['pe7', 'pe8', 'pl7', 'pa2'].includes(p.id));
 
+  const locationFaqs: [string, string][] = [
+    [`Como pedir uma cotação de ${serviceName} em ${formattedName}?`, `Envie a lista de materiais, as quantidades previstas e o endereço da obra em ${formattedName}. Preços, disponibilidade, frete e prazo são confirmados no atendimento.`],
+    [`A KY entrega ${serviceName} em ${formattedName}?`, `A loja fica no Cajuru, em Curitiba. Informe o endereço da obra em ${formattedName} para consultar disponibilidade, frete, prazo e condições de entrega.`],
+    ['Posso retirar os materiais na loja?', 'Converse com a equipe para confirmar os itens disponíveis, a separação do pedido e as condições de retirada na loja do Cajuru, na Rod. BR-277, 3641.'],
+  ];
+
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -71,6 +77,14 @@ const LocationPage: React.FC<LocationPageProps> = ({ type, overrideSlug }) => {
           "serviceUrl": `${BASE_URL}/${type === 'drywall' ? 'drywall' : 'steel-frame'}-em/${location}`,
           "servicePhone": "+554135284232"
         }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": locationFaqs.map(([question, answer]) => ({
+          "@type": "Question",
+          "name": question,
+          "acceptedAnswer": { "@type": "Answer", "text": answer }
+        }))
       },
       {
         "@type": "BreadcrumbList",
@@ -312,6 +326,17 @@ const LocationPage: React.FC<LocationPageProps> = ({ type, overrideSlug }) => {
               </Link>
             </section>
             <LocalPlanning name={formattedName} type={type} />
+            <section aria-label={`Perguntas frequentes sobre ${serviceName} em ${formattedName}`} className="border border-slate-200 rounded-sm p-6">
+              <h2 className="text-xl font-bold mb-4">Perguntas frequentes sobre {serviceName} em {formattedName}</h2>
+              <div className="space-y-5">
+                {locationFaqs.map(([q, a]) => (
+                  <div key={q}>
+                    <h3 className="font-bold text-slate-900 mb-1">{q}</h3>
+                    <p className="text-slate-600 leading-relaxed">{a}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
             {/* In-page CTA */}
             <div className="bg-slate-900 p-8 md:p-12 rounded-sm text-white relative overflow-hidden group">
               <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-10">

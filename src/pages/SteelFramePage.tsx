@@ -133,16 +133,31 @@ const SteelFramePage: React.FC = () => {
     serviceType: 'Construção com Steel Frame',
   };
 
+  const steelFrameFaqs: [string, string][] = [
+    ['O Steel Frame atende que tipo de obra?', 'O sistema atende obras residenciais e comerciais, do projeto à montagem, com perfis de aço galvanizado e planejamento por etapas. A especificação segue o projeto executivo e a orientação do responsável técnico.'],
+    ['Quais materiais a KY fornece para Steel Frame?', 'Perfis de aço galvanizado, placas, fixações e complementos para a estrutura e o fechamento. Envie a lista ou o projeto para consultar disponibilidade e condições com a equipe.'],
+    ['A KY entrega Steel Frame em Curitiba e região?', 'A loja fica no Cajuru, em Curitiba. Informe o endereço da obra para consultar disponibilidade, frete, prazo e condições de entrega na Região Metropolitana.'],
+  ];
+
+  const steelFrameFaqSchema = {
+    '@type': 'FAQPage',
+    mainEntity: steelFrameFaqs.map(([question, answer]) => ({
+      '@type': 'Question',
+      name: question,
+      acceptedAnswer: { '@type': 'Answer', text: answer },
+    })),
+  };
+
   return (
     <div className="ky-interior-page bg-white min-h-screen font-sans selection:bg-red-100 selection:text-[#D31219]">
       <EnhancedSEO
-        title="Steel Frame - Construção Inteligente | KY Drywall Curitiba"
+        title="Steel Frame em Curitiba — Construção Inteligente | KY Drywall & Steel Frame"
         description="Sistema construtivo Steel Frame: planejamento, materiais e etapas de montagem conforme projeto. Assessoria técnica especializada da KY Drywall em Curitiba e região."
         keywords="steel frame curitiba, construcao steel frame, construcao a seco, estrutura metalica, steel frame parana, casa steel frame, KY Drywall"
         canonical={`${BASE_URL}/steel-frame`}
         ogType="website"
         ogImage={STEEL_FRAME_IMAGES.hero}
-        schema={steelFrameSchema}
+        schema={[steelFrameSchema, steelFrameFaqSchema]}
       />
 
       {/* Hero Section - Light & Engineering Focused */}
@@ -158,7 +173,7 @@ const SteelFramePage: React.FC = () => {
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-slate-900 tracking-tight leading-[1.05] mb-8">
-                Construção Inteligente em <span className="text-[#D31219]">Steel Frame</span>
+                Construção em <span className="text-[#D31219]">Steel Frame</span><br />em Curitiba
               </h1>
 
               <p className="text-lg sm:text-xl text-slate-600 leading-relaxed max-w-2xl mb-10 mx-auto lg:mx-0">
@@ -534,6 +549,24 @@ const SteelFramePage: React.FC = () => {
             >
               Visitar Nossa Loja
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Perguntas frequentes */}
+      <section className="py-24 bg-white border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <div className="text-xs font-sans font-bold text-slate-400 uppercase tracking-wide mb-2">Dúvidas frequentes</div>
+            <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight mb-10">Perguntas frequentes sobre Steel Frame</h2>
+            <div className="divide-y divide-slate-200 border-y border-slate-200">
+              {steelFrameFaqs.map(([q, a]) => (
+                <div key={q} className="py-6">
+                  <h3 className="text-lg font-bold text-slate-900 mb-2">{q}</h3>
+                  <p className="text-slate-600 leading-relaxed">{a}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

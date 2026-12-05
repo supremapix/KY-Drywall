@@ -2,6 +2,14 @@ import { createServer } from 'vite';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { getRoutes } from '../seo/routes.mjs';
+// lastmod real: só rotas com conteúdo editado (05/12/2026) e páginas do template de localidades alterado hoje.
+const LASTMOD = {
+  '/': '2026-12-05',
+  '/steel-frame': '2026-12-05',
+  '/servicos': '2026-12-05',
+};
+const lastmodFor = route => LASTMOD[route]
+  || ((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) ? '2026-12-05' : undefined);
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', optimizeDeps: { noDiscovery: true, include: [] }, ssr: { noExternal: ['react-router-dom', 'react-router'], resolve: { conditions: ['module-sync', 'module', 'import'] } } });
 try {
   const app = await server.ssrLoadModule('/src/seo/render.tsx');
@@ -35,7 +43,7 @@ try {
   }
   const indexable = routes;
   await writeFile('src/seo/indexable-routes.json', JSON.stringify(indexable, null, 2) + '\n');
-  const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + [...new Set(indexable)].map(route => `  <url><loc>${BASE_URL}${route}</loc></url>`).join('\n') + '\n</urlset>\n';
+  const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + [...new Set(indexable)].map(route => { const lm = lastmodFor(route); return `  <url><loc>${BASE_URL}${route}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ''}</url>`; }).join('\n') + '\n</urlset>\n';
   await writeFile('dist/sitemap.xml', sitemap);
   
   const redirects = Object.entries(aliases).map(([from, to]) => `${from} ${to} 301`).join('\n');

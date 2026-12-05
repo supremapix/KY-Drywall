@@ -85,7 +85,7 @@ const ServicesPage: React.FC = () => {
               <span className="text-slate-950 font-bold">01 — SISTEMAS TÉCNICOS</span>
             </div>
             <h1 className="ky-title-mark text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05] text-slate-950 mb-10">
-              {serviceId ? currentService?.title : "Sistemas de Construção"}
+              {serviceId ? currentService?.title : "Sistemas de Construção a Seco em Curitiba"}
             </h1>
             <p className="text-slate-600 text-lg sm:text-2xl leading-relaxed max-w-2xl font-medium">
               Especificação rigorosa e fornecimento de materiais para construção a seco ABNT para obras de alto padrão em Curitiba.
