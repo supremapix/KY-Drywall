@@ -263,6 +263,7 @@ export const FloatingActions: React.FC = () => {
           </button>
         )}
 
+        {!isWhatsAppOpen && <a href="https://wa.me/5541996646761?text=Ol%C3%A1!%20Vi%20o%20an%C3%BAncio%20da%20Engeum%20Engenharia%20pela%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Engeum Engenharia" title="WhatsApp da Engeum Engenharia" className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border-2 border-emerald-700 bg-white text-sm font-bold text-emerald-800 shadow-md">2</a>}
         {/* WhatsApp Agents Menu */}
         {isWhatsAppOpen && (
           <div ref={contactRef} role="dialog" aria-label="Contatos da KY" id="ky-whatsapp-contacts" className="ky-whatsapp-panel w-72 max-w-[calc(100vw-2rem)] overflow-y-auto sm:w-80 bg-white rounded-3xl border-2 border-slate-900 shadow-2xl">
