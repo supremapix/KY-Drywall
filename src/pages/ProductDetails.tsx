@@ -93,23 +93,35 @@ const ProductDetails: React.FC = () => {
 
   if (!product) return <NotFound />;
 
+  const productDescription = `${product.description} Disponível na KY Drywall em Curitiba — Rod. BR-277, 3641, Cajuru. Consulte ficha técnica, estoque e entrega.`;
+  const productSchema = {
+    '@type': 'Product',
+    name: product.name,
+    description: productDescription,
+    image: new URL(product.image, BASE_URL).href,
+    url: `${BASE_URL}/produto/${product.id}`
+  };
+  // FAQ visível e schema FAQPage usam a mesma lista (product.faq) — sem divergência.
+  const productFaqSchema = product.faq && product.faq.length > 0 ? {
+    '@type': 'FAQPage',
+    mainEntity: product.faq.map(item => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  } : undefined;
+
   const whatsappUrl = `https://wa.me/5541996457421?text=${encodeURIComponent(`Olá, gostaria de um orçamento para o produto: ${product.name}`)}`;
 
   return (
     <div className="ky-interior-page ky-section-white pt-10 md:pt-16 pb-16">
       <EnhancedSEO
-        title={`${product.name} | Catálogo KY Drywall`}
-        description={product.description}
+        title={`${product.name} em Curitiba | Catálogo KY Drywall`}
+        description={productDescription}
         canonical={`${BASE_URL}/produto/${product.id}`}
         ogImage={product.image}
         ogType="product"
-        schema={{
-          '@type': 'Product',
-          name: product.name,
-          description: product.description,
-          image: new URL(product.image, BASE_URL).href,
-          url: `${BASE_URL}/produto/${product.id}`
-        }}
+        schema={productFaqSchema ? [productSchema, productFaqSchema] : productSchema}
       />
 
       {imageOpen && <div className="fixed inset-0 z-[150] bg-black/80 p-4 flex items-center justify-center" onClick={() => setImageOpen(false)}>
@@ -174,7 +186,7 @@ const ProductDetails: React.FC = () => {
                 {product.category}
               </div>
               <h1 className="ky-title-mark text-3xl sm:text-5xl font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-                {product.name}
+                {product.name} em Curitiba
               </h1>
 
               <p className="text-xs text-slate-500 mb-6">Referência de catálogo. Confirme a ficha técnica, disponibilidade e preço antes da compra.</p>

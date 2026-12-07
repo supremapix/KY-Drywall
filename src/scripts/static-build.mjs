@@ -2,13 +2,14 @@ import { createServer } from 'vite';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { getRoutes } from '../seo/routes.mjs';
-// lastmod real: só rotas com conteúdo editado (05/12/2026 e 06/12/2026) e páginas dos templates de localidades alterados nesses dias.
+// lastmod real: só rotas com conteúdo editado (05/12/2026, 06/12/2026 e 07/12/2026) e páginas dos templates de localidades alterados nesses dias.
 const LASTMOD = {
   '/': '2026-12-05',
   '/steel-frame': '2026-12-05',
   '/servicos': '2026-12-05',
 };
 const lastmodFor = route => LASTMOD[route]
+  || (route.startsWith('/produto/') ? '2026-12-07' : undefined)
   || (route.startsWith('/regiao-metropolitana') ? '2026-12-06' : undefined)
   || ((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) ? '2026-12-05' : undefined);
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', optimizeDeps: { noDiscovery: true, include: [] }, ssr: { noExternal: ['react-router-dom', 'react-router'], resolve: { conditions: ['module-sync', 'module', 'import'] } } });
