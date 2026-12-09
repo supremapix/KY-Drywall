@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { SERVICES, getRandomCTA, BASE_URL } from '../constants';
@@ -64,16 +63,23 @@ const ServicesPage: React.FC = () => {
 
   if (serviceId && !currentService) return <NotFound />;
 
+  const serviceFaqs = [
+    { q: `Onde comprar materiais para ${(currentService?.title || 'construção a seco').toLowerCase()} em Curitiba?`, a: 'Na KY Drywall & Steel Frame, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Ligue (41) 3528-4232 ou chame no WhatsApp para cotar a lista do seu projeto.' },
+    { q: 'A KY atende bairros de Curitiba e cidades da Região Metropolitana?', a: 'Sim. Informe o bairro ou a cidade da obra para a equipe confirmar disponibilidade, retirada na loja no Cajuru e opções de entrega.' },
+    { q: 'A KY vende só materiais ou também executa a obra?', a: 'A KY é loja de materiais para construção a seco. O fornecimento de materiais e a execução devem ser tratados como escopos separados; para consultar obra, use o botão da Engeum nesta página.' },
+  ];
+  const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: serviceFaqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+
   return (
     <div className="ky-interior-page bg-white">
       <EnhancedSEO
         title={serviceId ? `${currentService?.title} em Curitiba` : "Serviços de construção a seco em Curitiba"}
-        description={`${currentService?.description} Assessoria técnica especializada da KY Drywall. Soluções em construção a seco. Atendimento em Curitiba e Região Metropolitana.`}
+        description={`${currentService?.description} KY Drywall no Cajuru, Curitiba — (41) 3528-4232. Atendimento em Curitiba e Região Metropolitana.`}
         keywords={`${serviceId}, serviços ${serviceId} curitiba, ${currentService?.title}, construção a seco, steel frame curitiba, drywall curitiba, telhado shingle, materiais para construção a seco`}
         canonical={serviceId ? `${BASE_URL}/servicos/${serviceId}` : `${BASE_URL}/servicos`}
         ogType="website"
         ogImage={currentService?.image}
-        schema={serviceSchema}
+        schema={[serviceSchema, faqSchema]}
       />
       {/* Hero Section - Industrial Showroom */}
       <section className="ky-interior-hero relative py-14 md:py-20 ky-section-white overflow-hidden border-b border-slate-200">
@@ -85,7 +91,7 @@ const ServicesPage: React.FC = () => {
               <span className="text-slate-950 font-bold">01 — SISTEMAS TÉCNICOS</span>
             </div>
             <h1 className="ky-title-mark text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05] text-slate-950 mb-10">
-              {serviceId ? currentService?.title : "Sistemas de Construção a Seco em Curitiba"}
+              {serviceId ? `${currentService?.title} em Curitiba` : "Sistemas de Construção a Seco em Curitiba"}
             </h1>
             <p className="text-slate-600 text-lg sm:text-2xl leading-relaxed max-w-2xl font-medium">
               Especificação rigorosa e fornecimento de materiais para construção a seco ABNT para obras de alto padrão em Curitiba.
@@ -254,6 +260,21 @@ const ServicesPage: React.FC = () => {
                   </div>
                 </div>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Perguntas frequentes */}
+      <section className="py-14 md:py-20 ky-section-white border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+          <h2 className="ky-title-mark text-3xl sm:text-4xl font-bold text-slate-950 tracking-tight mb-10">Perguntas frequentes</h2>
+          <div className="grid grid-cols-1 gap-6 max-w-4xl">
+            {serviceFaqs.map(f => (
+              <div key={f.q} className="p-6 rounded-sm bg-white border border-slate-200 shadow-sm">
+                <h3 className="text-lg font-bold text-slate-900 mb-3">{f.q}</h3>
+                <p className="text-slate-600 text-base leading-relaxed">{f.a}</p>
+              </div>
             ))}
           </div>
         </div>

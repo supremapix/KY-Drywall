@@ -2,13 +2,15 @@ import { createServer } from 'vite';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { getRoutes } from '../seo/routes.mjs';
-// lastmod real: só rotas com conteúdo editado (05/12/2026, 06/12/2026, 07/12/2026 e 08/12/2026) e páginas dos templates de localidades alterados nesses dias.
+// lastmod real: só rotas com conteúdo editado (05/12/2026 a 09/12/2026) e páginas dos templates alterados nesses dias.
 const LASTMOD = {
   '/': '2026-12-05',
   '/steel-frame': '2026-12-05',
-  '/servicos': '2026-12-05',
+  '/servicos': '2026-12-09',
 };
 const lastmodFor = route => LASTMOD[route]
+  || ((route === '/blog' || route.startsWith('/blog/')) ? '2026-12-09' : undefined)
+  || ((['/servicos/steel-frame','/servicos/shingle','/servicos/pvc-modular'].includes(route)) ? '2026-12-09' : undefined)
   || ((route.startsWith('/servicos/')) ? '2026-12-08' : undefined)
   || (route.startsWith('/produto/') ? '2026-12-07' : undefined)
   || (route.startsWith('/regiao-metropolitana') ? '2026-12-06' : undefined)

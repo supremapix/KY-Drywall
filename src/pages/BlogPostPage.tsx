@@ -383,12 +383,12 @@ const BlogPostPage: React.FC = () => {
     <div className="ky-interior-page bg-white min-h-screen">
       <EnhancedSEO
         title={`${post.title} | KY Drywall & Steel Frame`}
-        description={post.excerpt}
+        description={`${post.excerpt} KY Drywall no Cajuru, Curitiba — (41) 3528-4232.`}
         keywords={`${post.tag}, drywall curitiba, steel frame curitiba, construcao a seco, custos m2 steel frame, fornecedor drywall`}
         canonical={`${BASE_URL}/blog/${post.id}`}
         ogType="article"
         ogImage={post.img}
-        schema={blogPostSchema}
+        schema={content?.faq && content.faq.length > 0 ? [blogPostSchema, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: content.faq.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }] : blogPostSchema}
       />
 
       {/* Hero Header - Industrial Showroom */}

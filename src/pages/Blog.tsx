@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { NEIGHBORHOODS, CITIES_RMC, BLOG_POSTS, normalizeLocationName, BASE_URL, COMPANY_INFO } from '../constants';
@@ -167,7 +166,7 @@ const Blog: React.FC = () => {
   return (
     <div className="ky-interior-page bg-white min-h-screen">
       <EnhancedSEO
-        title="Blog & Localidades - Guia Regional"
+        title="Blog de Drywall e Steel Frame em Curitiba — Guia Regional"
         description="Blog com notícias, tendências e guias técnicos sobre construção a seco. Guia regional completo de Drywall e Steel Frame para todos os bairros de Curitiba e cidades da RMC."
         keywords="blog drywall, notícias steel frame, guia regional curitiba, drywall por bairro, steel frame rmc, tendências construção 2025, bairros curitiba, cidades rmc, isolamento térmico, clima curitiba"
         canonical={`${BASE_URL}/blog`}
@@ -184,7 +183,7 @@ const Blog: React.FC = () => {
               <span>01 — CONHECIMENTO TÉCNICO</span>
             </div>
             <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05] mb-10 text-slate-950">
-              Blog & <span className="text-[#D31219]">Guia</span> Regional
+              Blog de Drywall e <span className="text-[#D31219]">Steel Frame</span> em Curitiba
             </h1>
             <p className="text-slate-600 text-lg sm:text-2xl leading-relaxed max-w-2xl font-medium">
               Artigos técnicos sobre montagem, normas da ABNT e diretrizes de atendimento para Curitiba e todos os municípios da RMC.
