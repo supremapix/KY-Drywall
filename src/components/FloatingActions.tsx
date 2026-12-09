@@ -6,7 +6,6 @@ import {
   Check, 
   Copy, 
   Phone, 
-  PhoneCall,
   MessageCircle, 
   ChevronUp, 
   ChevronRight,
@@ -313,14 +312,15 @@ export const FloatingActions: React.FC = () => {
 
         {/* Quick Contact Buttons */}
         <div className="flex items-center gap-2">
-          {/* Call Button */}
+          {/* Partner WhatsApp */}
           <a
-            href="tel:+554135284232"
+            href="https://wa.me/5541996646761?text=Ol%C3%A1!%20Encontrei%20a%20Engeum%20pelo%20an%C3%BAncio%20da%20Suprema%20e%20gostaria%20de%20um%20or%C3%A7amento."
+            target="_blank" rel="noopener noreferrer"
             className="h-12 sm:h-14 px-6 bg-white border-2 border-slate-900 rounded-full flex items-center gap-3 shadow-xl hover:bg-slate-50 transition-all active:scale-95 group"
-            title="Ligar para a loja" aria-label="Ligar agora para a KY"
+            title="WhatsApp para orçamentos" aria-label="Abrir WhatsApp para solicitar orçamento"
           >
-            <PhoneCall size={20} className="text-[#D31219] group-hover:animate-bounce" />
-            <span className="hidden sm:inline-block text-[10px] font-black uppercase tracking-[0.2em] text-slate-900">Ligar Agora</span>
+            <MessageCircle size={20} className="text-[#D31219] group-hover:animate-bounce" aria-hidden="true" />
+            <span className="hidden sm:inline-block text-[10px] font-black uppercase tracking-[0.2em] text-slate-900">WhatsApp Orçamentos</span>
           </a>
 
           {/* WhatsApp Primary */}
