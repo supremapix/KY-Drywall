@@ -54,6 +54,13 @@ const About: React.FC = () => {
     slogan: 'Materiais para construção a seco'
   };
 
+  const faqs = [
+    { q: 'Onde fica a KY Drywall em Curitiba?', a: 'A loja fica na Rod. BR-277, 3641, no Cajuru, em Curitiba/PR, CEP 81480-270. Telefone: (41) 3528-4232. Os bairros e cidades citados no site são áreas atendidas, não filiais.' },
+    { q: 'Quais materiais a KY Drywall vende?', a: 'Materiais para construção a seco: placas e perfis para drywall, perfis para steel frame, telhas shingle, isolamento termoacústico e acessórios. Envie a lista do seu projeto para cotação.' },
+    { q: 'A KY atende bairros de Curitiba e cidades da Região Metropolitana?', a: 'Sim. Informe o bairro ou a cidade da obra para a equipe confirmar disponibilidade, retirada na loja no Cajuru e opções de entrega.' },
+  ];
+  const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+
   const [cta, setCta] = useState('');
 
   useEffect(() => {
@@ -63,19 +70,19 @@ const About: React.FC = () => {
   return (
     <div className="ky-interior-page bg-white">
       <EnhancedSEO
-        title="A Empresa - KY Drywall & Steel Frame"
-        description="Conheça a KY Drywall, distribuidora de materiais para construção a seco de Curitiba. Especialistas em Steel Frame, Drywall, Telhado Shingle e Isolamento Acústico. Assessoria técnica especializada."
+        title="KY Drywall em Curitiba — Materiais para Drywall e Steel Frame"
+        description="Conheça a KY Drywall, distribuidora de materiais para construção a seco em Curitiba: drywall, steel frame, telha shingle e isolamento. Rod. BR-277, 3641, no Cajuru — (41) 3528-4232."
         keywords="sobre ky drywall, empresa drywall curitiba, distribuidora steel frame, história ky drywall, distribuidora curitiba, materiais construção seco, barbieri curitiba"
         canonical={`${BASE_URL}/empresa`}
         ogType="website"
-        schema={organizationSchema}
+        schema={[organizationSchema, faqSchema]}
       />
       <section className="ky-interior-hero py-14 md:py-20 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div>
             <span className="ky-r-kicker">CONHEÇA A KY</span>
             <h1 className="text-4xl sm:text-6xl font-bold tracking-tight mb-6 leading-[1.05]">
-              Materiais para construir.<br/><span className="text-[#D31219]">Gente para orientar.</span>
+              Materiais de drywall e steel frame em Curitiba.<br/><span className="text-[#D31219]">Gente para orientar.</span>
             </h1>
             <p className="text-lg text-slate-600 leading-relaxed max-w-2xl">
               KY Drywall &amp; Steel Frame. Fornecimento de insumos para construção a seco e isolamento termoacústico em Curitiba e RMC.
@@ -201,6 +208,21 @@ const About: React.FC = () => {
                 </div>
                 <h3 className="text-xl font-bold text-slate-950 mb-4 tracking-tight">{item.title}</h3>
                 <p className="text-slate-600 text-base leading-relaxed font-medium">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Perguntas frequentes */}
+      <section className="py-14 md:py-20 ky-section-white border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+          <h2 className="ky-title-mark text-3xl sm:text-4xl font-bold text-slate-950 tracking-tight mb-10">Perguntas frequentes</h2>
+          <div className="grid grid-cols-1 gap-6 max-w-4xl">
+            {faqs.map(f => (
+              <div key={f.q} className="p-6 rounded-sm bg-white border border-slate-200 shadow-sm">
+                <h3 className="text-lg font-bold text-slate-900 mb-3">{f.q}</h3>
+                <p className="text-slate-600 text-base leading-relaxed">{f.a}</p>
               </div>
             ))}
           </div>

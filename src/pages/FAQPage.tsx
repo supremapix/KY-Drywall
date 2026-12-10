@@ -641,10 +641,11 @@ const FAQPage: React.FC = () => {
   return (
     <div className="ky-interior-page bg-white min-h-screen">
       <EnhancedSEO
-        title="Dúvidas Frequentes - FAQ KY Drywall Curitiba"
-        description="Encontre respostas técnicas sobre Drywall, Steel Frame e Telhado Shingle. Guia completo para obras em Curitiba e Região Metropolitana."
+        title="Dúvidas sobre Drywall e Steel Frame em Curitiba — FAQ KY Drywall"
+        description="Respostas técnicas sobre drywall, steel frame e telhado shingle para obras em Curitiba e Região Metropolitana. KY Drywall no Cajuru — (41) 3528-4232."
         canonical={`${BASE_URL}/faq`}
         ogType="website"
+        schema={{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ_DATA.flatMap(section => section.questions).map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }}
       />
 
       {/* Hero Section - Industrial Showroom */}
@@ -657,7 +658,7 @@ const FAQPage: React.FC = () => {
               <span>01 — BASE DE CONHECIMENTO (FAQ)</span>
             </div>
             <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05] mb-10 text-slate-950">
-              Dúvidas <span className="text-[#D31219]">Técnicas</span> Frequentes
+              Dúvidas sobre <span className="text-[#D31219]">Drywall e Steel Frame</span> em Curitiba
             </h1>
             <p className="text-slate-600 text-lg sm:text-2xl leading-relaxed max-w-2xl font-medium mb-12">
               Consulte especificações técnicas sobre placas, isolamento acústico e normas ABNT para obras em Curitiba.

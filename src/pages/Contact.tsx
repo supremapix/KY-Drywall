@@ -47,6 +47,13 @@ const Contact: React.FC = () => {
     }
   };
 
+  const faqs = [
+    { q: 'Como pedir orçamento de materiais de drywall ou steel frame em Curitiba?', a: 'Envie sua lista de materiais pelo formulário ou pelo WhatsApp da equipe, informando itens, quantidades e o bairro ou cidade da obra. Telefone da loja: (41) 3528-4232.' },
+    { q: 'Onde fica a loja da KY Drywall?', a: 'Na Rod. BR-277, 3641, no Cajuru, em Curitiba/PR, CEP 81480-270. Os bairros e cidades citados no site são áreas atendidas, não filiais.' },
+    { q: 'A KY atende bairros de Curitiba e cidades da Região Metropolitana?', a: 'Sim. Informe o bairro ou a cidade da obra para a equipe confirmar disponibilidade, retirada na loja no Cajuru e opções de entrega.' },
+  ];
+  const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+
   const [searchParams] = useSearchParams();
   const [quoteItems, setQuoteItems] = useState<QuoteItem[]>([]);
   const [cta1, setCta1] = useState('');
@@ -106,12 +113,12 @@ const Contact: React.FC = () => {
   return (
     <div className="ky-interior-page bg-white min-h-screen">
       <EnhancedSEO
-        title="Contato e Orçamento Técnico - KY Drywall Curitiba"
-        description="Fale diretamente com os consultores da KY Drywall para cotações técnicas e pedidos. Atendimento rápido para obras em Curitiba e Região Metropolitana."
+        title="Contato KY Drywall em Curitiba — Orçamento de Drywall e Steel Frame"
+        description="Peça orçamento de materiais de drywall e steel frame em Curitiba e Região Metropolitana. KY Drywall na Rod. BR-277, 3641, no Cajuru — (41) 3528-4232."
         keywords="contato ky drywall, orçamento drywall curitiba, telefone ky drywall, whatsapp drywall, orçamento steel frame, falar com especialista, carlos ky drywall, lucilene ky drywall"
         canonical={`${BASE_URL}/contato`}
         ogType="website"
-        schema={contactPageSchema}
+        schema={[contactPageSchema, faqSchema]}
       />
 
       {/* Hero Section - Industrial Showroom */}
@@ -123,7 +130,7 @@ const Contact: React.FC = () => {
               <span>01 — ATENDIMENTO DIRETO</span>
             </div>
             <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05] mb-10 text-slate-950">
-              Cotação e <span className="text-[#D31219]">Suporte</span> Técnico
+              Contato e cotação de <span className="text-[#D31219]">drywall e steel frame</span> em Curitiba
             </h1>
             <p className="text-slate-600 text-lg sm:text-2xl leading-relaxed max-w-2xl font-medium">
               Converse com a equipe em Curitiba sobre sua lista de materiais. Quantidades e especificações devem ser conferidas com o projeto e o responsável técnico.
@@ -339,6 +346,19 @@ const Contact: React.FC = () => {
               </div>
             </a>
           </div>
+
+          {/* Perguntas frequentes */}
+          <section className="mt-16">
+            <h2 className="ky-title-mark text-3xl sm:text-4xl font-bold text-slate-950 tracking-tight mb-10">Perguntas frequentes</h2>
+            <div className="grid grid-cols-1 gap-6">
+              {faqs.map(f => (
+                <div key={f.q} className="p-6 rounded-sm bg-white border border-slate-200 shadow-sm">
+                  <h3 className="text-lg font-bold text-slate-900 mb-3">{f.q}</h3>
+                  <p className="text-slate-600 text-base leading-relaxed">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
         </div>
       </div>
     </div>
