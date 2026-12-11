@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { MapPin, CheckCircle2, ShieldCheck, Zap, HardHat, Recycle, Timer, ChevronRight, MessageCircle, ArrowLeft, Phone, Package, Clock, Truck, Star, Home, Building2, ExternalLink } from 'lucide-react';
-import { BASE_URL, SERVICES, NEIGHBORHOODS, CITIES_RMC, getRandomCTA, PRODUCTS, COMPANY_INFO, SITE_ASSETS, normalizeLocationName, REDIRECTIONS } from '../constants';
+import { BASE_URL, SERVICES, NEIGHBORHOODS, CITIES_RMC, EXPANSION_LOCATIONS, getRandomCTA, PRODUCTS, COMPANY_INFO, SITE_ASSETS, normalizeLocationName, REDIRECTIONS } from '../constants';
 import EnhancedSEO from '../components/EnhancedSEO';
 import NotFound from './NotFound';
 import ProductCard from '../components/ProductCard';
@@ -22,16 +22,19 @@ const LocationPage: React.FC<LocationPageProps> = ({ type, overrideSlug }) => {
   const [cta1, setCta1] = useState('');
   const [cta2, setCta2] = useState('');
 
+  const expansion = EXPANSION_LOCATIONS.find(l => l.slug === location);
   const allLocations = [...NEIGHBORHOODS, ...CITIES_RMC];
+  const placeLabel = expansion ? expansion.place : `em ${location ? (allLocations.find(loc => normalizeLocationName(loc) === location) || location) : ''}`;
 
   const formattedName = React.useMemo(() => {
     if (!location) return 'Localização';
 
+    if (expansion) return expansion.name;
     const matchedLocation = allLocations.find(loc => normalizeLocationName(loc) === location);
     if (matchedLocation) return matchedLocation;
 
     return location.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
-  }, [location]);
+  }, [location, expansion]);
 
   const serviceName = type === 'drywall' ? 'Drywall' : 'Steel Frame';
 
@@ -56,8 +59,8 @@ const LocationPage: React.FC<LocationPageProps> = ({ type, overrideSlug }) => {
     : PRODUCTS.filter(p => ['pe7', 'pe8', 'pl7', 'pa2'].includes(p.id));
 
   const locationFaqs: [string, string][] = [
-    [`Como pedir uma cotação de ${serviceName} em ${formattedName}?`, `Envie a lista de materiais, as quantidades previstas e o endereço da obra em ${formattedName}. Preços, disponibilidade, frete e prazo são confirmados no atendimento.`],
-    [`A KY entrega ${serviceName} em ${formattedName}?`, `A loja fica no Cajuru, em Curitiba. Informe o endereço da obra em ${formattedName} para consultar disponibilidade, frete, prazo e condições de entrega.`],
+    [`Como pedir uma cotação de ${serviceName} ${placeLabel}?`, `Envie a lista de materiais, as quantidades previstas e o endereço da obra ${placeLabel}. Preços, disponibilidade, frete e prazo são confirmados no atendimento pelo (41) 3528-4232.`],
+    [`A KY entrega materiais de ${serviceName} ${placeLabel}?`, `A loja fica na Rod. BR-277, 3641, no Cajuru, em Curitiba. Informe o endereço da obra ${placeLabel} para consultar disponibilidade, frete, prazo e condições de entrega ou retirada.`],
     ['Posso retirar os materiais na loja?', 'Converse com a equipe para confirmar os itens disponíveis, a separação do pedido e as condições de retirada na loja do Cajuru, na Rod. BR-277, 3641.'],
   ];
 
@@ -106,11 +109,11 @@ const LocationPage: React.FC<LocationPageProps> = ({ type, overrideSlug }) => {
     ]
   };
 
-  const pageTitle = `${serviceName} em ${formattedName} | KY Drywall`;
-  const pageDescription = `${serviceName} para ${formattedName}: materiais e atendimento da KY Drywall & Steel Frame. Loja física na Rod. BR-277, 3641 - Cajuru, Curitiba. Solicite orçamento: (41) 3528-4232.`;
+  const pageTitle = expansion ? `${serviceName} ${placeLabel} | KY Drywall` : `${serviceName} em ${formattedName} | KY Drywall`;
+  const pageDescription = `${serviceName} ${placeLabel}: materiais e atendimento da KY Drywall & Steel Frame. Loja física na Rod. BR-277, 3641 - Cajuru, Curitiba. Solicite orçamento: (41) 3528-4232.`;
   const pageKeywords = `${serviceName.toLowerCase()} ${formattedName.toLowerCase()}, ${serviceName.toLowerCase()} curitiba, materiais ${serviceName.toLowerCase()}, instalação ${serviceName.toLowerCase()}, orçamento ${serviceName.toLowerCase()}, ${type} ${formattedName.toLowerCase()}, construção a seco ${formattedName.toLowerCase()}`;
 
-  if (!location || !allLocations.some(loc => normalizeLocationName(loc) === location)) {
+  if (!location || (!expansion && !allLocations.some(loc => normalizeLocationName(loc) === location))) {
     return <NotFound />;
   }
 
@@ -326,6 +329,13 @@ const LocationPage: React.FC<LocationPageProps> = ({ type, overrideSlug }) => {
               </Link>
             </section>
             <LocalPlanning name={formattedName} type={type} />
+            {expansion && (
+            <section aria-label={`${serviceName} ${placeLabel}: contexto local`} className="border border-slate-200 rounded-sm p-6">
+              <h2 className="text-xl font-bold mb-3">{serviceName} {placeLabel}</h2>
+              <p className="text-slate-600 leading-relaxed mb-3">{expansion.context}</p>
+              <p className="text-slate-600 leading-relaxed">Para obras {placeLabel}, a KY Drywall cota materiais para {expansion.focus}. Envie medidas, lista do projeto e o endereço da obra para consultar disponibilidade, retirada na loja do Cajuru ou entrega: <a className="underline font-bold text-red-700" href="tel:+554135284232">(41) 3528-4232</a>.</p>
+            </section>
+            )}
             <section aria-label={`Perguntas frequentes sobre ${serviceName} em ${formattedName}`} className="border border-slate-200 rounded-sm p-6">
               <h2 className="text-xl font-bold mb-4">Perguntas frequentes sobre {serviceName} em {formattedName}</h2>
               <div className="space-y-5">

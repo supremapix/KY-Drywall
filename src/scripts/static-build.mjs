@@ -2,7 +2,8 @@ import { createServer } from 'vite';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { getRoutes } from '../seo/routes.mjs';
-// lastmod real: só rotas com conteúdo editado (05/12/2026 a 10/12/2026) e páginas dos templates alterados nesses dias.
+// lastmod real: só rotas com conteúdo editado (05/12/2026 a 11/12/2026) e páginas dos templates alterados nesses dias.
+const EXPANSION_SLUGS = ['ecoville','carmo','centenario','vila-oficinas','sao-miguel','caximba','afonso-pena-sao-jose-dos-pinhais','guatupe-sao-jose-dos-pinhais','sao-marcos-sao-jose-dos-pinhais','parque-da-fonte-sao-jose-dos-pinhais','guaraituba-colombo','maracana-colombo','alto-maracana-colombo','weissopolis-pinhais','vargem-grande-pinhais','guarituba-piraquara','nacoes-fazenda-rio-grande','eucaliptos-fazenda-rio-grande','lapa','mandirituba','contenda','balsa-nova','tijucas-do-sul','quitandinha'];
 const LASTMOD = {
   '/': '2026-12-05',
   '/steel-frame': '2026-12-05',
@@ -10,8 +11,13 @@ const LASTMOD = {
   '/empresa': '2026-12-10',
   '/contato': '2026-12-10',
   '/faq': '2026-12-10',
+  '/produtos': '2026-12-11',
+  '/blog': '2026-12-11',
+  '/blog/b11': '2026-12-11',
+  '/blog/b12': '2026-12-11',
 };
 const lastmodFor = route => LASTMOD[route]
+  || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS.includes(route.split('/')[2])) ? '2026-12-11' : undefined)
   || ((route === '/blog' || route.startsWith('/blog/')) ? '2026-12-09' : undefined)
   || ((['/servicos/steel-frame','/servicos/shingle','/servicos/pvc-modular'].includes(route)) ? '2026-12-09' : undefined)
   || ((route.startsWith('/servicos/')) ? '2026-12-08' : undefined)

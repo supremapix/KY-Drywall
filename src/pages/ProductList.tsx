@@ -86,8 +86,8 @@ const ProductList: React.FC = () => {
   return (
     <div className="ky-interior-page bg-[#f8fafc] min-h-screen pb-20">
       <EnhancedSEO
-        title="Catálogo de Materiais Drywall e Steel Frame | KY Drywall"
-        description="Confira nosso catálogo completo: placas, perfis Barbieri, massas Holdflex e isolamentos Isover. Consulte disponibilidade, preços e entrega com a equipe em Curitiba."
+        title="Materiais para Drywall e Steel Frame em Curitiba | KY Drywall"
+        description="Materiais para drywall e steel frame em Curitiba: placas, perfis Barbieri, massas Holdflex e isolamentos Isover na KY Drywall, Rod. BR-277, 3641, no Cajuru. Consulte disponibilidade e entrega: (41) 3528-4232."
         keywords="produtos drywall curitiba, catálogo steel frame, placas drywall, perfis metálicos, massa holdflex, perfis barbieri, lã de pet, parafusos drywall, materiais construção seco"
         canonical={`${BASE_URL}/produtos`}
         ogType="website"
@@ -105,7 +105,7 @@ const ProductList: React.FC = () => {
               <span>01 — CATÁLOGO TÉCNICO</span>
             </div>
             <h1 className="ky-title-mark text-5xl sm:text-7xl font-black tracking-tight leading-[1.05] mb-10 text-slate-950">
-              {selectedCategory === 'Todos' ? 'Materiais e Insumos' : selectedCategory}
+              {selectedCategory === 'Todos' ? 'Materiais para Drywall e Steel Frame em Curitiba' : selectedCategory}
             </h1>
             <p className="text-slate-600 text-lg sm:text-2xl leading-relaxed max-w-2xl font-medium mb-12">
               Consulte referências de marcas como Barbieri, Holdflex e Isover. Confirme a documentação e a compatibilidade de cada item com seu projeto.

@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b11": {
+    "highlights": [
+      "A lista completa vai além da chapa: perfis, fixadores, massas, fitas e isolamento fazem parte do sistema.",
+      "Informe aplicação, medidas e endereço da obra para a cotação sair comparável.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "O que entra em uma parede de drywall", "content": "Uma parede de drywall combina chapas de gesso acartonado (ST para áreas secas, RU para ambientes sujeitos à umidade e RF quando o projeto exige maior resistência ao fogo), guias e montantes metálicos, parafusos, banda acústica, lã isolante quando especificada, fita e massa para tratamento das juntas. Comprar só a chapa e esquecer os complementos é o erro mais comum de quem monta a lista pela primeira vez em Curitiba." },
+      { "title": "Forro, steel frame e cobertura pedem listas diferentes", "content": "O forro suspenso usa tirantes, perfis F530, tabicas e chapas; o steel frame estrutural trabalha com perfis de aço galvanizado dimensionados em projeto, fechamentos e contraventamentos; a cobertura shingle soma base, subcobertura e arremates. Cada sistema tem componentes próprios: por isso a KY pede a lista do projeto ou as medidas do ambiente antes de cotar, para não misturar itens de sistemas diferentes." },
+      { "title": "Como montar a lista para cotar sem retrabalho", "content": "Anote o tipo de ambiente (quarto, banheiro, loja, escritório), as medidas das paredes ou do forro, a altura do pé-direito, aberturas de portas e janelas e se há exigência de isolamento acústico ou térmico. Se houver projeto ou lista do responsável técnico, envie o documento: a loja confere códigos, dimensões e quantidades e confirma o que está disponível, sem substituir as decisões de especificação." },
+      { "title": "Onde comprar materiais de drywall em Curitiba", "content": "A KY Drywall & Steel Frame fica na Rod. BR-277, 3641, no Cajuru, em Curitiba, com atendimento para a capital e a Região Metropolitana. Você pode consultar o catálogo no site, pedir a cotação pelo telefone (41) 3528-4232 ou pelo WhatsApp e confirmar retirada na loja ou condições de entrega para o endereço da obra, seja no Centro, no Batel, no Portão, em São José dos Pinhais, Colombo ou Pinhais." },
+      { "title": "Antes de fechar o pedido", "content": "Confira se a proposta identifica cada item com modelo, dimensões e quantidade, e se frete, descarga e prazo estão claros. Guarde as chapas em local seco e plano e programe a entrega por etapas se o canteiro for pequeno. Se o projeto mudar, atualize a lista antes de completar a compra para evitar peças incompatíveis." }
+    ],
+    "faq": [
+      { "question": "Quais materiais preciso para uma parede de drywall?", "answer": "Chapas adequadas ao ambiente, guias, montantes, parafusos, banda acústica, fita e massa para juntas e, quando especificado, lã isolante. Envie medidas e aplicação para a KY montar a cotação." },
+      { "question": "A KY vende materiais para steel frame também?", "answer": "Sim, a KY trabalha com materiais para drywall e steel frame em Curitiba. Perfis estruturais devem seguir o dimensionamento do responsável técnico do projeto." },
+      { "question": "Como peço um orçamento de materiais?", "answer": "Envie a lista ou as medidas do ambiente e o endereço da obra pelo WhatsApp ou ligue (41) 3528-4232. Disponibilidade, preço, frete e prazo são confirmados no atendimento." }
+    ]
+  },
+  "b12": {
+    "highlights": [
+      "O forro de drywall é um sistema suspenso: tirantes, perfis, tabicas e chapas trabalham juntos.",
+      "Pé-direito, pontos de luz e ar-condicionado precisam entrar no planejamento.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Como funciona o forro suspenso de drywall", "content": "No forro de drywall, uma estrutura metálica é suspensa da laje ou da cobertura por tirantes e reguladores, recebe os perfis de sustentação (como o F530) e as chapas de gesso são parafusadas nessa estrutura. As tabicas fazem o acabamento do encontro com as paredes e as juntas entre chapas recebem fita e massa. O resultado é um teto plano, pronto para pintura, muito usado em casas, lojas e escritórios em Curitiba." },
+      { "title": "O que definir antes de comprar", "content": "Meça a área do ambiente, a altura final desejada do forro e o espaço livre acima dele para instalações. Liste pontos de iluminação, saídas de ar-condicionado, vigas e qualquer interferência. Em banheiros e áreas úmidas, a especificação da chapa e os cuidados com ventilação mudam; em ambientes comerciais, luminárias e difusores precisam de reforço e recortes planejados." },
+      { "title": "Isolamento térmico e acústico no forro", "content": "A lã isolante sobre o forro pode ajudar no conforto térmico e acústico, mas o desempenho depende do conjunto: chapas, estrutura, vedações e o que existe acima do forro. Descreva o incômodo (calor, ruído do pavimento superior, chuva na cobertura) para o responsável pelo projeto indicar a composição adequada antes da compra dos materiais." },
+      { "title": "Lista de materiais do forro", "content": "A cotação típica inclui chapas, perfis F530, tirantes e reguladores, tabicas, parafusos, fita, massa e, quando especificado, lã isolante. As quantidades dependem da área, da modulação da estrutura e dos recortes: envie as medidas do ambiente e fotos do local para a KY conferir a lista e confirmar disponibilidade, retirada na loja do Cajuru ou entrega em Curitiba e região pelo (41) 3528-4232." },
+      { "title": "Cuidados de obra e manutenção", "content": "Proteja as chapas da umidade no transporte e na armazenagem, mantenha o local seco e plano e evite sobrecarregar o forro com peso não previsto. Manchas ou trincas futuras merecem diagnóstico da causa (infiltração, movimentação da estrutura) antes da troca de material, para não esconder o problema atrás de um fechamento novo." }
+    ],
+    "faq": [
+      { "question": "Forro de drywall pode ser usado em banheiro?", "answer": "Pode, com a chapa e os cuidados especificados para ambientes sujeitos à umidade e ventilação adequada. A chapa RU não substitui impermeabilização nem corrige infiltração ativa." },
+      { "question": "O que preciso informar para cotar os materiais do forro?", "answer": "Área do ambiente, altura desejada, pontos de luz e ar-condicionado, tipo de uso e endereço da obra. Com isso a KY confere a lista e confirma disponibilidade e entrega." },
+      { "question": "A KY entrega materiais de forro em Curitiba e região?", "answer": "A loja fica na Rod. BR-277, 3641, no Cajuru. Informe o endereço da obra para consultar frete, prazo e condições de entrega ou retirada." }
+    ]
+  },
   "b1": {
     "highlights": [
       "Entenda os componentes do sistema, a importância do projeto e os cuidados para comparar propostas.",
@@ -434,7 +472,7 @@ const BlogPostPage: React.FC = () => {
           <div className="max-w-4xl mx-auto">
             <figure className="rounded-sm overflow-hidden mb-12 border border-slate-200 bg-white">
               <img src={post.img} alt={post.imageAlt || post.title} className="w-full aspect-video object-cover" loading="eager" />
-              {editorial && <div className="flex items-center justify-between gap-3 px-4 py-3 border-t-4 border-red-600"><img src="/logotipo-ky-drywall.png" alt="KY Drywall" className="w-28 sm:w-40 h-auto" /><a href="tel:+554135284232" className="font-bold text-slate-950 text-base sm:text-xl">(41) 3528-4232</a></div>}
+              <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 border-t-4 border-red-600"><img src="/logotipo-ky-drywall.png" alt="KY Drywall & Steel Frame" className="w-28 sm:w-40 h-auto" /><span className="text-xs sm:text-sm font-bold text-slate-700">Rod. BR-277, 3641 - Cajuru, Curitiba - PR</span><a href="tel:+554135284232" className="font-bold text-slate-950 text-base sm:text-xl">(41) 3528-4232</a></div>
               <figcaption className="text-xs text-slate-600 px-4 py-2">{post.imageCaption}</figcaption>
             </figure>
 

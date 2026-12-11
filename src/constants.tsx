@@ -1626,6 +1626,38 @@ export const ALL_CIC_LOCATIONS = [
   CIC_LOCATIONS.main
 ];
 
+
+// Expansão de área (Omar, 11/12/2026) — leva 1: bairros populares/conhecidos e de nome de terminal
+// em Curitiba, bairros mais conhecidos das cidades da RMC e cidades da RMC que ainda faltavam.
+// Cada localidade tem contexto próprio (sem página duplicada só trocando o nome).
+export interface ExpansionLocation { slug: string; name: string; place: string; context: string; focus: string; }
+export const EXPANSION_LOCATIONS: ExpansionLocation[] = [
+  { slug: 'ecoville', name: 'Ecoville', place: 'no Ecoville (Mossunguê), em Curitiba', context: 'O Ecoville é o nome popular da região do Mossunguê, na zona oeste de Curitiba, conhecida pelos condomínios e edifícios residenciais e comerciais. Reformas de apartamentos, salas comerciais e divisórias internas são demandas frequentes de quem procura materiais de construção a seco na região.', focus: 'divisórias, forros e reformas internas em edifícios residenciais e comerciais' },
+  { slug: 'carmo', name: 'Carmo', place: 'no Carmo, em Curitiba', context: 'O Carmo é conhecido pelo terminal de ônibus que leva o seu nome, referência de mobilidade para moradores da zona leste/sudeste de Curitiba. Quem reforma ou amplia imóveis na região costuma buscar chapas, perfis e isolamentos com entrega programada para não travar o cronograma da obra.', focus: 'paredes de drywall, forros e ampliações residenciais e comerciais' },
+  { slug: 'centenario', name: 'Centenário', place: 'no Centenário, em Curitiba', context: 'O Centenário é uma região popular da zona leste de Curitiba, também conhecida pelo terminal de ônibus homônimo. Casas em ampliação, comércios de bairro e reformas internas geram procura constante por materiais de drywall e estruturas leves.', focus: 'ampliações, divisórias de comércio e forros residenciais' },
+  { slug: 'vila-oficinas', name: 'Vila Oficinas', place: 'na Vila Oficinas, em Curitiba', context: 'A Vila Oficinas, na região do Cajuru, é conhecida pelo terminal Vila Oficinas e pela proximidade com a loja da KY na BR-277. Para obras na vila e arredores, a retirada na loja ou a entrega de curta distância costumam ser consultadas junto com a lista de materiais.', focus: 'reformas residenciais, forros e paredes internas perto da loja do Cajuru' },
+  { slug: 'sao-miguel', name: 'São Miguel', place: 'no São Miguel, em Curitiba', context: 'O São Miguel é um dos bairros oficiais da regional da Cidade Industrial de Curitiba (CIC), área de moradias e atividades industriais. Galpões, escritórios e residências da região demandam fechamentos, forros e divisórias em construção a seco.', focus: 'fechamentos de galpões, escritórios e moradias na região da CIC' },
+  { slug: 'caximba', name: 'Caximba', place: 'na Caximba, em Curitiba', context: 'A Caximba é um bairro oficial da regional do Tatuquara, no extremo sul de Curitiba, com perfil residencial em crescimento. Construções novas, ampliações e reformas de casas são o contexto mais comum de quem cota materiais de drywall e steel frame na região.', focus: 'casas novas, ampliações e reformas residenciais no sul de Curitiba' },
+  { slug: 'afonso-pena-sao-jose-dos-pinhais', name: 'Afonso Pena', place: 'no Afonso Pena, em São José dos Pinhais', context: 'O Afonso Pena é um dos bairros mais conhecidos de São José dos Pinhais, com terminal de ônibus integrado e forte presença residencial e comercial. A região concentra reformas, lojas e serviços que utilizam divisórias e forros de drywall.', focus: 'divisórias comerciais, forros e reformas residenciais em São José dos Pinhais' },
+  { slug: 'guatupe-sao-jose-dos-pinhais', name: 'Guatupê', place: 'no Guatupê, em São José dos Pinhais', context: 'O Guatupê é um bairro tradicional de São José dos Pinhais, com moradias e comércios locais. Ampliações de casas, criação de novos cômodos e forros são pedidos típicos de quem busca materiais de construção a seco na região.', focus: 'novos cômodos, forros e ampliações de casas' },
+  { slug: 'sao-marcos-sao-jose-dos-pinhais', name: 'São Marcos', place: 'no São Marcos, em São José dos Pinhais', context: 'O São Marcos é uma região residencial conhecida de São José dos Pinhais. Reformas internas, paredes divisórias e isolamento entre ambientes aparecem com frequência nas cotações de materiais para obras no bairro.', focus: 'paredes divisórias, isolamento e reformas internas' },
+  { slug: 'parque-da-fonte-sao-jose-dos-pinhais', name: 'Parque da Fonte', place: 'no Parque da Fonte, em São José dos Pinhais', context: 'O Parque da Fonte está entre os bairros mais populosos e conhecidos de São José dos Pinhais. A demanda local mistura moradias, comércios e serviços, com uso recorrente de forros, divisórias e fechamentos em drywall.', focus: 'forros, divisórias e fechamentos para moradias e comércios' },
+  { slug: 'guaraituba-colombo', name: 'Guaraituba', place: 'no Guaraituba, em Colombo', context: 'O Guaraituba é um dos bairros mais conhecidos de Colombo, com terminal de ônibus integrado que atende grande parte da população local. Casas, comércios e reformas na região movimentam a procura por chapas, perfis e massas para drywall.', focus: 'reformas de casas e comércios e forros de drywall em Colombo' },
+  { slug: 'maracana-colombo', name: 'Maracanã', place: 'no Maracanã, em Colombo', context: 'O Maracanã, em Colombo, é conhecido pelo terminal de ônibus de mesmo nome, um dos mais movimentados da Região Metropolitana. O entorno reúne moradias e comércio intenso, contexto típico de obras rápidas em construção a seco.', focus: 'lojas, divisórias comerciais e reformas residenciais' },
+  { slug: 'alto-maracana-colombo', name: 'Alto Maracanã', place: 'no Alto Maracanã, em Colombo', context: 'O Alto Maracanã é uma região residencial conhecida de Colombo, vizinha ao Maracanã. Ampliações, novos cômodos e troca de forros são demandas comuns de quem cota materiais de drywall na região.', focus: 'ampliações, novos cômodos e forros residenciais' },
+  { slug: 'weissopolis-pinhais', name: 'Weissópolis', place: 'no Weissópolis, em Pinhais', context: 'O Weissópolis é um bairro tradicional e conhecido de Pinhais, com perfil residencial e comercial. Reformas de casas e lojas, divisórias e forros de drywall estão entre os usos mais procurados na região.', focus: 'reformas residenciais e comerciais e divisórias internas' },
+  { slug: 'vargem-grande-pinhais', name: 'Vargem Grande', place: 'na Vargem Grande, em Pinhais', context: 'A Vargem Grande é uma região conhecida de Pinhais, com moradias e áreas em desenvolvimento. Construções e ampliações na região frequentemente avaliam steel frame e drywall pela rapidez de montagem e obra mais limpa.', focus: 'construções novas, ampliações e fechamentos leves' },
+  { slug: 'guarituba-piraquara', name: 'Guarituba', place: 'no Guarituba, em Piraquara', context: 'O Guarituba é um dos bairros mais conhecidos e populosos de Piraquara. Moradias em reforma ou ampliação e pequenos comércios formam o contexto mais comum das cotações de materiais de construção a seco na região.', focus: 'reformas e ampliações de moradias e pequenos comércios' },
+  { slug: 'nacoes-fazenda-rio-grande', name: 'Nações', place: 'no Nações, em Fazenda Rio Grande', context: 'O Nações é um bairro conhecido de Fazenda Rio Grande, cidade que cresceu com novos loteamentos e moradias. Casas novas e ampliações na região demandam forros, paredes internas e, em alguns projetos, estrutura em steel frame.', focus: 'casas novas, forros e paredes internas' },
+  { slug: 'eucaliptos-fazenda-rio-grande', name: 'Eucaliptos', place: 'no Eucaliptos, em Fazenda Rio Grande', context: 'O Eucaliptos é uma região residencial conhecida de Fazenda Rio Grande. Reformas, criação de cômodos e forros de drywall são pedidos frequentes de quem constrói ou amplia na região.', focus: 'novos cômodos, forros e reformas residenciais' },
+  { slug: 'lapa', name: 'Lapa', place: 'na Lapa', context: 'A Lapa é uma cidade histórica da Região Metropolitana de Curitiba, com centro preservado, moradias, comércios e atividades rurais no entorno. Reformas que pedem obra limpa e rápida, além de construções novas, são o contexto de uso de drywall e steel frame na cidade.', focus: 'reformas, comércios e construções novas na Lapa e região' },
+  { slug: 'mandirituba', name: 'Mandirituba', place: 'em Mandirituba', context: 'Mandirituba, ao sul de Curitiba, reúne moradias, comércios e propriedades rurais. Ampliações de casas, galpões e fechamentos leves aparecem entre as demandas de materiais de construção a seco na cidade.', focus: 'ampliações, galpões e fechamentos leves' },
+  { slug: 'contenda', name: 'Contenda', place: 'em Contenda', context: 'Contenda é uma cidade da Região Metropolitana com perfil residencial, comercial e rural. Quem constrói ou reforma na cidade costuma comparar materiais de drywall e steel frame considerando transporte e prazo de entrega a partir de Curitiba.', focus: 'casas, comércios e ampliações com entrega programada' },
+  { slug: 'balsa-nova', name: 'Balsa Nova', place: 'em Balsa Nova', context: 'Balsa Nova, a oeste de Curitiba, tem moradias, comércios e áreas rurais. Reformas internas, forros e estruturas leves para ampliações são usos típicos dos materiais de construção a seco na cidade.', focus: 'reformas internas, forros e ampliações' },
+  { slug: 'tijucas-do-sul', name: 'Tijucas do Sul', place: 'em Tijucas do Sul', context: 'Tijucas do Sul, ao sul da Região Metropolitana, combina área urbana e propriedades rurais e de lazer. Casas, chácaras e comércios da cidade demandam forros, divisórias e fechamentos com planejamento de entrega.', focus: 'casas, chácaras e comércios com entrega programada' },
+  { slug: 'quitandinha', name: 'Quitandinha', place: 'em Quitandinha', context: 'Quitandinha é uma cidade do sul da Região Metropolitana de Curitiba, com moradias, comércios e atividades rurais. Construções e reformas na cidade avaliam drywall e steel frame pela montagem rápida e pelo menor entulho.', focus: 'construções e reformas residenciais e comerciais' },
+];
+
 export const CITIES_RMC = [
   "Curitiba", "Pinhais", "São José dos Pinhais", "Colombo", "Araucária", "Campo Largo",
   "Almirante Tamandaré", "Fazenda Rio Grande", "Piraquara", "Quatro Barras", "Campina Grande do Sul",
@@ -1666,6 +1698,26 @@ export const SERVICES: Service[] = [
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: 'b11',
+    title: "Materiais para drywall em Curitiba: lista completa para comprar certo",
+    excerpt: "Chapas, perfis, parafusos, massas, fitas e lã: o que entra em cada sistema e como montar a lista para cotar sem retrabalho.",
+    img: '/blog/materiais-drywall-curitiba.svg',
+    imageAlt: 'Foto realista de depósito com chapas de drywall, perfis metálicos, lã isolante e parafusos em Curitiba',
+    imageCaption: 'Imagem ilustrativa gerada por IA • KY Drywall, Rod. BR-277, 3641 - Cajuru, Curitiba - (41) 3528-4232',
+    tag: 'Materiais & Aplicação',
+    date: 'Dez 2026'
+  },
+  {
+    id: 'b12',
+    title: "Forro de drywall em Curitiba: estrutura, chapas e cuidados na compra",
+    excerpt: "Tirantes, perfis F530, tabicas e chapas: entenda o sistema do forro suspenso e o que informar para cotar os materiais.",
+    img: '/blog/forro-drywall-curitiba.svg',
+    imageAlt: 'Foto realista de instalação de forro de drywall com estrutura metálica suspensa em Curitiba',
+    imageCaption: 'Imagem ilustrativa gerada por IA • KY Drywall, Rod. BR-277, 3641 - Cajuru, Curitiba - (41) 3528-4232',
+    tag: 'Drywall',
+    date: 'Dez 2026'
+  },
   {
     id: 'b1',
     title: "Steel Frame: como planejar uma obra em Curitiba",
