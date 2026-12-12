@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b13": {
+    "highlights": [
+      "Divisória de drywall separa ambientes sem obra úmida e com montagem rápida em lojas e escritórios.",
+      "Isolamento acústico depende do conjunto: chapas, lã, vedações e portas.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Por que divisória de drywall em ambiente comercial", "content": "Escritórios, lojas, clínicas e salas comerciais em Curitiba usam divisórias de drywall para criar salas de reunião, estoques, provadores e áreas administrativas sem a sujeira e o tempo de cura da alvenaria. A estrutura de guias e montantes metálicos recebe as chapas de gesso acartonado dos dois lados, com espaço interno para lã isolante e passagem de instalações elétricas e de rede." },
+      { "title": "O que definir no layout antes de comprar", "content": "Meça o pé-direito, desenhe a posição das paredes, portas e vãos de vidro e liste pontos de tomada, interruptores e ar-condicionado que vão passar pela divisória. Paredes que recebem prateleiras, televisores ou armários precisam de reforços internos planejados antes do fechamento das chapas. Em imóveis alugados, confirme com a administradora o que pode ser fixado no piso e no forro." },
+      { "title": "Isolamento acústico e privacidade", "content": "Para salas de reunião e consultórios, o desempenho acústico vem do conjunto: lã isolante entre os montantes, chapas adequadas, banda acústica nas guias, vedação dos encontros e porta com bom fechamento. Adicionar só a lã sem cuidar das frestas e da porta costuma decepcionar; descreva o nível de privacidade esperado para o responsável pelo projeto indicar a composição." },
+      { "title": "Lista de materiais da divisória", "content": "A cotação típica inclui guias, montantes, chapas ST ou RU conforme o ambiente, parafusos, banda acústica, lã isolante quando especificada, fita e massa para juntas. Envie as medidas das paredes, a altura e o endereço da obra — no Centro, no Batel, no Portão ou na Região Metropolitana — para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, conferir a lista pelo (41) 3528-4232 e confirmar retirada ou entrega." },
+      { "title": "Cuidados de obra e manutenção", "content": "Proteja as chapas da umidade no transporte e na armazenagem e programe a entrega por etapas se o espaço comercial for pequeno. Depois de pronta, a divisória aceita pintura, papel de parede e revestimentos leves; furos para novas instalações devem localizar os montantes antes de cortar, para não enfraquecer a estrutura." }
+    ],
+    "faq": [
+      { "question": "Divisória de drywall aguenta prateleiras e TV?", "answer": "Aguenta quando os reforços internos são planejados antes do fechamento e as fixações são feitas nos pontos reforçados ou nos montantes. Informe as cargas previstas ao montar a lista de materiais." },
+      { "question": "A divisória isola o som entre salas?", "answer": "O isolamento depende do conjunto de chapas, lã, vedações e porta. Descreva o uso das salas para o responsável pelo projeto especificar a composição adequada." },
+      { "question": "Como peço orçamento dos materiais da divisória?", "answer": "Envie medidas, altura, posição de portas e endereço da obra pelo WhatsApp ou ligue (41) 3528-4232. Disponibilidade, preço, frete e prazo são confirmados no atendimento." }
+    ]
+  },
+  "b14": {
+    "highlights": [
+      "O steel frame é leve, mas o segundo pavimento só avança com avaliação da construção existente.",
+      "Projeto estrutural, fundação e ligações definem a lista de materiais.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Por que ampliar para cima com steel frame", "content": "Em Curitiba e na Região Metropolitana, quem precisa de mais um quarto, um home office ou uma suíte sem ocupar o quintal avalia o segundo pavimento em steel frame pela leveza da estrutura de perfis de aço galvanizado e pela montagem a seco, com menos entulho e menos interferência na rotina da casa. A leveza ajuda, mas não dispensa a avaliação do que já existe." },
+      { "title": "Avaliação da construção existente vem primeiro", "content": "Antes de qualquer compra, um responsável técnico precisa verificar fundação, pilares, vigas, laje e a capacidade de receber as novas cargas, além das condições de impermeabilização e dos pontos de apoio da estrutura metálica. Casas antigas ou com reformas anteriores podem exigir reforços. Sem essa avaliação, nenhuma lista de materiais é confiável." },
+      { "title": "Projeto, fechamentos e cobertura", "content": "O projeto define perfis, contraventamentos, ancoragens, fechamento externo, isolamento, fechamento interno em drywall e a cobertura — que pode usar estrutura metálica e telhas como shingle, conforme o sistema escolhido. Conforto térmico e acústico no clima curitibano dependem das camadas da parede e do telhado, não só do nome steel frame." },
+      { "title": "Como cotar os materiais na KY", "content": "Com o projeto e a lista do responsável técnico em mãos, envie códigos, comprimentos e quantidades para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A loja confere disponibilidade e confirma retirada ou entrega programada por etapas para Curitiba e cidades da Região Metropolitana, como São José dos Pinhais, Colombo, Pinhais e Araucária." },
+      { "title": "Cuidados durante a obra", "content": "Combine como os materiais serão içados e armazenados em local seco, proteja a casa existente da chuva durante a abertura da cobertura e registre as etapas de ancoragem e fechamento. Alterações de vão, janela ou carga durante a obra devem voltar ao responsável técnico antes da compra de peças adicionais." }
+    ],
+    "faq": [
+      { "question": "Toda casa aguenta um segundo pavimento em steel frame?", "answer": "Não. Fundação, estrutura e laje existentes precisam ser avaliados por responsável técnico, que pode indicar reforços ou outra solução. A leveza do sistema não substitui essa análise." },
+      { "question": "Preciso de projeto para comprar os materiais?", "answer": "Para a estrutura, sim: perfis, ligações e fechamentos são dimensionados em projeto. Com a lista do responsável técnico, a KY cota os materiais e confirma disponibilidade e entrega." },
+      { "question": "A KY atende obras fora de Curitiba?", "answer": "A loja fica no Cajuru, em Curitiba, e atende a capital e a Região Metropolitana. Informe o endereço da obra pelo (41) 3528-4232 para consultar frete, prazo e condições." }
+    ]
+  },
   "b11": {
     "highlights": [
       "A lista completa vai além da chapa: perfis, fixadores, massas, fitas e isolamento fazem parte do sistema.",
