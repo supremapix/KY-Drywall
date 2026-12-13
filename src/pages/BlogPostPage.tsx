@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b15": {
+    "highlights": [
+      "A chapa RU (verde) é indicada para áreas sujeitas à umidade, mas não substitui impermeabilização.",
+      "Ventilação, rejuntes, ralos e caimentos decidem o desempenho do banheiro.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Onde o drywall entra no banheiro", "content": "Em reformas e construções em Curitiba, o drywall aparece no banheiro como parede divisória, fechamento de shaft, forro e criação de novos ambientes sem obra úmida. Para áreas sujeitas à umidade, a especificação usual é a chapa RU, a chapa verde, sobre guias e montantes metálicos. Ela resiste melhor à umidade do ambiente do que a chapa ST comum, mas continua sendo um fechamento: não é impermeabilização e não corrige infiltração ativa." },
+      { "title": "O que definir antes de comprar", "content": "Desenhe a posição da parede ou do forro, a altura, os pontos de água e esgoto que passam pela estrutura, onde vão box, vaso, pia, espelho e armários. Peças suspensas e acessórios pesados precisam de reforços internos planejados antes do fechamento das chapas. Confirme também a ventilação do ambiente: banheiro sem exaustão adequada acumula umidade em qualquer sistema de parede." },
+      { "title": "Impermeabilização e revestimento", "content": "Áreas de box e pontos de contato direto com água exigem sistema de impermeabilização e revestimento definidos pelo responsável pela obra, com atenção a ralos, caimentos, rodapés e encontros entre piso e parede. A chapa RU recebe o acabamento especificado no projeto; trocar a chapa sem tratar a origem da umidade só esconde o problema atrás de um fechamento novo." },
+      { "title": "Lista de materiais para cotar", "content": "A cotação típica inclui chapas RU, guias, montantes, parafusos, banda acústica, fita e massa para juntas e, quando especificado, lã isolante. Envie medidas, altura, fotos do ambiente e o endereço da obra — no Centro, no Batel, no Portão ou na Região Metropolitana — para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, conferir a lista pelo (41) 3528-4232 e confirmar retirada ou entrega." },
+      { "title": "Cuidados de obra e manutenção", "content": "Proteja as chapas da umidade no transporte e na armazenagem, em local seco e plano. Depois de pronto, observe rejuntes, silicone de encontros e sinais de vazamento em válvulas e sifões: manutenção preventiva nesses pontos protege a parede de drywall e o restante do banheiro." }
+    ],
+    "faq": [
+      { "question": "Chapa verde RU pode molhar no box?", "answer": "A chapa RU é para áreas sujeitas à umidade, mas contato direto e contínuo com água exige impermeabilização e revestimento especificados no projeto. Ela não substitui esse sistema." },
+      { "question": "Drywall aguenta pia e armário de banheiro?", "answer": "Aguenta quando os reforços internos são planejados antes do fechamento e as fixações usam os pontos reforçados. Informe as cargas previstas ao montar a lista de materiais." },
+      { "question": "Como peço orçamento dos materiais do banheiro?", "answer": "Envie medidas, altura, posição dos pontos hidráulicos e endereço da obra pelo WhatsApp ou ligue (41) 3528-4232. Disponibilidade, preço, frete e prazo são confirmados no atendimento." }
+    ]
+  },
+  "b16": {
+    "highlights": [
+      "Telhado shingle é um sistema: estrutura, base, subcobertura, ventilação e fixação trabalham juntos.",
+      "Inclinação, cargas e arremates são definidos em projeto, não na prateleira.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Por que shingle sobre estrutura em steel frame", "content": "Casas em steel frame em Curitiba e na Região Metropolitana frequentemente combinam a estrutura leve de perfis de aço galvanizado com cobertura shingle, pelo visual das telhas asfálticas e pela montagem a seco. O bom desempenho, porém, não vem só da telha: vem do conjunto formado por estrutura dimensionada, base adequada, subcobertura, ventilação e arremates bem executados." },
+      { "title": "O que o projeto precisa definir", "content": "Antes da compra, o responsável técnico define inclinação do telhado, cargas, espaçamento e seção dos perfis, tipo de base sobre a estrutura, subcobertura, ventilação do entreforro, calhas, rufos e encontros com paredes e chaminés. Inclinação abaixo do recomendado para o sistema ou base incompatível são causas comuns de infiltração que nenhuma telha de qualidade corrige depois." },
+      { "title": "Conforto no clima de Curitiba", "content": "No clima curitibano, com noites frias e umidade frequente, o conforto da casa depende das camadas da cobertura e do forro: isolamento, ventilação e vedação dos encontros. Descreva o uso dos ambientes sob o telhado para o projeto especificar o conjunto, em vez de escolher só pela cor da telha." },
+      { "title": "Como cotar os materiais na KY", "content": "Com o projeto e a lista do responsável técnico em mãos, envie códigos, quantidades e o endereço da obra para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A loja confere disponibilidade dos materiais de steel frame, drywall e cobertura e confirma retirada ou entrega programada para Curitiba e cidades da Região Metropolitana, como São José dos Pinhais, Colombo, Pinhais e Araucária." },
+      { "title": "Cuidados durante e depois da obra", "content": "Armazene os pacotes de telhas conforme a orientação do fabricante, proteja a base da chuva durante a montagem e registre as etapas de subcobertura e fixação. Depois de pronto, mantenha calhas limpas e inspecione arremates após temporais, para tratar qualquer ponto de entrada de água no início." }
+    ],
+    "faq": [
+      { "question": "Telhado shingle funciona em qualquer inclinação?", "answer": "Não. Cada sistema tem inclinação mínima e exigências de base e subcobertura definidas pelo fabricante e pelo projeto. Confirme esses dados antes de comprar as telhas." },
+      { "question": "Preciso de projeto para a estrutura do telhado?", "answer": "Sim: perfis, cargas, ligações e base são dimensionados por responsável técnico. Com a lista do projeto, a KY cota os materiais e confirma disponibilidade e entrega." },
+      { "question": "A KY atende obras fora de Curitiba?", "answer": "A loja fica no Cajuru, em Curitiba, e atende a capital e a Região Metropolitana. Informe o endereço da obra pelo (41) 3528-4232 para consultar frete, prazo e condições." }
+    ]
+  },
   "b13": {
     "highlights": [
       "Divisória de drywall separa ambientes sem obra úmida e com montagem rápida em lojas e escritórios.",

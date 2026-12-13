@@ -150,11 +150,11 @@ const LocationPage: React.FC<LocationPageProps> = ({ type, overrideSlug }) => {
               </div>
 
               <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.05] mb-10 text-slate-950">
-                {serviceName} em <br/> <span className="text-[#D31219]">{formattedName}</span>
+                {expansion ? <>{serviceName} {placeLabel.split(',')[0]}<br/> <span className="text-[#D31219]">{placeLabel.includes(',') ? placeLabel.split(',').slice(1).join(',').trim() : formattedName}</span></> : <>{serviceName} em <br/> <span className="text-[#D31219]">{formattedName}</span></>}
               </h1>
 
               <p className="text-slate-600 text-lg sm:text-2xl leading-relaxed mb-12 max-w-2xl font-medium">
-                Consulte chapas, perfis e isolamentos, além das condições de entrega e atendimento para obras em <strong className="text-slate-950 font-bold">{formattedName}</strong>.
+                Consulte chapas, perfis e isolamentos, além das condições de entrega e atendimento para obras {expansion ? placeLabel : <>em <strong className="text-slate-950 font-bold">{formattedName}</strong></>}.
               </p>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-4">
