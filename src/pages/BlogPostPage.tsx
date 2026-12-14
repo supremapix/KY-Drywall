@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b17": {
+    "highlights": [
+      "A espessura da parede nasce da largura do montante somada às chapas dos dois lados.",
+      "Isolamento acústico e térmico depende do conjunto: lã, chapas, vedações e portas.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Como se forma a espessura da parede", "content": "Em uma parede de drywall, guias fixadas no piso e no teto recebem os montantes metálicos verticais, e as chapas de gesso acartonado são parafusadas dos dois lados dessa estrutura. A espessura final é a soma da largura do montante com as chapas aplicadas em cada face. Por isso, escolher montante mais largo ou chapa dupla muda não só a medida da parede, mas também o espaço interno para lã isolante, tubulações e reforços." },
+      { "title": "O que definir antes de comprar", "content": "Meça o comprimento e a altura da parede, marque portas, janelas e pontos de tomada e interruptor e liste o que vai pendurar nela: prateleiras, televisão, armários e bancadas pedem reforços internos planejados antes do fechamento. Em Curitiba, paredes entre quartos e salas também costumam considerar o frio das noites e o ruído entre ambientes, o que influencia a escolha da lã e das vedações." },
+      { "title": "Isolamento é conjunto, não um produto só", "content": "A lã isolante entre os montantes ajuda no desempenho acústico e térmico, mas frestas nos encontros, caixas elétricas frente a frente e porta sem vedação vazam som e ar. Banda acústica nas guias, tratamento das juntas com fita e massa e cuidado nos arremates completam o sistema. Descreva o incômodo que você quer resolver para o responsável pelo projeto indicar a composição adequada." },
+      { "title": "Lista de materiais da parede", "content": "A cotação típica inclui guias, montantes, chapas ST para áreas secas ou RU para ambientes sujeitos à umidade, parafusos, banda acústica, lã isolante quando especificada, fita e massa para juntas. Envie medidas, altura, posição de portas e o endereço da obra — no Centro, no Batel, no Portão ou na Região Metropolitana — para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, conferir a lista pelo (41) 3528-4232 e confirmar retirada ou entrega." },
+      { "title": "Cuidados de obra e manutenção", "content": "Proteja as chapas da umidade no transporte e na armazenagem, em local seco e plano. Depois de pronta, a parede aceita pintura, papel de parede e revestimentos leves; antes de furar para novas fixações, localize os montantes e os reforços para não enfraquecer a estrutura nem atingir instalações internas." }
+    ],
+    "faq": [
+      { "question": "Qual a espessura de uma parede de drywall?", "answer": "Depende da largura do montante e das chapas aplicadas em cada face. Informe o uso da parede e o que vai pendurar nela para a composição ser indicada antes da compra." },
+      { "question": "Parede de drywall isola o som entre quartos?", "answer": "O isolamento depende do conjunto de lã, chapas, vedações, caixas elétricas e porta. Descreva o nível de privacidade esperado para o responsável pelo projeto especificar a parede." },
+      { "question": "Como peço orçamento dos materiais da parede?", "answer": "Envie medidas, altura, posição de portas e endereço da obra pelo WhatsApp ou ligue (41) 3528-4232. Disponibilidade, preço, frete e prazo são confirmados no atendimento." }
+    ]
+  },
+  "b18": {
+    "highlights": [
+      "Guia e montante formam a estrutura da parede; tabica e F530 pertencem ao forro suspenso.",
+      "Largura, comprimento e espessura do perfil precisam casar com o sistema especificado.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Guia e montante: a estrutura da parede", "content": "Na parede de drywall, a guia é o perfil horizontal fixado no piso e no teto, que marca o alinhamento da parede, e o montante é o perfil vertical encaixado entre as guias, que recebe as chapas parafusadas. Guia e montante trabalham em conjunto e precisam ter larguras compatíveis: misturar medidas diferentes compromete o encaixe, o prumo e a fixação das chapas." },
+      { "title": "Tabica e F530: os perfis do forro", "content": "No forro suspenso, o perfil F530 forma a estrutura que sustenta as chapas, ligado à laje ou à cobertura por tirantes e reguladores. A tabica é o perfil de acabamento do encontro do forro com as paredes, que também ajuda a absorver pequenas movimentações. Comprar tabica ou F530 para uma parede, ou guia e montante para um forro, é sinal de lista montada sem separar os sistemas." },
+      { "title": "O que conferir em cada perfil", "content": "Antes de fechar a compra, confira a função do perfil no sistema, a largura, o comprimento das peças, a espessura do aço galvanizado e a compatibilidade com chapas, parafusos e acessórios da mesma lista. Em obras em Curitiba e na Região Metropolitana, o comprimento das peças também influencia transporte, acesso ao imóvel e armazenamento no canteiro." },
+      { "title": "Como cotar perfis na KY", "content": "Envie a lista do projeto ou as medidas do ambiente — parede, forro ou divisória — para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A loja confere códigos, dimensões e quantidades dos perfis e dos demais materiais do sistema e confirma retirada na loja ou entrega programada para Curitiba e cidades da Região Metropolitana, como São José dos Pinhais, Colombo, Pinhais e Araucária." },
+      { "title": "Transporte e armazenagem dos perfis", "content": "Perfis metálicos longos entortam com apoio inadequado: transporte e guarde as peças apoiadas ao longo do comprimento, em local seco, longe de umidade que ataque o revestimento galvanizado. Peça amassada ou torcida dificulta o alinhamento da estrutura e aparece depois no acabamento da parede ou do forro." }
+    ],
+    "faq": [
+      { "question": "Qual a diferença entre guia e montante?", "answer": "A guia é o perfil horizontal do piso e do teto que alinha a parede; o montante é o perfil vertical entre as guias que recebe as chapas. Os dois precisam ter larguras compatíveis." },
+      { "question": "Tabica e F530 servem para parede?", "answer": "Não: tabica e F530 são perfis do forro suspenso. Parede usa guia e montante. Separar os sistemas evita comprar itens que não se encaixam." },
+      { "question": "Como peço orçamento dos perfis?", "answer": "Envie a lista do projeto ou as medidas do ambiente e o endereço da obra pelo WhatsApp ou ligue (41) 3528-4232. Disponibilidade, preço, frete e prazo são confirmados no atendimento." }
+    ]
+  },
   "b15": {
     "highlights": [
       "A chapa RU (verde) é indicada para áreas sujeitas à umidade, mas não substitui impermeabilização.",

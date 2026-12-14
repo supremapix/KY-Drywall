@@ -6,6 +6,7 @@ import { getRoutes } from '../seo/routes.mjs';
 const EXPANSION_SLUGS = ['ecoville','carmo','centenario','vila-oficinas','sao-miguel','caximba','afonso-pena-sao-jose-dos-pinhais','guatupe-sao-jose-dos-pinhais','sao-marcos-sao-jose-dos-pinhais','parque-da-fonte-sao-jose-dos-pinhais','guaraituba-colombo','maracana-colombo','alto-maracana-colombo','weissopolis-pinhais','vargem-grande-pinhais','guarituba-piraquara','nacoes-fazenda-rio-grande','eucaliptos-fazenda-rio-grande','lapa','mandirituba','contenda','balsa-nova','tijucas-do-sul','quitandinha'];
 const EXPANSION_SLUGS_2 = ['costeira-araucaria','fazenda-velha-araucaria','capela-velha-araucaria','iguacu-araucaria','ferraria-campo-largo','rondinha-campo-largo','itaqui-campo-largo','cachoeira-almirante-tamandare','tranqueira-almirante-tamandare','lamenha-grande-almirante-tamandare','jardim-paulista-campina-grande-do-sul','maria-antonieta-pinhais','pineville-pinhais','alto-taruma-pinhais','emiliano-perneta-pinhais','gralha-azul-fazenda-rio-grande','iguacu-fazenda-rio-grande','sao-gabriel-colombo','roca-grande-colombo','pien','rio-negro','campo-do-tenente','agudos-do-sul','bocaiuva-do-sul'];
 const EXPANSION_SLUGS_3 = ['cidade-jardim-sao-jose-dos-pinhais','cruzeiro-sao-jose-dos-pinhais','ipe-sao-jose-dos-pinhais','costeira-sao-jose-dos-pinhais','aristocrata-sao-jose-dos-pinhais','rio-pequeno-sao-jose-dos-pinhais','borda-do-campo-sao-jose-dos-pinhais','fatima-colombo','osasco-colombo','menino-deus-quatro-barras','borda-do-campo-quatro-barras','jardim-primavera-piraquara','planta-deodoro-piraquara','jardim-schaffer-curitiba','bairro-novo-curitiba','adrianopolis','cerro-azul','doutor-ulysses','tunas-do-parana','itaperucu-centro','rio-branco-do-sul-centro','campo-magro-centro','sao-joao-batista-campo-magro','timoneira-campina-grande-do-sul'];
+const EXPANSION_SLUGS_4 = ['vila-sandra-curitiba','vila-formosa-curitiba','vila-torres-curitiba','vila-camargo-curitiba','santo-antonio-sao-jose-dos-pinhais','jardim-independencia-sao-jose-dos-pinhais','aguas-belas-sao-jose-dos-pinhais','paloma-colombo','vila-zumbi-dos-palmares-colombo','jardim-monza-colombo','jardim-claudia-pinhais','jardim-karla-pinhais','jardim-condor-araucaria','vila-angelica-araucaria','jardim-busmayer-campo-largo','vila-solene-campo-largo','jardim-santa-maria-almirante-tamandare','vila-brasilia-almirante-tamandare','jardim-veneza-fazenda-rio-grande','jardim-brasil-fazenda-rio-grande','jardim-bela-vista-piraquara','vila-vicente-macedo-piraquara','jardim-sao-pedro-quatro-barras','vila-florestal-quatro-barras'];
 const LASTMOD = {
   '/': '2026-12-05',
   '/steel-frame': '2026-12-05',
@@ -16,13 +17,16 @@ const LASTMOD = {
   '/produtos': '2026-12-11',
   '/blog/b11': '2026-12-11',
   '/blog/b12': '2026-12-11',
-  '/blog': '2026-12-13',
+  '/blog': '2026-12-14',
+  '/blog/b17': '2026-12-14',
+  '/blog/b18': '2026-12-14',
   '/blog/b15': '2026-12-13',
   '/blog/b16': '2026-12-13',
   '/blog/b13': '2026-12-12',
   '/blog/b14': '2026-12-12',
 };
 const lastmodFor = route => LASTMOD[route]
+  || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_4.includes(route.split('/')[2])) ? '2026-12-14' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_3.includes(route.split('/')[2])) ? '2026-12-13' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_2.includes(route.split('/')[2])) ? '2026-12-12' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS.includes(route.split('/')[2])) ? '2026-12-11' : undefined)
