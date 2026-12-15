@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b19": {
+    "highlights": [
+      "Lã de vidro e lã de rocha isolam som e temperatura dentro da parede e do forro.",
+      "Espessura da manta precisa casar com a largura do montante e com o vão do forro.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Para que serve a lã na parede de drywall", "content": "A manta de lã mineral encaixada entre os montantes metálicos reduz a passagem de som entre ambientes e ajuda no conforto térmico, algo valorizado nas noites frias de Curitiba. Ela trabalha junto com as chapas, as vedações dos encontros e a porta: lã sozinha, com frestas abertas, entrega só parte do resultado esperado." },
+      { "title": "Lã de vidro ou lã de rocha", "content": "A lã de vidro é leve e muito usada em paredes e forros residenciais e comerciais. A lã de rocha é mais densa e costuma ser especificada quando o projeto pede maior desempenho acústico ou exigências específicas de reação ao fogo do conjunto. A escolha deve seguir a especificação do responsável pelo projeto, e não apenas a disponibilidade do dia." },
+      { "title": "Espessura, densidade e medidas da manta", "content": "Confira a espessura em relação à largura do montante ou ao vão acima do forro, a densidade indicada, o formato (manta, painel ou rolo) e as medidas de cada peça. Manta comprimida demais ou folgada nos vãos perde desempenho e dificulta o fechamento das chapas." },
+      { "title": "Como cotar o isolamento na KY", "content": "Informe a área da parede ou do forro, a largura dos montantes, o uso do ambiente e o endereço da obra — no Centro, no Batel, no Portão ou na Região Metropolitana — para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, conferir a lista pelo (41) 3528-4232 e confirmar retirada ou entrega junto com chapas, perfis e acessórios." },
+      { "title": "Cuidados de instalação e armazenagem", "content": "Mantenha as mantas secas e na embalagem até o uso, corte com ferramenta adequada usando luvas e máscara, e preencha os vãos sem deixar buracos em volta de caixas elétricas e tubulações. Depois do fechamento, evite abrir a parede sem localizar montantes e instalações." }
+    ],
+    "faq": [
+      { "question": "Lã de vidro ou lã de rocha: qual isola mais?", "answer": "Depende da densidade, da espessura e do conjunto da parede ou do forro. Descreva o incômodo de som ou temperatura para o responsável pelo projeto especificar a manta adequada." },
+      { "question": "A lã vai dentro da parede de drywall?", "answer": "Sim, a manta é encaixada entre os montantes metálicos antes do fechamento com as chapas, e também pode ser aplicada acima do forro suspenso." },
+      { "question": "Como peço orçamento da lã isolante?", "answer": "Envie a área, a largura dos montantes e o endereço da obra pelo WhatsApp ou ligue (41) 3528-4232. Disponibilidade, preço, frete e prazo são confirmados no atendimento." }
+    ]
+  },
+  "b20": {
+    "highlights": [
+      "A chapa cimentícia é o fechamento externo mais comum da fachada em steel frame.",
+      "Espessura, fixação e tratamento de juntas precisam seguir o sistema especificado.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Onde a chapa cimentícia entra no steel frame", "content": "Na parede externa em steel frame, os perfis metálicos galvanizados formam a estrutura, a lã preenche os vãos e a chapa cimentícia fecha a face externa, recebendo depois o acabamento previsto em projeto. Por dentro, o fechamento costuma ser em chapa de gesso acartonado, como no drywall." },
+      { "title": "O que conferir antes de comprar", "content": "Confira a espessura e as medidas das chapas, o tipo de borda, os parafusos e acessórios de fixação indicados para o sistema e os materiais de tratamento de juntas e impermeabilização previstos. Trocar a chapa especificada por outra parecida sem avaliação pode comprometer o desempenho da fachada." },
+      { "title": "Juntas, fixação e proteção contra umidade", "content": "O espaçamento entre chapas, a distância dos parafusos das bordas e o tratamento das juntas seguem as orientações do fabricante e do projeto. Em Curitiba, com chuva frequente e variação de temperatura, os detalhes de vedação nos encontros com esquadrias e cobertura merecem atenção redobrada." },
+      { "title": "Como cotar os materiais da fachada", "content": "Envie as medidas das paredes externas, a altura, a posição de portas e janelas e o endereço da obra — em Curitiba ou na Região Metropolitana — para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, conferir chapas, perfis, lã e acessórios pelo (41) 3528-4232 e confirmar retirada ou entrega." },
+      { "title": "Armazenagem e manuseio", "content": "Guarde as chapas em local seco, plano e protegido de impacto nas bordas, e movimente as peças com apoio adequado para não trincar. Antes de furar a fachada pronta para fixações, localize os perfis da estrutura." }
+    ],
+    "faq": [
+      { "question": "Chapa cimentícia pode ficar exposta na fachada?", "answer": "Ela é o fechamento externo do sistema e recebe o acabamento previsto em projeto, como pintura ou revestimento. Siga as orientações do fabricante da chapa escolhida." },
+      { "question": "Qual a diferença entre chapa cimentícia e chapa de drywall?", "answer": "A cimentícia é indicada para o fechamento externo e áreas com maior exigência de umidade; a chapa de gesso acartonado fecha os ambientes internos. Cada uma entra em uma face da parede." },
+      { "question": "Como peço orçamento das chapas e perfis?", "answer": "Envie medidas das paredes, altura e endereço da obra pelo WhatsApp ou ligue (41) 3528-4232. Disponibilidade, preço, frete e prazo são confirmados no atendimento." }
+    ]
+  },
   "b17": {
     "highlights": [
       "A espessura da parede nasce da largura do montante somada às chapas dos dois lados.",

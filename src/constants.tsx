@@ -1730,6 +1730,30 @@ export const EXPANSION_LOCATIONS: ExpansionLocation[] = [
   { slug: 'vila-vicente-macedo-piraquara', name: 'Vila Vicente Macedo', place: 'na Vila Vicente Macedo, em Piraquara', context: 'A Vila Vicente Macedo, em Piraquara, é um nome popular conhecido dos moradores. Reformas de casas, novos cômodos e forros em construção a seco aparecem com frequência nas cotações da região.', focus: 'reformas de casas, novos cômodos e forros' },
   { slug: 'jardim-sao-pedro-quatro-barras', name: 'Jardim São Pedro', place: 'no Jardim São Pedro, em Quatro Barras', context: 'O Jardim São Pedro é uma região conhecida de Quatro Barras, cidade metropolitana cercada por áreas verdes. Construções, ampliações e forros com planejamento de entrega a partir de Curitiba são o contexto típico de uso dos materiais.', focus: 'construções, ampliações e forros com entrega programada' },
   { slug: 'vila-florestal-quatro-barras', name: 'Vila Florestal', place: 'na Vila Florestal, em Quatro Barras', context: 'A Vila Florestal, em Quatro Barras, tem perfil residencial e áreas mais espaçadas. Reformas internas, divisórias e estruturas leves para ampliações são usos típicos de drywall e steel frame.', focus: 'reformas internas, divisórias e ampliações leves' },
+  { slug: 'vila-sao-paulo-curitiba', name: 'Vila São Paulo', place: 'na Vila São Paulo, em Curitiba', context: 'A Vila São Paulo é uma vila conhecida da região do Uberaba, na zona leste de Curitiba, com moradias e comércio de bairro. Reformas internas, divisórias e forros são demandas frequentes de quem compra materiais de construção a seco na região.', focus: 'reformas internas, divisórias e forros residenciais e comerciais' },
+  { slug: 'jardim-paranaense-curitiba', name: 'Jardim Paranaense', place: 'no Jardim Paranaense, em Curitiba', context: 'O Jardim Paranaense é uma região popular conhecida da zona sul de Curitiba, com casas em ampliação e pequenos comércios. Paredes de drywall, forros e estruturas leves aparecem em reformas e ampliações do bairro.', focus: 'ampliações, paredes de drywall e forros' },
+  { slug: 'vila-rex-curitiba', name: 'Vila Rex', place: 'na Vila Rex, em Curitiba', context: 'A Vila Rex é uma vila conhecida da região do Tarumã, na zona leste de Curitiba, próxima a vias de grande circulação. Escritórios, comércios e residências da região demandam divisórias, forros e fechamentos em construção a seco.', focus: 'divisórias comerciais, forros e fechamentos internos' },
+  { slug: 'vila-acropole-curitiba', name: 'Vila Acrópole', place: 'na Vila Acrópole, em Curitiba', context: 'A Vila Acrópole fica na região do Cajuru, perto da loja da KY na BR-277, o que facilita retirada e entrega de curta distância. Reformas residenciais e comerciais da vila usam chapas, perfis e isolamentos de drywall e steel frame.', focus: 'reformas perto da loja do Cajuru, forros e paredes internas' },
+  { slug: 'colonia-rio-grande-sao-jose-dos-pinhais', name: 'Colônia Rio Grande', place: 'na Colônia Rio Grande, em São José dos Pinhais', context: 'A Colônia Rio Grande é um bairro conhecido de São José dos Pinhais, com perfil residencial e áreas mais espaçadas. Ampliações, divisórias e estruturas leves são usos típicos de drywall e steel frame na região.', focus: 'ampliações residenciais, divisórias e estruturas leves' },
+  { slug: 'sao-domingos-sao-jose-dos-pinhais', name: 'São Domingos', place: 'no São Domingos, em São José dos Pinhais', context: 'O São Domingos é um bairro residencial conhecido de São José dos Pinhais. Reformas internas, forros e paredes de drywall são procurados por moradores e comércios de bairro da região.', focus: 'reformas internas, forros e paredes de drywall' },
+  { slug: 'jardim-campo-alto-colombo', name: 'Jardim Campo Alto', place: 'no Jardim Campo Alto, em Colombo', context: 'O Jardim Campo Alto é um bairro conhecido de Colombo, com moradias e comércio local. Divisórias, forros e ampliações em construção a seco são demandas comuns de quem reforma na região.', focus: 'divisórias, forros e ampliações residenciais' },
+  { slug: 'monte-castelo-colombo', name: 'Monte Castelo', place: 'no Monte Castelo, em Colombo', context: 'O Monte Castelo é uma região residencial conhecida de Colombo. Casas em reforma e ampliação geram procura por chapas, perfis, lã isolante e estruturas leves de drywall e steel frame.', focus: 'reformas, ampliações e isolamento de paredes e forros' },
+  { slug: 'jardim-amelia-pinhais', name: 'Jardim Amélia', place: 'no Jardim Amélia, em Pinhais', context: 'O Jardim Amélia é um bairro residencial conhecido de Pinhais, perto de Curitiba. Reformas internas, divisórias e forros em drywall são usos frequentes em casas e comércios da região.', focus: 'reformas internas, divisórias e forros' },
+  { slug: 'vila-amelia-pinhais', name: 'Vila Amélia', place: 'na Vila Amélia, em Pinhais', context: 'A Vila Amélia é uma vila conhecida de Pinhais, com perfil residencial e comércio de bairro. Paredes de drywall, forros e ampliações leves aparecem nas reformas da região.', focus: 'paredes de drywall, forros e ampliações leves' },
+  { slug: 'jardim-tupi-araucaria', name: 'Jardim Tupi', place: 'no Jardim Tupi, em Araucária', context: 'O Jardim Tupi é um bairro residencial conhecido de Araucária. Reformas, divisórias e estruturas leves para ampliações são demandas típicas de drywall e steel frame na região.', focus: 'reformas residenciais, divisórias e ampliações' },
+  { slug: 'campina-da-barra-araucaria', name: 'Campina da Barra', place: 'na Campina da Barra, em Araucária', context: 'A Campina da Barra é uma região conhecida de Araucária, com moradias, comércios e atividades ligadas à indústria do município. Fechamentos, forros e divisórias em construção a seco são procurados na região.', focus: 'fechamentos, forros e divisórias comerciais e residenciais' },
+  { slug: 'aguas-claras-campo-largo', name: 'Águas Claras', place: 'no Águas Claras, em Campo Largo', context: 'O Águas Claras é um bairro conhecido de Campo Largo, com perfil residencial. Reformas internas, forros e paredes de drywall são usos comuns em casas e comércios de bairro da região.', focus: 'reformas internas, forros e paredes de drywall' },
+  { slug: 'jardim-florestal-campo-largo', name: 'Jardim Florestal', place: 'no Jardim Florestal, em Campo Largo', context: 'O Jardim Florestal é uma região residencial conhecida de Campo Largo. Ampliações, divisórias e estruturas leves em steel frame aparecem nas obras e reformas do bairro.', focus: 'ampliações, divisórias e estruturas leves' },
+  { slug: 'jardim-paraiso-almirante-tamandare', name: 'Jardim Paraíso', place: 'no Jardim Paraíso, em Almirante Tamandaré', context: 'O Jardim Paraíso é um bairro residencial conhecido de Almirante Tamandaré. Reformas internas, forros e paredes de drywall são procurados por moradores da região.', focus: 'reformas internas, forros e paredes de drywall' },
+  { slug: 'tangua-almirante-tamandare', name: 'Tanguá', place: 'no Tanguá, em Almirante Tamandaré', context: 'O Tanguá é uma região conhecida de Almirante Tamandaré, com moradias e áreas mais espaçadas. Ampliações, divisórias e estruturas leves são usos típicos de construção a seco na região.', focus: 'ampliações, divisórias e estruturas leves' },
+  { slug: 'jardim-santarem-fazenda-rio-grande', name: 'Jardim Santarém', place: 'no Jardim Santarém, em Fazenda Rio Grande', context: 'O Jardim Santarém é um bairro residencial conhecido de Fazenda Rio Grande, cidade em crescimento da Região Metropolitana. Reformas, divisórias e forros em drywall são demandas frequentes da região.', focus: 'reformas, divisórias e forros residenciais' },
+  { slug: 'jardim-palmeiras-fazenda-rio-grande', name: 'Jardim Palmeiras', place: 'no Jardim Palmeiras, em Fazenda Rio Grande', context: 'O Jardim Palmeiras é uma região residencial conhecida de Fazenda Rio Grande. Casas em ampliação e comércios de bairro usam chapas, perfis e isolamentos de drywall e steel frame.', focus: 'ampliações, divisórias comerciais e isolamento' },
+  { slug: 'jardim-santa-monica-piraquara', name: 'Jardim Santa Mônica', place: 'no Jardim Santa Mônica, em Piraquara', context: 'O Jardim Santa Mônica é um bairro residencial conhecido de Piraquara. Reformas internas, forros e paredes de drywall aparecem nas obras de casas e comércios da região.', focus: 'reformas internas, forros e paredes de drywall' },
+  { slug: 'planta-aracatuba-piraquara', name: 'Planta Araçatuba', place: 'na Planta Araçatuba, em Piraquara', context: 'A Planta Araçatuba é uma região conhecida de Piraquara, com perfil residencial. Ampliações, divisórias e estruturas leves são usos típicos de drywall e steel frame na região.', focus: 'ampliações, divisórias e estruturas leves' },
+  { slug: 'jardim-pinheiros-quatro-barras', name: 'Jardim Pinheiros', place: 'no Jardim Pinheiros, em Quatro Barras', context: 'O Jardim Pinheiros é um bairro residencial conhecido de Quatro Barras. Reformas internas, forros e divisórias em construção a seco são procurados por moradores da região.', focus: 'reformas internas, forros e divisórias' },
+  { slug: 'jardim-patricia-quatro-barras', name: 'Jardim Patrícia', place: 'no Jardim Patrícia, em Quatro Barras', context: 'O Jardim Patrícia é uma região residencial conhecida de Quatro Barras, com áreas mais espaçadas. Ampliações e estruturas leves em steel frame aparecem nas obras do bairro.', focus: 'ampliações e estruturas leves em steel frame' },
+  { slug: 'jardim-santa-rosa-campina-grande-do-sul', name: 'Jardim Santa Rosa', place: 'no Jardim Santa Rosa, em Campina Grande do Sul', context: 'O Jardim Santa Rosa é um bairro residencial conhecido de Campina Grande do Sul. Reformas, forros e paredes de drywall são demandas comuns de casas e comércios da região.', focus: 'reformas, forros e paredes de drywall' },
+  { slug: 'jardim-florida-campina-grande-do-sul', name: 'Jardim Flórida', place: 'no Jardim Flórida, em Campina Grande do Sul', context: 'O Jardim Flórida é uma região residencial conhecida de Campina Grande do Sul. Divisórias, ampliações e estruturas leves em construção a seco são usos típicos na região.', focus: 'divisórias, ampliações e estruturas leves' },
 ];
 
 export const CITIES_RMC = [
@@ -1772,6 +1796,26 @@ export const SERVICES: Service[] = [
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: 'b19',
+    title: "Lã de vidro e lã de rocha para drywall em Curitiba: isolamento",
+    excerpt: "Manta, espessura e densidade mudam o resultado: entenda como escolher o isolamento da parede e do forro antes de comprar.",
+    img: '/blog/la-isolamento-drywall-curitiba.svg',
+    imageAlt: 'Foto realista de manta de lã mineral encaixada entre montantes metálicos de parede de drywall em Curitiba',
+    imageCaption: 'Imagem ilustrativa gerada por IA • KY Drywall, Rod. BR-277, 3641 - Cajuru, Curitiba - (41) 3528-4232',
+    tag: 'Drywall',
+    date: 'Dez 2026'
+  },
+  {
+    id: 'b20',
+    title: "Chapa cimentícia para steel frame em Curitiba: fechamento externo",
+    excerpt: "A chapa cimentícia fecha a fachada do steel frame: veja onde ela entra, o que conferir e como cotar os materiais.",
+    img: '/blog/chapa-cimenticia-steel-frame-curitiba.svg',
+    imageAlt: 'Foto realista de chapas cimentícias sendo parafusadas na fachada de casa em steel frame em Curitiba',
+    imageCaption: 'Imagem ilustrativa gerada por IA • KY Drywall, Rod. BR-277, 3641 - Cajuru, Curitiba - (41) 3528-4232',
+    tag: 'Steel Frame',
+    date: 'Dez 2026'
+  },
   {
     id: 'b17',
     title: "Parede de drywall em Curitiba: como planejar espessura e isolamento",
