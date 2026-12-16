@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b21": {
+    "highlights": [
+      "Furos pequenos e trincas de junta costumam ser reparo localizado, sem trocar a parede.",
+      "Mancha de umidade pede encontrar a origem do vazamento antes de qualquer massa.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "O que a manutenção resolve sem obra grande", "content": "Parede e forro de drywall aceitam reparo localizado: furos pequenos, cantos amassados, parafusos saltados e trincas finas nas juntas são corrigidos com massa, fita e lixamento, mantendo o restante do sistema. Por isso a manutenção do drywall costuma ser mais simples que a de alvenaria, desde que o dano não tenha atingido a estrutura de perfis nem encharcado a chapa." },
+      { "title": "Furo pequeno, furo grande: remendo ou troca de chapa", "content": "Furos de maçaneta e impactos pontuais são fechados com um remendo de chapa apoiado por dentro, tela e massa de acabamento. Quando o dano é extenso, com chapa quebrada em vários pontos ou perfil amassado, o corte e a troca do trecho da chapa dão resultado melhor que camadas de massa. Guarde a medida do trecho e o tipo da chapa (ST, RU ou RF) antes de cotar o material do reparo." },
+      { "title": "Trincas nas juntas: causas comuns", "content": "Trinca que volta sempre no mesmo lugar costuma indicar movimentação da estrutura, junta feita sem fita adequada ou massa aplicada em camada grossa demais. O reparo correto reabre a junta, reaplica a fita e a massa em camadas finas, respeitando a secagem entre elas. Se a trinca acompanha porta ou janela, vale conferir o reforço do vão com o instalador." },
+      { "title": "Umidade e mofo: quando a manutenção vira troca", "content": "Chapa de gesso que ficou úmida por vazamento perde resistência e pode manchar mesmo depois da pintura. Primeiro elimine a origem da água, deixe o conjunto secar e avalie: mancha superficial em chapa firme pode receber fundo e pintura; chapa mole, esfarelando ou com mofo recorrente deve ser cortada e trocada, de preferência pelo tipo indicado para o ambiente." },
+      { "title": "Como cotar os materiais do reparo na KY", "content": "Anote o tamanho do dano, o tipo de chapa da parede e o endereço da obra — em Curitiba ou na Região Metropolitana — e envie para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere chapa, massa, fita, tela e acessórios do reparo e confirma retirada ou entrega junto com o atendimento." }
+    ],
+    "faq": [
+      { "question": "Todo furo em drywall precisa trocar a chapa inteira?", "answer": "Não. Furos pequenos e médios são fechados com remendo de chapa, tela e massa. A troca do trecho só é necessária quando o dano é extenso ou a chapa perdeu resistência." },
+      { "question": "Trinca na junta do drywall volta depois do reparo?", "answer": "Se a causa for só o acabamento, o reparo com fita e massa em camadas resolve. Trinca que reaparece pode indicar movimentação da estrutura ou do vão, que precisa ser avaliada junto com o reparo." },
+      { "question": "Quais materiais compro para um reparo simples?", "answer": "Em geral: pedaço de chapa do mesmo tipo, massa para juntas, fita ou tela, parafusos e lixa. Envie a medida do dano pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista. Disponibilidade e preço são confirmados no atendimento." }
+    ]
+  },
+  "b22": {
+    "highlights": [
+      "O quantitativo começa pela área real da parede ou do forro, descontando vãos combinados.",
+      "Chapas se calculam por face: parede com duas faces dobra a área de chapa.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Comece pelas medidas: comprimento, altura e vãos", "content": "Meça o comprimento e a altura de cada parede ou a área do forro e anote portas, janelas e vãos que não recebem chapa. É esse levantamento que define quantas chapas, quantos perfis e quanta lã entram na obra — em Curitiba e na Região Metropolitana, a KY recebe listas assim todos os dias para conferir antes da compra." },
+      { "title": "Chapas: calcule por face e pelo tamanho da peça", "content": "Divida a área de cada face pela área útil da chapa escolhida: parede divisória tem duas faces, parede encostada em alvenaria pode ter uma, e o forro tem a área do teto. O resultado raramente é um número fechado, porque cortes de altura e de vãos quebram a peça — por isso o cálculo por face, e não só pela área do ambiente, evita faltar chapa no meio da montagem." },
+      { "title": "Perfis, parafusos, massa e fita: o que entra na conta", "content": "Guias acompanham o perímetro, montantes seguem o espaçamento do projeto, e parafusos, massa e fita acompanham a área de chapa. Lã isolante, quando prevista, cobre a mesma área interna da parede. Anotar esses itens separados por sistema (parede, forro, fechamento) facilita a conferência da lista e a comparação de orçamentos." },
+      { "title": "Margem para cortes e perdas sem exagero", "content": "Toda obra tem cortes, ajustes de vão e alguma peça danificada no manuseio. Planejar uma margem sobre chapas e perfis — maior em ambientes com muitos recortes e menor em paredes retas e longas — evita a segunda viagem à loja sem transformar sobra em estoque parado. Quem compra na KY pode ajustar a margem com a equipe informando o formato dos ambientes." },
+      { "title": "Como cotar o quantitativo na KY", "content": "Envie as medidas das paredes e forros, o tipo de chapa de cada ambiente e o endereço da obra para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere o quantitativo de chapas, perfis, lã e acessórios, aponta o que costuma faltar nesse tipo de lista e confirma retirada ou entrega no atendimento." }
+    ],
+    "faq": [
+      { "question": "Como calculo quantas chapas de drywall preciso?", "answer": "Some a área de cada face da parede ou do forro, desconte os vãos combinados e divida pela área da chapa escolhida, prevendo margem para cortes. Envie as medidas que a KY confere a conta com você." },
+      { "question": "Parede de drywall usa chapa dos dois lados?", "answer": "Divisórias sim: a estrutura de perfis recebe chapa nas duas faces, e a lã isolante vai entre elas. Já o revestimento de uma parede existente usa uma face só." },
+      { "question": "A KY confere minha lista antes da compra?", "answer": "Sim, envie medidas e o tipo de cada ambiente pelo WhatsApp ou ligue (41) 3528-4232. A equipe confere chapas, perfis e acessórios e confirma disponibilidade, preço, frete e prazo no atendimento." }
+    ]
+  },
   "b19": {
     "highlights": [
       "Lã de vidro e lã de rocha isolam som e temperatura dentro da parede e do forro.",

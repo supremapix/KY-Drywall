@@ -8,6 +8,8 @@ const EXPANSION_SLUGS_2 = ['costeira-araucaria','fazenda-velha-araucaria','capel
 const EXPANSION_SLUGS_3 = ['cidade-jardim-sao-jose-dos-pinhais','cruzeiro-sao-jose-dos-pinhais','ipe-sao-jose-dos-pinhais','costeira-sao-jose-dos-pinhais','aristocrata-sao-jose-dos-pinhais','rio-pequeno-sao-jose-dos-pinhais','borda-do-campo-sao-jose-dos-pinhais','fatima-colombo','osasco-colombo','menino-deus-quatro-barras','borda-do-campo-quatro-barras','jardim-primavera-piraquara','planta-deodoro-piraquara','jardim-schaffer-curitiba','bairro-novo-curitiba','adrianopolis','cerro-azul','doutor-ulysses','tunas-do-parana','itaperucu-centro','rio-branco-do-sul-centro','campo-magro-centro','sao-joao-batista-campo-magro','timoneira-campina-grande-do-sul'];
 const EXPANSION_SLUGS_4 = ['vila-sandra-curitiba','vila-formosa-curitiba','vila-torres-curitiba','vila-camargo-curitiba','santo-antonio-sao-jose-dos-pinhais','jardim-independencia-sao-jose-dos-pinhais','aguas-belas-sao-jose-dos-pinhais','paloma-colombo','vila-zumbi-dos-palmares-colombo','jardim-monza-colombo','jardim-claudia-pinhais','jardim-karla-pinhais','jardim-condor-araucaria','vila-angelica-araucaria','jardim-busmayer-campo-largo','vila-solene-campo-largo','jardim-santa-maria-almirante-tamandare','vila-brasilia-almirante-tamandare','jardim-veneza-fazenda-rio-grande','jardim-brasil-fazenda-rio-grande','jardim-bela-vista-piraquara','vila-vicente-macedo-piraquara','jardim-sao-pedro-quatro-barras','vila-florestal-quatro-barras'];
 const EXPANSION_SLUGS_5 = ['vila-sao-paulo-curitiba', 'jardim-paranaense-curitiba', 'vila-rex-curitiba', 'vila-acropole-curitiba', 'colonia-rio-grande-sao-jose-dos-pinhais', 'sao-domingos-sao-jose-dos-pinhais', 'jardim-campo-alto-colombo', 'monte-castelo-colombo', 'jardim-amelia-pinhais', 'vila-amelia-pinhais', 'jardim-tupi-araucaria', 'campina-da-barra-araucaria', 'aguas-claras-campo-largo', 'jardim-florestal-campo-largo', 'jardim-paraiso-almirante-tamandare', 'tangua-almirante-tamandare', 'jardim-santarem-fazenda-rio-grande', 'jardim-palmeiras-fazenda-rio-grande', 'jardim-santa-monica-piraquara', 'planta-aracatuba-piraquara', 'jardim-pinheiros-quatro-barras', 'jardim-patricia-quatro-barras', 'jardim-santa-rosa-campina-grande-do-sul', 'jardim-florida-campina-grande-do-sul'];
+const EXPANSION_SLUGS_6 = ['vila-nossa-senhora-da-luz-curitiba', 'vila-osternack-curitiba', 'vila-caiua-curitiba', 'moradias-rio-bonito-curitiba', 'quississana-sao-jose-dos-pinhais', 'pedro-moro-sao-jose-dos-pinhais', 'boneca-do-iguacu-sao-jose-dos-pinhais', 'atuba-colombo', 'canguiri-colombo', 'maua-colombo', 'estancia-pinhais', 'vila-taruma-pinhais', 'sabia-araucaria', 'thomaz-coelho-araucaria', 'rivabem-campo-largo', 'botiatuva-campo-largo', 'colonia-sao-venancio-almirante-tamandare', 'aracatuba-campina-grande-do-sul', 'estados-fazenda-rio-grande', 'pioneiros-fazenda-rio-grande', 'sao-cristovao-piraquara', 'vila-macedo-piraquara', 'jardim-graciosa-quatro-barras', 'jardim-itau-itaperucu'];
+
 const LASTMOD = {
   '/': '2026-12-05',
   '/steel-frame': '2026-12-05',
@@ -18,7 +20,9 @@ const LASTMOD = {
   '/produtos': '2026-12-11',
   '/blog/b11': '2026-12-11',
   '/blog/b12': '2026-12-11',
-  '/blog': '2026-12-15',
+  '/blog': '2026-12-16',
+  '/blog/b21': '2026-12-16',
+  '/blog/b22': '2026-12-16',
   '/blog/b19': '2026-12-15',
   '/blog/b20': '2026-12-15',
   '/blog/b17': '2026-12-14',
@@ -29,6 +33,7 @@ const LASTMOD = {
   '/blog/b14': '2026-12-12',
 };
 const lastmodFor = route => LASTMOD[route]
+  || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_6.includes(route.split('/')[2])) ? '2026-12-16' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_5.includes(route.split('/')[2])) ? '2026-12-15' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_4.includes(route.split('/')[2])) ? '2026-12-14' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_3.includes(route.split('/')[2])) ? '2026-12-13' : undefined)
