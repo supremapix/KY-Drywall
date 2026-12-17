@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b23": {
+    "highlights": [
+      "Área comercial de alto tráfego pede chapa e proteção pensadas para impacto, não só acabamento bonito.",
+      "Cantos, rodapés e trechos de estoque e circulação são os pontos que mais sofrem.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Por que loja e área comercial desgastam mais a parede", "content": "Em lojas, mercados, farmácias e áreas comerciais de alto tráfego em Curitiba e na Região Metropolitana, a parede de drywall recebe impacto de carrinhos, caixas, paletes, limpeza frequente e fluxo constante de público. O sistema continua indicado para esse uso, mas a especificação muda em relação à divisória de escritório comum: é o conjunto de chapa, estrutura, reforços e proteções de canto e rodapé que define a durabilidade no dia a dia do comércio." },
+      { "title": "Chapa, estrutura e reforços para área de impacto", "content": "Nos trechos de maior circulação e manuseio de mercadoria, o projeto pode prever chapas de maior resistência ao impacto, montantes com espaçamento menor e reforços internos onde vão prateleiras, balcões, televisores e equipamentos. Provadores, estoques e áreas de caixa também pedem planejamento de instalações elétricas e de rede antes do fechamento, para não abrir a parede pronta depois." },
+      { "title": "Proteções que evitam manutenção toda hora", "content": "Cantoneiras de proteção nos cantos vivos, rodapés resistentes, faixas de proteção na altura de carrinhos e acabamentos laváveis reduzem o dano mais comum do alto tráfego: o canto amassado e a marca de impacto na altura da cintura. Esses itens custam pouco perto do reparo repetido e devem entrar na lista de materiais desde o início, não como improviso depois da inauguração." },
+      { "title": "Reforma com a loja funcionando", "content": "A construção a seco é aliada de quem reforma sem fechar as portas: a montagem gera menos entulho e menos poeira de obra úmida, e pode ser programada por etapas ou fora do horário de pico, conforme o combinado com a loja. Em shoppings e galerias de Curitiba, confirme com a administração do condomínio comercial as regras de horário, acesso de materiais e proteção de áreas comuns antes de fechar a compra." },
+      { "title": "Como cotar os materiais da área comercial na KY", "content": "Envie as medidas das paredes, a altura, o tipo de comércio e os trechos de maior impacto (estoque, caixa, circulação) e o endereço da obra para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere chapas, perfis, reforços, cantoneiras e acessórios do sistema e confirma retirada ou entrega junto com o atendimento." }
+    ],
+    "faq": [
+      { "question": "Drywall aguenta loja com muito movimento?", "answer": "Aguenta quando especificado para o uso: chapa adequada ao impacto, estrutura e reforços nos pontos de carga e proteções de canto e rodapé nos trechos de circulação. Descreva o tipo de comércio para a composição ser indicada." },
+      { "question": "Dá para reformar a loja sem fechar?", "answer": "Em muitos casos, sim: a obra a seco gera menos entulho e pode ser feita por etapas. O cronograma depende do espaço, das regras do condomínio comercial e do horário combinado com a loja." },
+      { "question": "Quais materiais entram na lista de uma parede comercial?", "answer": "Chapas adequadas ao ambiente e ao impacto, guias, montantes, parafusos, fita e massa, reforços internos e proteções de canto e rodapé. Envie medidas e o tipo de comércio pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista." }
+    ]
+  },
+  "b24": {
+    "highlights": [
+      "Ampliação lateral em steel frame cria cômodo novo sem ocupar a casa com obra úmida.",
+      "Fundação do anexo e ligação com a casa existente são definidas em projeto.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Ampliar para o lado: quando o steel frame faz sentido", "content": "Quem precisa de um quarto a mais, um home office, uma suíte ou uma área gourmet em Curitiba e na Região Metropolitana e tem espaço lateral ou nos fundos do terreno avalia a ampliação em steel frame pela leveza dos perfis de aço galvanizado, pela montagem a seco e pelo menor entulho em volta de uma casa que continua habitada durante a obra. Diferente do segundo pavimento, a ampliação lateral constrói ao lado do que já existe — mas a ligação entre o novo e o antigo é o ponto mais delicado do projeto." },
+      { "title": "Fundação do anexo e ligação com a casa existente", "content": "O anexo precisa de fundação própria dimensionada pelo responsável técnico, compatível com o solo e com as cargas da nova estrutura. Na junção com a casa existente, o projeto define como a estrutura nova se apoia e se veda contra a antiga, o tratamento da diferença de movimentação entre os dois sistemas e os arremates de cobertura e impermeabilização desse encontro — é ali que nasce a maioria das infiltrações de ampliações mal planejadas." },
+      { "title": "Fechamentos, cobertura e conforto do cômodo novo", "content": "As paredes do anexo seguem o sistema do steel frame: estrutura de perfis, lã isolante nos vãos, chapa cimentícia por fora com o acabamento previsto e drywall por dentro. A cobertura pode ser estrutura metálica com o telhado definido em projeto. No clima de Curitiba, com noites frias, o conforto do cômodo novo depende das camadas de isolamento e vedação, não só do nome do sistema." },
+      { "title": "Regularização e projeto vêm antes da compra", "content": "Ampliação aumenta a área construída do imóvel e, em geral, precisa de projeto e aprovação conforme as regras do município — Curitiba e cada cidade da Região Metropolitana têm seus procedimentos. Com o projeto aprovado e a lista do responsável técnico em mãos, a compra dos materiais fica objetiva: perfis, chapas, lã, parafusos e acessórios conferidos item a item, sem sobra de peça incompatível." },
+      { "title": "Como cotar os materiais da ampliação na KY", "content": "Envie o projeto ou as medidas do anexo, a altura, a posição de portas e janelas e o endereço da obra para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere perfis, chapas cimentícias, chapas de drywall, lã e acessórios e confirma retirada ou entrega programada junto com o atendimento." }
+    ],
+    "faq": [
+      { "question": "Ampliação em steel frame precisa de fundação?", "answer": "Sim. O anexo tem estrutura e cargas próprias e precisa de fundação dimensionada por responsável técnico, além do projeto da ligação com a casa existente." },
+      { "question": "Preciso aprovar a ampliação na prefeitura?", "answer": "Em geral, sim: aumentar a área construída exige projeto e aprovação conforme as regras do município. Confirme o procedimento da sua cidade antes de iniciar a obra." },
+      { "question": "A KY vende os materiais da ampliação inteira?", "answer": "A KY trabalha com materiais para steel frame e drywall em Curitiba: perfis, chapas, lã e acessórios. Envie a lista do projeto pelo WhatsApp ou ligue (41) 3528-4232 para conferir disponibilidade e entrega." }
+    ]
+  },
   "b21": {
     "highlights": [
       "Furos pequenos e trincas de junta costumam ser reparo localizado, sem trocar a parede.",
