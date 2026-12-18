@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b25": {
+    "highlights": [
+      "Sanca e forro rebaixado pedem estrutura própria: tabica, perfis F530 e tirantes dimensionados pelo instalador.",
+      "O rasgo de luz e os pontos de LED se definem antes do fechamento, não depois da pintura.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Sanca aberta, fechada ou invertida: o que muda", "content": "A sanca é o detalhe do forro rebaixado de drywall que cria o rasgo de luz indireta: na sanca aberta, a abertura fica voltada para o centro do ambiente; na fechada, o rasgo fica junto da parede; na invertida, a luz rebate a partir de um afastamento do teto. Em salas e quartos de Curitiba e da Região Metropolitana, a escolha muda o efeito da iluminação e a altura útil do forro, por isso o desenho da sanca entra no projeto antes da compra dos perfis e das chapas." },
+      { "title": "Estrutura do forro: tabica, F530 e tirantes", "content": "O forro rebaixado se apoia em tabicas no perímetro, perfis F530 (canal) espaçados conforme o vão, pendurais e tirantes ligados à laje ou à estrutura do telhado. A chapa de drywall do forro é a ST comum na maioria dos ambientes secos; em cozinhas e áreas de serviço, o instalador avalia a chapa adequada ao ambiente. Cortineiro embutido, rasgos para LED e vãos de luminária pedem reforços e recortes previstos na estrutura, não improvisados depois." },
+      { "title": "Iluminação embutida: defina os pontos antes de fechar", "content": "Fita ou perfil de LED na sanca, spots no campo do forro, pendente sobre a mesa e cortineiro iluminado têm uma coisa em comum: a fiação e os drivers precisam estar posicionados antes do fechamento das chapas. Marque com o eletricista os pontos, os interruptores e os acessos para manutenção; abrir forro pronto para corrigir ponto esquecido é o retrabalho mais comum nesse tipo de obra." },
+      { "title": "Acabamento: juntas, massa e pintura", "content": "Depois do fechamento, as juntas recebem fita e massa em camadas finas, com lixamento entre elas, e os cantos da sanca pedem cantoneira para não trincar no encontro com a parede. A pintura do forro usa fundo apropriado para gesso acartonado. Em apartamentos, confirme com o condomínio os horários de obra e o uso do elevador para subir chapas, que têm 1,20 m de largura e comprimento conforme o modelo." },
+      { "title": "Como cotar o forro e a sanca na KY", "content": "Envie as medidas do ambiente, o desenho da sanca (aberta, fechada ou invertida), a altura do rebaixo e os pontos de luz previstos para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere chapas, tabicas, perfis F530, tirantes, parafusos, fita e massa e confirma retirada ou entrega junto com o atendimento." }
+    ],
+    "faq": [
+      { "question": "Qual a diferença entre sanca aberta e fechada?", "answer": "Na sanca aberta, o rasgo de luz fica voltado para o centro do ambiente; na fechada, junto da parede, com a luz rebatendo no teto. O efeito muda, mas os materiais são os mesmos: chapas, tabicas, perfis e tirantes do forro." },
+      { "question": "Forro rebaixado de drywall pode ter LED e spots?", "answer": "Pode. Os pontos de luz, a fiação e os drivers devem ser definidos e instalados antes do fechamento das chapas, com os recortes previstos na estrutura do forro." },
+      { "question": "Quais materiais entram no forro com sanca?", "answer": "Chapas de drywall, tabica perimetral, perfis F530, pendurais e tirantes, parafusos, fita e massa para juntas e cantoneiras. Envie as medidas pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista." }
+    ]
+  },
+  "b26": {
+    "highlights": [
+      "Divisória de drywall cria quarto, home office ou suíte sem carga de alvenaria sobre a laje.",
+      "Lã entre os montantes, porta e instalações se planejam antes do fechamento das chapas.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Quando criar um quarto com divisória faz sentido", "content": "Sala ampla que vira quarto e sala, quarto grande que ganha um home office, suíte improvisada para um familiar: em apartamentos e casas de Curitiba e da Região Metropolitana, a divisória de drywall resolve essas mudanças sem o peso e o entulho de uma parede de alvenaria. A parede nova é leve, monta rápido e, se um dia a planta mudar de novo, pode ser removida com muito menos obra." },
+      { "title": "Estrutura e chapas: a base do cômodo novo", "content": "A divisória nasce das guias fixadas no piso e no teto e dos montantes verticais que recebem as chapas dos dois lados. A largura do perfil define a espessura final da parede e o espaço para a lã e as instalações. Nos trechos onde vão porta, prateleiras, televisão ou armário embutido, o projeto prevê reforços internos antes do fechamento — pendurar carga pesada só na chapa é o erro que mais gera reparo nesse tipo de parede." },
+      { "title": "Lã, porta e instalações: o que entra antes de fechar", "content": "A manta de lã mineral entre os montantes reduz a passagem de som entre o quarto novo e o ambiente vizinho e ajuda no conforto térmico nas noites frias de Curitiba. A porta pede batente e reforço do vão dimensionados na estrutura, e tomadas, interruptores e pontos de rede devem ser passados antes do fechamento da segunda face. Listar esses itens antes da compra evita abrir a parede pronta." },
+      { "title": "Regras do condomínio e da planta do imóvel", "content": "Em apartamentos, confirme no condomínio os horários de obra, o elevador de serviço para subir chapas e perfis e eventuais exigências para alteração interna. Mudanças que mexem em área molhada, fachada ou estrutura não são divisória simples e pedem responsável técnico. Para a divisória interna seca, o cuidado é registrar medidas, posição da porta e pontos elétricos num desenho simples antes de cotar." },
+      { "title": "Como cotar os materiais do quarto novo na KY", "content": "Envie o comprimento e a altura da divisória, a posição e a largura da porta, os pontos elétricos previstos e o endereço da obra para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere guias, montantes, chapas, lã, parafusos, fita e massa e confirma retirada ou entrega programada junto com o atendimento." }
+    ],
+    "faq": [
+      { "question": "Divisória de drywall aguenta porta e armário?", "answer": "Aguenta quando o vão da porta e os pontos de carga recebem reforços internos previstos antes do fechamento das chapas. Descreva o que será pendurado ou embutido para a composição ser indicada." },
+      { "question": "O quarto novo fica com isolamento de som?", "answer": "A lã mineral entre os montantes, somada às duas faces de chapa e à vedação dos encontros, reduz bem a passagem de som entre os ambientes. A porta e as frestas também influenciam o resultado." },
+      { "question": "Quais materiais compro para criar um cômodo?", "answer": "Guias, montantes, chapas para as duas faces, lã isolante, parafusos, fita e massa, além de batente e reforços do vão da porta. Envie as medidas pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa." }
+    ]
+  },
   "b23": {
     "highlights": [
       "Área comercial de alto tráfego pede chapa e proteção pensadas para impacto, não só acabamento bonito.",

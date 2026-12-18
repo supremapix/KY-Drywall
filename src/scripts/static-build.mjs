@@ -11,6 +11,8 @@ const EXPANSION_SLUGS_5 = ['vila-sao-paulo-curitiba', 'jardim-paranaense-curitib
 const EXPANSION_SLUGS_6 = ['vila-nossa-senhora-da-luz-curitiba', 'vila-osternack-curitiba', 'vila-caiua-curitiba', 'moradias-rio-bonito-curitiba', 'quississana-sao-jose-dos-pinhais', 'pedro-moro-sao-jose-dos-pinhais', 'boneca-do-iguacu-sao-jose-dos-pinhais', 'atuba-colombo', 'canguiri-colombo', 'maua-colombo', 'estancia-pinhais', 'vila-taruma-pinhais', 'sabia-araucaria', 'thomaz-coelho-araucaria', 'rivabem-campo-largo', 'botiatuva-campo-largo', 'colonia-sao-venancio-almirante-tamandare', 'aracatuba-campina-grande-do-sul', 'estados-fazenda-rio-grande', 'pioneiros-fazenda-rio-grande', 'sao-cristovao-piraquara', 'vila-macedo-piraquara', 'jardim-graciosa-quatro-barras', 'jardim-itau-itaperucu'];
 const EXPANSION_SLUGS_7 = ['jardim-boa-vista-campo-magro', 'passauna-campo-magro', 'vila-sao-pedro-rio-branco-do-sul', 'vila-velha-rio-branco-do-sul', 'nossa-senhora-de-fatima-rio-branco-do-sul', 'aviacao-sao-jose-dos-pinhais', 'bom-jesus-sao-jose-dos-pinhais', 'ina-sao-jose-dos-pinhais', 'ouro-fino-sao-jose-dos-pinhais', 'jardim-adriana-colombo', 'jardim-das-gracas-colombo', 'vila-liberdade-colombo', 'vila-leonice-curitiba', 'alianca-curitiba', 'centro-pinhais', 'vila-perneta-pinhais', 'porto-das-laranjeiras-araucaria', 'tindiquera-araucaria', 'vila-bancaria-campo-largo', 'ouro-verde-campo-largo', 'jardim-graziela-almirante-tamandare', 'santa-terezinha-fazenda-rio-grande', 'jardim-esmeralda-piraquara', 'jardim-eugenia-maria-campina-grande-do-sul'];
 
+const EXPANSION_SLUGS_8 = ['vila-pompeia-curitiba','vila-sabara-curitiba','vila-verde-curitiba','conjunto-parigot-de-souza-curitiba','centro-sao-jose-dos-pinhais','sao-pedro-sao-jose-dos-pinhais','del-rey-sao-jose-dos-pinhais','rio-verde-colombo','campo-pequeno-colombo','embu-colombo','guarani-colombo','bonilauri-pinhais','jardim-atuba-pinhais','sao-vicente-araucaria','barigui-araucaria','estacao-araucaria','cercadinho-campo-largo','aparecida-campo-largo','botiatuba-almirante-tamandare','jardim-roma-almirante-tamandare','santa-maria-fazenda-rio-grande','jardim-das-laranjeiras-piraquara','santa-luzia-quatro-barras','jardim-daher-campina-grande-do-sul'];
+
 const LASTMOD = {
   '/': '2026-12-05',
   '/steel-frame': '2026-12-05',
@@ -21,7 +23,9 @@ const LASTMOD = {
   '/produtos': '2026-12-11',
   '/blog/b11': '2026-12-11',
   '/blog/b12': '2026-12-11',
-  '/blog': '2026-12-17',
+  '/blog': '2026-12-18',
+  '/blog/b25': '2026-12-18',
+  '/blog/b26': '2026-12-18',
   '/blog/b23': '2026-12-17',
   '/blog/b24': '2026-12-17',
   '/blog/b21': '2026-12-16',
@@ -36,6 +40,7 @@ const LASTMOD = {
   '/blog/b14': '2026-12-12',
 };
 const lastmodFor = route => LASTMOD[route]
+  || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_8.includes(route.split('/')[2])) ? '2026-12-18' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_7.includes(route.split('/')[2])) ? '2026-12-17' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_6.includes(route.split('/')[2])) ? '2026-12-16' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_5.includes(route.split('/')[2])) ? '2026-12-15' : undefined)
