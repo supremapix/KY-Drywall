@@ -1854,8 +1854,6 @@ export const EXPANSION_LOCATIONS: ExpansionLocation[] = [
   { slug: 'vila-fatima-quatro-barras', name: 'Vila Fátima', place: 'na Vila Fátima, em Quatro Barras', context: 'A Vila Fátima é uma localidade de Quatro Barras, com moradias e serviços de bairro em cidade cercada por áreas verdes da Serra do Mar. Reformas internas, divisórias e isolamento entre ambientes em drywall estão entre os usos mais procurados na vila, e a KY fornece chapas, perfis e massas para essas obras.', focus: 'reformas internas, divisórias e isolamento' },
 ];
 
-];
-
 export const CITIES_RMC = [
   "Curitiba", "Pinhais", "São José dos Pinhais", "Colombo", "Araucária", "Campo Largo",
   "Almirante Tamandaré", "Fazenda Rio Grande", "Piraquara", "Quatro Barras", "Campina Grande do Sul",
