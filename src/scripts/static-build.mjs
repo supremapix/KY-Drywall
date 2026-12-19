@@ -13,6 +13,8 @@ const EXPANSION_SLUGS_7 = ['jardim-boa-vista-campo-magro', 'passauna-campo-magro
 
 const EXPANSION_SLUGS_8 = ['vila-pompeia-curitiba','vila-sabara-curitiba','vila-verde-curitiba','conjunto-parigot-de-souza-curitiba','centro-sao-jose-dos-pinhais','sao-pedro-sao-jose-dos-pinhais','del-rey-sao-jose-dos-pinhais','rio-verde-colombo','campo-pequeno-colombo','embu-colombo','guarani-colombo','bonilauri-pinhais','jardim-atuba-pinhais','sao-vicente-araucaria','barigui-araucaria','estacao-araucaria','cercadinho-campo-largo','aparecida-campo-largo','botiatuba-almirante-tamandare','jardim-roma-almirante-tamandare','santa-maria-fazenda-rio-grande','jardim-das-laranjeiras-piraquara','santa-luzia-quatro-barras','jardim-daher-campina-grande-do-sul'];
 
+const EXPANSION_SLUGS_9 = ['moradias-augusta-curitiba','barro-preto-sao-jose-dos-pinhais','italia-sao-jose-dos-pinhais','aruja-sao-jose-dos-pinhais','cristal-sao-jose-dos-pinhais','jurema-sao-jose-dos-pinhais','sao-cristovao-sao-jose-dos-pinhais','arruda-colombo','palmital-colombo','sao-dimas-colombo','rincao-colombo','boqueirao-araucaria','chapada-araucaria','vila-nova-araucaria','cachoeira-araucaria','guajuvira-araucaria','pacotuba-almirante-tamandare','parque-sao-jorge-almirante-tamandare','jardim-monte-santo-almirante-tamandare','roca-nova-piraquara','vila-franca-piraquara','jardim-dos-estados-quatro-barras','lageado-quatro-barras','vila-fatima-quatro-barras'];
+
 const LASTMOD = {
   '/': '2026-12-05',
   '/steel-frame': '2026-12-05',
@@ -23,7 +25,9 @@ const LASTMOD = {
   '/produtos': '2026-12-11',
   '/blog/b11': '2026-12-11',
   '/blog/b12': '2026-12-11',
-  '/blog': '2026-12-18',
+  '/blog': '2026-12-19',
+  '/blog/b27': '2026-12-19',
+  '/blog/b28': '2026-12-19',
   '/blog/b25': '2026-12-18',
   '/blog/b26': '2026-12-18',
   '/blog/b23': '2026-12-17',
@@ -40,6 +44,7 @@ const LASTMOD = {
   '/blog/b14': '2026-12-12',
 };
 const lastmodFor = route => LASTMOD[route]
+  || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_9.includes(route.split('/')[2])) ? '2026-12-19' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_8.includes(route.split('/')[2])) ? '2026-12-18' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_7.includes(route.split('/')[2])) ? '2026-12-17' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_6.includes(route.split('/')[2])) ? '2026-12-16' : undefined)

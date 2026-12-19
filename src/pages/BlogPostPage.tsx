@@ -42,6 +42,92 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b27": {
+    "highlights": [
+        "Drywall entrega teto liso, sanca e iluminação embutida; PVC modular entrega acesso fácil às instalações e manutenção por placas.",
+        "A escolha muda por ambiente: umidade, acabamento desejado e necessidade de abrir o forro depois.",
+        "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+        {
+            "title": "Os dois forros resolvem problemas diferentes",
+            "content": "Quem compara forro de drywall e forro de PVC em Curitiba costuma olhar só o preço da placa, mas os sistemas são diferentes: o drywall forma um teto contínuo de gesso acartonado, com acabamento liso, pintura e possibilidade de sanca e iluminação embutida; o PVC modular é montado em placas ou réguas encaixadas em estrutura própria, que podem ser removidas para acessar tubulações e fiação acima do forro. Entender essa diferença evita comprar o material certo para o ambiente errado."
+        },
+        {
+            "title": "Onde o drywall costuma ser a melhor escolha",
+            "content": "Salas, quartos e corredores de apartamentos e casas pedem o acabamento do forro de drywall: teto liso, pintura na cor da parede, rasgos de luz, cortineiro embutido e melhor sensação de isolamento com lã sobre o forro. A estrutura usa tabica perimetral, perfis F530, pendurais e tirantes, e os pontos de luz precisam ser definidos antes do fechamento das chapas."
+        },
+        {
+            "title": "Onde o PVC modular costuma ser a melhor escolha",
+            "content": "Áreas de serviço, banheiros, cozinhas de comércio, estoques e ambientes onde o acesso às instalações acontece com frequência combinam com o forro modular de PVC: as placas são leves, resistem bem à umidade do ambiente e podem ser retiradas e recolocadas para manutenção de tubulação, válvula ou fiação. Em lojas e escritórios, o forro modular também facilita trocar uma placa danificada sem refazer o teto inteiro."
+        },
+        {
+            "title": "Umidade, fogo e regras do condomínio: confira antes",
+            "content": "Em áreas molhadas, o instalador avalia a chapa e o sistema adequados ao vapor e à limpeza do ambiente; em prédios e comércios, exigências de reação ao fogo e regras do condomínio ou do condomínio comercial podem limitar materiais em rotas de fuga e áreas comuns. Confirme essas condições para o produto especificado antes de fechar a lista — é a etapa que mais evita retrabalho e troca de material no meio da obra."
+        },
+        {
+            "title": "Como cotar o forro certo na KY",
+            "content": "Envie a área de cada ambiente, o tipo de forro pensado para cada um, a altura do rebaixo e os pontos de luz previstos para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere chapas, perfis e tirantes do drywall ou placas e estrutura do PVC modular, ambiente por ambiente, e confirma retirada ou entrega junto com o atendimento."
+        }
+    ],
+    "faq": [
+        {
+            "question": "Forro de PVC pode ir na sala e no quarto?",
+            "answer": "Pode, mas o acabamento é diferente: o PVC mostra as emendas das placas ou réguas, enquanto o drywall entrega teto liso pintado, com sanca e iluminação embutida. A escolha depende do acabamento que você espera e da necessidade de acessar instalações."
+        },
+        {
+            "question": "Qual forro é melhor para banheiro e área de serviço?",
+            "answer": "O PVC modular costuma ser indicado nesses ambientes pela resistência à umidade e pela facilidade de remover placas para manutenção. No drywall, o instalador avalia a chapa adequada ao ambiente antes da compra."
+        },
+        {
+            "question": "Quais materiais entram em cada forro?",
+            "answer": "No drywall: chapas, tabica, perfis F530, pendurais, tirantes, parafusos, fita e massa. No PVC modular: placas ou réguas de PVC e a estrutura de sustentação do sistema. Envie as medidas pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista por ambiente."
+        }
+    ]
+},
+  "b28": {
+    "highlights": [
+        "A porta de correr embutida corre para dentro da parede: o kit metálico substitui parte da estrutura da divisória.",
+        "Largura da folha, sentido de abertura e instalações no trecho da porta se definem antes do fechamento.",
+        "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+        {
+            "title": "Como funciona a porta que some dentro da parede",
+            "content": "Na divisória de drywall com porta de correr embutida, a folha desliza sobre um trilho superior e se recolhe dentro de um kit metálico instalado no lugar dos montantes daquele trecho da parede. O resultado libera o espaço de giro da porta convencional — ganho real em banheiros, closets, lavabos e quartos pequenos de apartamentos em Curitiba e na Região Metropolitana. Como a porta ocupa o interior da parede, nada pode atravessar aquele trecho depois de pronto."
+        },
+        {
+            "title": "O kit e a estrutura: o que muda na divisória",
+            "content": "O kit de embutir tem caixilho metálico dimensionado para a largura e a altura da folha, trilho e roldanas. A divisória ao redor segue com guias e montantes, e os encontros entre o kit e a estrutura pedem reforços e nivelamento cuidadosos: kit fora de prumo é a causa clássica de porta raspando ou travando. A espessura final da parede precisa ser compatível com o kit escolhido, por isso o modelo se define antes da compra dos perfis."
+        },
+        {
+            "title": "Nada de tomada ou cano no caminho da folha",
+            "content": "Interruptores, tomadas, pontos de rede e tubulações não podem passar pelo trecho onde a folha se recolhe. No projeto da divisória, esses pontos são deslocados para os trechos fixos da parede, e os pontos de fixação de quadros, espelhos e suportes do lado da porta também precisam ser mapeados — um parafuso no lugar errado pode atingir a folha dentro da parede."
+        },
+        {
+            "title": "Folha, batente e acabamento",
+            "content": "A folha pode ser de madeira ou do material previsto no projeto, com puxador embutido ou de concha para recolher por completo. Batentes e guarnições fazem a transição entre a porta e a parede pintada, e a pintura do trecho segue o mesmo tratamento de juntas do restante da divisória. Em áreas úmidas, como banheiros, avalie a folha e os componentes adequados ao vapor do ambiente."
+        },
+        {
+            "title": "Como cotar os materiais da porta embutida na KY",
+            "content": "Envie o comprimento e a altura da divisória, a largura da folha desejada, o sentido de abertura e os pontos elétricos previstos para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere a compatibilidade do kit com a espessura da parede, guias, montantes, chapas e acessórios, e confirma retirada ou entrega programada junto com o atendimento."
+        }
+    ],
+    "faq": [
+        {
+            "question": "Qual a largura mínima da parede para a porta embutida?",
+            "answer": "O trecho precisa acomodar o vão da folha mais o espaço de recolhimento dela dentro da parede, com o kit compatível com a espessura da divisória. Envie as medidas do ambiente para a composição ser conferida antes da compra."
+        },
+        {
+            "question": "Dá para colocar tomada na parede da porta de correr?",
+            "answer": "Não no trecho onde a folha se recolhe. Tomadas, interruptores e tubulações devem ficar nos trechos fixos da divisória, o que se define no desenho antes do fechamento das chapas."
+        },
+        {
+            "question": "A KY vende o kit e os materiais da divisória?",
+            "answer": "A KY trabalha com materiais para drywall em Curitiba: perfis, chapas, acessórios e componentes do sistema. Envie as medidas e a largura da folha pelo WhatsApp ou ligue (41) 3528-4232 para conferir a lista e a disponibilidade do kit."
+        }
+    ]
+},
   "b25": {
     "highlights": [
       "Sanca e forro rebaixado pedem estrutura própria: tabica, perfis F530 e tirantes dimensionados pelo instalador.",
