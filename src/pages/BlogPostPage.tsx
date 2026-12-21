@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b29": {
+    "highlights": [
+      "A lã mineral entre os montantes é o que separa a call do home office do barulho da sala.",
+      "Tomadas, ponto de rede e reforço para prateleiras e TV entram antes do fechamento das chapas.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Por que o home office pede uma divisória de verdade", "content": "Trabalhar da sala ou do quarto compartilhado cobra preço em concentração: reunião com barulho de televisão, criança atravessando a câmera, eco em ambiente aberto. Em apartamentos e casas de Curitiba e da Região Metropolitana, a divisória de drywall cria um ambiente fechado, com porta e isolamento, sem o peso e o entulho de uma parede de alvenaria — e pode ser removida no futuro se a planta mudar de novo." },
+      { "title": "Isolamento acústico: lã, chapas e vedação", "content": "O silêncio do home office nasce do conjunto: montantes com lã mineral no vão interno, chapas dos dois lados e vedação dos encontros com piso, teto e paredes. Quem faz muitas chamadas pode avaliar com o instalador a composição com mais massa e a porta com vedação adequada, porque a porta costuma ser o ponto mais fraco do isolamento. Tomadas dos dois lados da mesma parede devem ser desencontradas para não criar ponte de som." },
+      { "title": "Elétrica, rede e reforços: defina antes de fechar", "content": "Mesa de trabalho pede tomadas na altura certa, ponto de rede cabeada ou passagem para o roteador, iluminação do ambiente e, conforme o caso, reforço interno para prateleiras, monitor articulado ou televisão de apresentações. Tudo isso se posiciona na estrutura antes do fechamento da segunda face: abrir parede pronta para passar um cabo é o retrabalho mais comum nesse tipo de obra." },
+      { "title": "Porta, luz natural e regras do condomínio", "content": "A porta do home office pode ser de giro ou de correr, com batente e reforços previstos no vão. Se o novo ambiente não tem janela, avalie com o instalador a ventilação e a iluminação artificial, porque ambiente de trabalho sem luz natural cansa rápido. Em apartamentos, confirme no condomínio os horários de obra e o elevador de serviço para subir chapas e perfis antes de agendar a entrega." },
+      { "title": "Como cotar os materiais do home office na KY", "content": "Envie o comprimento e a altura da divisória, a posição da porta, os pontos elétricos e de rede previstos e o endereço da obra para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere guias, montantes, chapas, lã, parafusos, fita e massa e confirma retirada ou entrega programada junto com o atendimento." }
+    ],
+    "faq": [
+      { "question": "Divisória de drywall isola o barulho para trabalhar de casa?", "answer": "Isola bem quando combina lã mineral entre os montantes, chapas dos dois lados e vedação dos encontros. A porta e as tomadas desencontradas completam o resultado acústico do home office." },
+      { "question": "Dá para passar rede e tomadas dentro da divisória?", "answer": "Dá. Os conduítes, caixas e pontos são posicionados na estrutura antes do fechamento das chapas. Liste os pontos previstos para a composição ser indicada corretamente." },
+      { "question": "Quais materiais compro para o home office de drywall?", "answer": "Guias, montantes, chapas para as duas faces, lã isolante, parafusos, fita e massa, além de batente e reforços do vão da porta. Envie as medidas pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa." }
+    ]
+  },
+  "b30": {
+    "highlights": [
+      "A edícula em steel frame monta sobre fundação leve e dispensa a obra pesada de alvenaria no quintal.",
+      "Fechamento externo pede placa cimentícia ou OSB com membrana; por dentro, drywall.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Edícula e área gourmet: o anexo que a família usa toda semana", "content": "Um quarto de hóspedes, o escritório no quintal, a área gourmet com churrasqueira ou o ateliê: a edícula resolve a falta de espaço sem mudar de casa. Em Curitiba e na Região Metropolitana, o steel frame virou a forma mais rápida de construir esse anexo, porque a estrutura de aço galvanizado é leve, chega cortada nas medidas do projeto e monta sem o entulho de uma obra convencional." },
+      { "title": "Fundação leve e estrutura de aço galvanizado", "content": "Por ser leve, a construção em steel frame trabalha com fundação mais simples, como radier ou sapatas definidas pelo projeto e pelo solo do terreno. Sobre a base nivelada e impermeabilizada sobem os painéis de perfis galvanizados, com contraventamentos que dão rigidez ao conjunto. A cobertura acompanha o mesmo sistema, com estrutura dimensionada para a telha escolhida e para as chuvas de Curitiba." },
+      { "title": "Fechamentos: fora cimentícia e OSB, dentro drywall", "content": "Na face externa, a sequência usual combina placa cimentícia ou OSB com membrana hidrófuga e o revestimento final; no meio, a lã garante o conforto térmico e acústico; por dentro, o drywall recebe o acabamento. No banheiro da edícula e na área da churrasqueira, o instalador define as chapas e proteções adequadas a umidade e calor antes da compra dos materiais." },
+      { "title": "Licença, recuos e instalações do anexo", "content": "Construção nova no lote precisa respeitar recuos, taxa de ocupação e as regras de licenciamento da prefeitura do município — confirme antes de fechar o projeto. Água, esgoto e elétrica da edícula se ligam às redes da casa e devem ser previstos no desenho, junto com a posição de portas, janelas e da bancada gourmet, para a lista de materiais sair completa." },
+      { "title": "Como cotar os materiais da edícula na KY", "content": "Envie as medidas do anexo, o desenho ou a planta quando tiver, o tipo de cobertura e o endereço da obra para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere perfis estruturais, placas cimentícias, OSB, membranas, lã, chapas internas e fixações e confirma retirada ou entrega programada junto com o atendimento." }
+    ],
+    "faq": [
+      { "question": "Edícula em steel frame precisa de fundação?", "answer": "Precisa, mas leve: radier ou sapatas definidos pelo projeto e pelo solo, com a base nivelada e impermeabilizada antes da montagem dos painéis de aço galvanizado." },
+      { "question": "Quais placas fecham a edícula por fora e por dentro?", "answer": "Por fora, placa cimentícia ou OSB com membrana hidrófuga e revestimento; por dentro, drywall sobre a lã de isolamento. Áreas molhadas e a churrasqueira pedem definição específica do instalador." },
+      { "question": "Preciso de licença para construir uma edícula?", "answer": "Construções novas no lote seguem recuos, taxa de ocupação e licenciamento da prefeitura do município. Confirme as regras antes do projeto e envie as medidas pelo WhatsApp ou ligue (41) 3528-4232 para cotar os materiais." }
+    ]
+  },
   "b27": {
     "highlights": [
         "Drywall entrega teto liso, sanca e iluminação embutida; PVC modular entrega acesso fácil às instalações e manutenção por placas.",

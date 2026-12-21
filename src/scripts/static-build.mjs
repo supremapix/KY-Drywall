@@ -15,6 +15,8 @@ const EXPANSION_SLUGS_8 = ['vila-pompeia-curitiba','vila-sabara-curitiba','vila-
 
 const EXPANSION_SLUGS_9 = ['moradias-augusta-curitiba','barro-preto-sao-jose-dos-pinhais','italia-sao-jose-dos-pinhais','aruja-sao-jose-dos-pinhais','cristal-sao-jose-dos-pinhais','jurema-sao-jose-dos-pinhais','sao-cristovao-sao-jose-dos-pinhais','arruda-colombo','palmital-colombo','sao-dimas-colombo','rincao-colombo','boqueirao-araucaria','chapada-araucaria','vila-nova-araucaria','cachoeira-araucaria','guajuvira-araucaria','pacotuba-almirante-tamandare','parque-sao-jorge-almirante-tamandare','jardim-monte-santo-almirante-tamandare','roca-nova-piraquara','vila-franca-piraquara','jardim-dos-estados-quatro-barras','lageado-quatro-barras','vila-fatima-quatro-barras'];
 
+const EXPANSION_SLUGS_10 = ['conjunto-atenas-curitiba','moradias-belem-curitiba','vila-esperanca-curitiba','jardim-gabineto-curitiba','colonia-murici-sao-jose-dos-pinhais','colonia-zacarias-sao-jose-dos-pinhais','campo-largo-da-roseira-sao-jose-dos-pinhais','alto-da-cruz-colombo','jardim-parana-colombo','vila-nova-colombo','taruma-pinhais','centro-araucaria','centro-campo-largo','jardim-esmeralda-campo-largo','centro-fazenda-rio-grande','jardim-greenfield-fazenda-rio-grande','centro-almirante-tamandare','jardim-holandes-piraquara','centro-piraquara','centro-quatro-barras','jardim-cecilia-campina-grande-do-sul','centro-campina-grande-do-sul','centro-mandirituba','centro-lapa'];
+
 const LASTMOD = {
   '/': '2026-12-05',
   '/steel-frame': '2026-12-05',
@@ -25,7 +27,9 @@ const LASTMOD = {
   '/produtos': '2026-12-11',
   '/blog/b11': '2026-12-11',
   '/blog/b12': '2026-12-11',
-  '/blog': '2026-12-19',
+  '/blog': '2026-12-21',
+  '/blog/b29': '2026-12-21',
+  '/blog/b30': '2026-12-21',
   '/blog/b27': '2026-12-19',
   '/blog/b28': '2026-12-19',
   '/blog/b25': '2026-12-18',
@@ -44,6 +48,7 @@ const LASTMOD = {
   '/blog/b14': '2026-12-12',
 };
 const lastmodFor = route => LASTMOD[route]
+  || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_10.includes(route.split('/')[2])) ? '2026-12-21' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_9.includes(route.split('/')[2])) ? '2026-12-19' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_8.includes(route.split('/')[2])) ? '2026-12-18' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_7.includes(route.split('/')[2])) ? '2026-12-17' : undefined)
