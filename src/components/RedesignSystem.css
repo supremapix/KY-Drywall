@@ -37,19 +37,36 @@ html{scroll-padding-bottom:calc(100px + var(--ky-cookie-height,0px))}
 .ky-credit-heart{color:#d31219}.ky-r-credit{flex-wrap:wrap;gap:8px;padding-bottom:24px}
 @media(prefers-reduced-motion:no-preference){.ky-credit-heart{animation:ky-soft-pulse 1.5s infinite}.ky-share-cluster>button{animation:ky-soft-pulse 3s 3}.ky-whatsapp-float:hover svg{animation:ky-soft-pulse 1s infinite}@keyframes ky-soft-pulse{50%{filter:drop-shadow(0 0 5px #d3121955);transform:scale(1.04)}}}
 
-.ky-image-caption{display:block;background:#202321;color:white!important;font-size:10px;line-height:1.4;padding:5px 8px;position:relative;z-index:1}.aspect-video:has(>.ky-image-caption){position:relative}.aspect-video>.ky-image-caption{position:absolute;bottom:0;left:0;right:0}.ky-r-guide-grid .ky-image-caption{margin:0}
+.ky-image-caption{display:block;background:#fff;color:#475569;font-size:.75rem;line-height:1.4;font-weight:400;padding:.25rem .5rem;text-align:right;z-index:1}.ky-image-caption:empty{display:none}.aspect-video:has(>.ky-image-caption:not(:empty)){position:relative}.aspect-video>.ky-image-caption:not(:empty){position:absolute;bottom:.375rem;right:.375rem;left:auto;max-width:calc(100% - .75rem);width:max-content;border-radius:.25rem;padding:.2rem .45rem}.ky-r-guide-grid .ky-image-caption{margin:0}
 
-/* Reserve a real viewport row for persistent controls, instead of covering page content. */
+
+/* Conteúdo ocupa toda a área útil; os controles flutuam sem barra branca. */
 .ky-viewport{height:100vh;height:100dvh;overflow:hidden}
-.ky-page-scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scroll-padding-block:20px; padding-bottom:var(--ky-cookie-height,0px)}
-.ky-light .ky-action-bar{flex:none;position:relative;z-index:70;height:calc(72px + env(safe-area-inset-bottom,0px));min-height:72px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:row;align-items:center;justify-content:space-between;background:#fff;border-top:1px solid #d4d8ce;box-shadow:0 -2px 12px #2023210d}
-.ky-light .ky-share-cluster,.ky-light .ky-contact-cluster{position:relative;left:auto;right:auto;bottom:auto;display:flex;flex-direction:row;align-items:center;gap:10px}
-.ky-light .ky-contact-cluster>button{flex:none}
-.ky-light .ky-share-panel{bottom:62px;max-height:calc(100dvh - 100px)}
-.ky-light .ky-whatsapp-panel{position:absolute;right:0;bottom:62px;max-height:calc(100dvh - 100px)}
-.ky-light:has(.ky-action-bar) .ky-page-scroll{scrollbar-gutter:stable}
-@media(max-width:480px){.ky-light .ky-action-bar{gap:10px}.ky-light .ky-contact-cluster{gap:8px}}
-.ky-light .ky-action-bar{margin-bottom:var(--ky-cookie-height,0px)}
-.ky-page-scroll{padding-bottom:0}
-
+.ky-page-scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scroll-padding-block:20px 84px;padding-bottom:0;margin-bottom:var(--ky-cookie-height,0px)}
 .ky-light.ky-viewport{padding-bottom:0}
+.ky-light .ky-action-bar{position:fixed;left:0;right:0;bottom:var(--ky-cookie-height,0px);z-index:70;display:flex;flex-direction:row;align-items:flex-end;justify-content:space-between;flex-wrap:nowrap;min-height:0;height:auto;margin:0;padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px));background:transparent;border:0;box-shadow:none;pointer-events:none}
+.ky-light .ky-share-cluster,.ky-light .ky-contact-cluster{position:relative;left:auto;right:auto;bottom:auto;display:flex;flex-direction:row;align-items:center;gap:10px;pointer-events:auto}
+.ky-light .ky-contact-cluster>button{flex:none}
+.ky-light .ky-share-panel{bottom:62px;max-height:calc(100dvh - 100px - var(--ky-cookie-height,0px))}
+.ky-light .ky-whatsapp-panel{position:absolute;right:0;bottom:62px;max-height:calc(100dvh - 100px - var(--ky-cookie-height,0px))}
+.ky-light:has(.ky-action-bar) .ky-page-scroll{scrollbar-gutter:stable}
+.ky-light .ky-r-footer{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+@media(max-width:480px){.ky-light .ky-action-bar{gap:10px}.ky-light .ky-contact-cluster{gap:8px}}
+
+/* Letreiro contínuo de contatos KY, com pausa, foco e alternativa estática. */
+.ky-site-topbar.ky-contact-ticker{height:48px;max-width:100%;display:flex;align-items:stretch;padding:0;overflow:hidden;box-sizing:border-box;background:linear-gradient(90deg,#9d1118,#d31219 55%,#9d1118)!important;color:#fff;border-bottom:1px solid #ffffff40!important}
+.ky-ticker-toggle{flex:0 0 48px;min-width:48px;min-height:46px;display:flex;align-items:center;justify-content:center;background:#202321;color:#fff;border:0;border-right:1px solid #ffffff40;cursor:pointer}
+.ky-ticker-toggle:focus-visible,.ky-ticker-group>a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.ky-ticker-viewport{flex:1;min-width:0;overflow:hidden;position:relative}
+.ky-ticker-track{display:flex;width:max-content;height:100%;animation:ky-ticker-scroll 26s linear infinite;will-change:transform}
+.ky-ticker-group{display:flex;flex:0 0 auto;min-width:100vw;align-items:center;justify-content:space-around;gap:42px;padding:0 22px;box-sizing:border-box;white-space:nowrap}
+.ky-ticker-group>a{display:inline-flex;flex-shrink:0;min-height:44px;align-items:center;gap:9px;padding:0 12px;color:#fff;font-size:15px;font-weight:750;text-decoration:none;border-radius:4px}
+.ky-ticker-group>a svg{flex-shrink:0}
+.ky-ticker-group>a:hover,.ky-ticker-group>a:focus-visible{background:#202321;color:#fff;text-decoration:underline;text-underline-offset:3px}
+@keyframes ky-ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ky-ticker-viewport:hover .ky-ticker-track,.ky-ticker-viewport:active .ky-ticker-track{animation-play-state:paused}
+.ky-contact-ticker[data-paused="true"] .ky-ticker-viewport,.ky-ticker-viewport:focus-within{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.ky-contact-ticker[data-paused="true"] .ky-ticker-track,.ky-ticker-viewport:focus-within .ky-ticker-track{animation:none;transform:none;will-change:auto}
+.ky-contact-ticker[data-paused="true"] .ky-ticker-clone,.ky-ticker-viewport:focus-within .ky-ticker-clone{display:none}
+@media(max-width:640px){.ky-ticker-group{gap:24px;padding:0 14px}.ky-ticker-group>a{font-size:14px;padding:0 8px}.ky-ticker-track{animation-duration:22s}}
+@media(prefers-reduced-motion:reduce){.ky-ticker-toggle{display:none}.ky-ticker-viewport{overflow-x:auto;overflow-y:hidden}.ky-ticker-track{animation:none!important;transform:none;will-change:auto}.ky-ticker-clone{display:none}}
