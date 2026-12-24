@@ -3,7 +3,7 @@ import { useDialogFocus } from './useDialogFocus';
 
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronRight, ShoppingCart, Phone, Mail, Home, Building2, Wrench, Package, MessageCircle, BookOpen, MapPin, HelpCircle } from 'lucide-react';
+import { Menu, X, ChevronRight, ShoppingCart, Phone, Mail, Home, Building2, Wrench, Package, MessageCircle, BookOpen, MapPin, HelpCircle, Pause, Play } from 'lucide-react';
 import { NAV_ITEMS, SITE_ASSETS, COMPANY_INFO } from '../constants';
 import { QuoteItem } from '../types';
 import QuoteDrawer from './QuoteDrawer';
@@ -21,6 +21,7 @@ const MENU_ICONS: Record<string, React.ReactNode> = {
 
 const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [tickerPaused, setTickerPaused] = useState(false);
   const [expandedItem, setExpandedItem] = useState<string | null>(null);
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
   const [quoteCount, setQuoteCount] = useState(0);
@@ -75,25 +76,38 @@ const Header: React.FC = () => {
 
   return (
     <>
-      {/* Top bar */}
-      <div className="ky-site-topbar bg-[#D31219] text-white py-2 px-4 sticky top-0 z-[60] border-b border-white/10">
-        <div className="max-w-7xl mx-auto flex justify-between items-center text-xs font-bold uppercase tracking-wider">
-          <div className="flex items-center gap-4 md:gap-8">
-            <a href={`tel:${COMPANY_INFO.phone.replace(/\D/g, '')}`} className="flex items-center gap-2 hover:text-slate-200 transition-colors">
-              <Phone size={14} />
-              <span>{COMPANY_INFO.phone}</span>
-            </a>
-            <a href={`mailto:${COMPANY_INFO.email}`} className="hidden sm:flex items-center gap-2 hover:text-slate-200 transition-colors">
-              <Mail size={14} />
-              <span>{COMPANY_INFO.email}</span>
-            </a>
+      {/* Letreiro superior: contatos existentes e endereço oficial, com pausa. */}
+      <div className="ky-site-topbar ky-contact-ticker sticky top-0 z-[60]" data-paused={tickerPaused ? "true" : "false"}>
+        <button
+          type="button"
+          className="ky-ticker-toggle"
+          aria-label={tickerPaused ? "Retomar letreiro de contatos" : "Pausar letreiro de contatos"}
+          aria-pressed={tickerPaused}
+          onClick={() => setTickerPaused(value => !value)}
+        >
+          {tickerPaused ? <Play size={17} aria-hidden="true" /> : <Pause size={17} aria-hidden="true" />}
+        </button>
+        <div className="ky-ticker-viewport" role="region" aria-label="Contatos da KY">
+          <div className="ky-ticker-track">
+            {[false, true].map(clone => (
+              <div key={clone ? "copia" : "principal"} className={`ky-ticker-group${clone ? " ky-ticker-clone" : ""}`} aria-hidden={clone ? true : undefined}>
+                <a href={`tel:${COMPANY_INFO.phone.replace(/\D/g, '')}`} tabIndex={clone ? -1 : undefined}>
+                  <Phone size={18} aria-hidden="true" /> <span>{COMPANY_INFO.phone}</span>
+                </a>
+                <a href={`mailto:${COMPANY_INFO.email}`} tabIndex={clone ? -1 : undefined}>
+                  <Mail size={18} aria-hidden="true" /> <span>{COMPANY_INFO.email}</span>
+                </a>
+                <a href={COMPANY_INFO.mapsUrl} target="_blank" rel="noopener noreferrer" tabIndex={clone ? -1 : undefined}>
+                  <MapPin size={18} aria-hidden="true" /> <span>{COMPANY_INFO.address}</span>
+                </a>
+              </div>
+            ))}
           </div>
-          <div className="hidden lg:block opacity-90 text-xs">Materiais & Consulta de Entrega — Curitiba e RMC</div>
         </div>
       </div>
 
       {/* Main header */}
-      <header className="ky-site-header sticky top-[36px] z-50 bg-white shadow-md border-b border-slate-200">
+      <header className="ky-site-header sticky top-[48px] z-50 bg-white shadow-md border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
           <Link to="/" className="flex items-center focus:outline-none focus:ring-2 focus:ring-[#D31219] rounded-md" onClick={() => setIsMenuOpen(false)}>
             <img
