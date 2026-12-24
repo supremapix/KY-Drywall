@@ -65,8 +65,8 @@ html{scroll-padding-bottom:calc(100px + var(--ky-cookie-height,0px))}
 .ky-ticker-group>a:hover,.ky-ticker-group>a:focus-visible{background:#202321;color:#fff;text-decoration:underline;text-underline-offset:3px}
 @keyframes ky-ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .ky-ticker-viewport:hover .ky-ticker-track,.ky-ticker-viewport:active .ky-ticker-track{animation-play-state:paused}
-.ky-contact-ticker[data-paused="true"] .ky-ticker-viewport,.ky-ticker-viewport:focus-within{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
-.ky-contact-ticker[data-paused="true"] .ky-ticker-track,.ky-ticker-viewport:focus-within .ky-ticker-track{animation:none;transform:none;will-change:auto}
-.ky-contact-ticker[data-paused="true"] .ky-ticker-clone,.ky-ticker-viewport:focus-within .ky-ticker-clone{display:none}
+.ky-contact-ticker[data-paused="true"] .ky-ticker-viewport,.ky-ticker-viewport:has(a:focus-visible){overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.ky-contact-ticker[data-paused="true"] .ky-ticker-track,.ky-ticker-viewport:has(a:focus-visible) .ky-ticker-track{animation:none;transform:none;will-change:auto}
+.ky-contact-ticker[data-paused="true"] .ky-ticker-clone,.ky-ticker-viewport:has(a:focus-visible) .ky-ticker-clone{display:none}
 @media(max-width:640px){.ky-ticker-group{gap:24px;padding:0 14px}.ky-ticker-group>a{font-size:14px;padding:0 8px}.ky-ticker-track{animation-duration:22s}}
 @media(prefers-reduced-motion:reduce){.ky-ticker-toggle{display:none}.ky-ticker-viewport{overflow-x:auto;overflow-y:hidden}.ky-ticker-track{animation:none!important;transform:none;will-change:auto}.ky-ticker-clone{display:none}}
