@@ -1,13 +1,71 @@
 {
-  "/": ["drywall Curitiba", "loja de drywall Curitiba", "construção a seco Curitiba"],
-  "/produtos": ["material drywall Curitiba", "onde comprar material para Steel Frame"],
-  "/servicos/drywall": ["instalação drywall Curitiba", "parede drywall Curitiba", "forro drywall Curitiba"],
-  "/steel-frame": ["steel frame Curitiba", "construção steel frame Curitiba", "estrutura steel frame"],
-  "/servicos/telhado-steel": ["telhado steel frame"],
-  "/servicos/shingle": ["telha shingle Curitiba"],
-  "/servicos/pvc-modular": ["forro PVC Curitiba"],
-  "/drywall-em/cajuru": ["drywall Cajuru"],
-  "/contato": ["drywall Região Metropolitana de Curitiba", "como solicitar orçamento"],
-  "/faq": ["o que é drywall", "quanto custa drywall", "drywall ou alvenaria", "o que é Steel Frame", "o que é telha Shingle"],
-  "/links": ["KY Drywall canais oficiais"]
+  "/": [
+    "drywall Curitiba",
+    "loja de drywall Curitiba",
+    "construção a seco Curitiba"
+  ],
+  "/produtos": [
+    "material drywall Curitiba",
+    "onde comprar material para Steel Frame"
+  ],
+  "/servicos/drywall": [
+    "instalação de drywall em Curitiba",
+    "material para instalação drywall",
+    "parede drywall Curitiba"
+  ],
+  "/steel-frame": [
+    "steel frame Curitiba",
+    "construção steel frame Curitiba",
+    "estrutura steel frame"
+  ],
+  "/servicos/telhado-steel": [
+    "telhado steel frame"
+  ],
+  "/servicos/shingle": [
+    "telha shingle Curitiba"
+  ],
+  "/servicos/pvc-modular": [
+    "forro PVC Curitiba"
+  ],
+  "/drywall-em/cajuru": [
+    "drywall Cajuru"
+  ],
+  "/contato": [
+    "drywall Região Metropolitana de Curitiba",
+    "como solicitar orçamento"
+  ],
+  "/faq": [
+    "o que é drywall",
+    "quanto custa drywall",
+    "drywall ou alvenaria",
+    "o que é Steel Frame",
+    "o que é telha Shingle"
+  ],
+  "/links": [
+    "KY Drywall canais oficiais"
+  ],
+  "/servicos/drywall-preco-m2": [
+    "drywall Curitiba preço m2",
+    "drywall preço m² instalado Curitiba",
+    "preço chapa drywall",
+    "orçamento drywall"
+  ],
+  "/servicos/distribuidora-de-drywall": [
+    "distribuidora de drywall em Curitiba",
+    "fornecedor de drywall Curitiba",
+    "loja de materiais drywall"
+  ],
+  "/servicos/comparar-lojas-de-drywall": [
+    "drywall Leroy Merlin",
+    "GDS drywall Curitiba",
+    "comparar lojas de drywall"
+  ],
+  "/servicos/forro-de-drywall": [
+    "forro drywall Curitiba",
+    "materiais para forro drywall"
+  ],
+  "/drywall-em/boqueirao": [
+    "drywall Boqueirão",
+    "materiais drywall Boqueirão Curitiba"
+  ]
 }

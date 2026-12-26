@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { FazendaBuyingGuide } from './FazendaBuyingGuide';
 import { CITIES_RMC, normalizeLocationName } from '../constants';
 import { regionalFor, REGIONAL_SOURCE } from '../localRegions';
@@ -23,6 +24,15 @@ export function LocalPlanning({ name, type }: { name: string; type: 'drywall' | 
       <p>{name === 'Curitiba' ? 'Para retirada em Curitiba, consulte a unidade do Cajuru antes de sair. Informe dimensões e quantidades para confirmar um transporte adequado; nem todo veículo comporta chapas e perfis com segurança.' : name === 'Pinhais' ? 'Para uma obra em Pinhais, confirme município, bairro e CEP na cotação. Retirada na loja em Curitiba e entrega no imóvel são opções a consultar separadamente; não considere o transporte incluído no valor dos materiais.' : 'Para uma obra em Colombo, envie o endereço completo e as condições reais de acesso e descarga. Se houver condomínio, portaria ou restrição de horário, informe isso antes da cotação do transporte.'}</p>
       <details className="border-t pt-3"><summary className="font-bold cursor-pointer">Um orçamento por m² já inclui tudo?</summary><p className="pt-3">Não necessariamente. Peça a descrição do sistema, das camadas, do acabamento e dos itens incluídos. A área do cômodo não equivale automaticamente à área de paredes ou forros. A lista deve ser validada por quem especifica e executa o sistema.</p></details>
     </div>}
+    {!steel && <div className="rounded-xl border border-slate-200 p-6 space-y-4"><h3 className="text-xl font-bold">Preço, instalação e compra de drywall para {name}</h3>
+      <p>{name==='Cajuru'?'A loja física KY fica no próprio Cajuru, na Rod. BR-277, 3641. Antes de ir retirar, confirme o tamanho das chapas e dos perfis, a separação do pedido e a capacidade do veículo.':name==='Boqueirão'?'Para obras no Boqueirão, confirme se o endereço é no bairro Boqueirão ou em Alto Boqueirão, Hauer ou outra região próxima. Envie o CEP e as condições de recebimento para consultar transporte desde a loja no Cajuru.':`Para cotar materiais destinados a ${name}, compare a lista por aplicação, informe CEP e escolha retirada ou consulte entrega desde a loja no Cajuru. A mão de obra é um escopo separado.`}</p>
+      <ul className="list-disc pl-5 space-y-2">
+        <li><Link className="underline" to="/servicos/drywall-preco-m2">Preço por m² de drywall: material e instalação</Link></li>
+        <li><Link className="underline" to="/servicos/distribuidora-de-drywall">Loja e fornecimento de placas, perfis e acessórios</Link></li>
+        <li><Link className="underline" to="/servicos/drywall">Materiais para instalação de paredes e divisórias</Link></li>
+        <li><Link className="underline" to="/servicos/forro-de-drywall">Forro de drywall: materiais e orçamento</Link></li>
+        <li><Link className="underline" to="/servicos/comparar-lojas-de-drywall">Como comparar fornecedores de drywall</Link></li>
+      </ul></div>}
     {!steel && name === 'Fazenda Rio Grande' && <FazendaBuyingGuide />}
     <div className="grid sm:grid-cols-2 gap-8">
       <div><h3 className="text-xl font-bold mb-3">{steel ? 'Estrutura e fechamentos' : 'Paredes, forros e revestimentos'}</h3><p>{steel ? 'No Light Steel Framing, perfis estruturais, ancoragens e contraventamentos precisam ser dimensionados em conjunto. Separe a lista da estrutura das listas de fechamento externo, fechamento interno, cobertura e isolamento. Perfis de drywall não substituem perfis estruturais.' : 'Drywall é um sistema de vedação interna, não a estrutura portante da edificação. Separe paredes, forros e revestimentos no levantamento. Registre altura, aberturas, instalações e cargas suspensas; reforços e fixações precisam ser previstos antes de fechar as chapas.'}</p></div>
