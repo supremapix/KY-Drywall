@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b31": {
+    "highlights": [
+      "Antes da primeira chapa, o condomínio precisa autorizar a reforma e liberar o elevador de serviço.",
+      "Divisória, forro e parede de drywall em apartamento seguem as regras de horário e de descarte de cada prédio.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Por que apartamento combina com drywall", "content": "Reformar apartamento em Curitiba pede obra limpa, rápida e com pouco entulho — exatamente o perfil do drywall. Divisórias criam um quarto ou home office, forros rebaixados escondem a iluminação e paredes internas ganham isolamento com lã, tudo com chapas e perfis que sobem pelo elevador de serviço. É o sistema mais usado nas reformas dos prédios do Batel ao Cajuru, do Água Verde ao Bacacheri, porque dispensa a sujeira e o peso de uma parede de alvenaria dentro do apartamento." },
+      { "title": "Regras do condomínio: o que confirmar antes da obra", "content": "Cada condomínio tem regimento próprio: em geral, a reforma precisa ser comunicada à administração, com responsável pela obra identificado, horários permitidos para barulho, uso do elevador de serviço para subir chapas e perfis e regra para retirada de entulho e sobras. Obras que alteram a estrutura do prédio têm exigências próprias, e a divisória interna de drywall, por ser leve e removível, costuma tramitar como reforma interna simples — mas a confirmação é sempre do condomínio, nunca presumida." },
+      { "title": "Logística: elevador, entrega e proteção das áreas comuns", "content": "Chapa de drywall é grande e frágil nas bordas: antes de agendar a entrega, meça o elevador de serviço e o corredor do andar para confirmar que as chapas passam inteiras. Muitos prédios exigem proteção do elevador e do hall durante a subida do material e limitam os dias e horários de entrega. Com a lista fechada e a entrega programada junto ao condomínio, a obra anda sem multa e sem reclamação de vizinho." },
+      { "title": "Materiais da reforma em apartamento", "content": "A lista básica reúne guias e montantes, chapas para as duas faces da divisória ou para o forro, lã de isolamento quando há busca por silêncio, parafusos, fita e massa de junta e cantoneiras. No banheiro e na cozinha, o instalador define a chapa adequada à umidade do ambiente; onde vão armários, televisão ou prateleiras, entram reforços internos previstos antes do fechamento. Porta, batente e rodapé completam a relação conforme o desenho do ambiente." },
+      { "title": "Como cotar os materiais do apartamento na KY", "content": "Envie as medidas dos ambientes, o que será feito em cada um (divisória, forro ou parede), os pontos de elétrica previstos e o bairro do prédio para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232. A equipe confere a lista completa, confirma a disponibilidade e combina retirada ou entrega programada respeitando as regras do seu condomínio." }
+    ],
+    "faq": [
+      { "question": "Preciso de autorização do condomínio para fazer divisória de drywall no apartamento?", "answer": "Na prática, sim: a reforma deve ser comunicada à administração, que informa horários de obra, uso do elevador de serviço e regras de entulho do regimento. A divisória de drywall é leve e removível, mas a confirmação das regras é sempre do condomínio." },
+      { "question": "A chapa de drywall cabe no elevador do prédio?", "answer": "Depende das medidas do elevador de serviço e dos corredores. Meça cabine, porta e hall antes de agendar a entrega para confirmar que as chapas sobem inteiras, e verifique se o prédio exige proteção do elevador." },
+      { "question": "Quais materiais compro para reformar o apartamento com drywall?", "answer": "Guias, montantes, chapas, lã de isolamento, parafusos, fita, massa e cantoneiras, além de batente e reforços onde houver porta ou carga pendurada. Envie as medidas pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa." }
+    ]
+  },
+  "b32": {
+    "highlights": [
+      "O steel frame pesa uma fração da alvenaria e pede fundação mais leve; a alvenaria usa os materiais que toda obra brasileira conhece.",
+      "A montagem a seco é mais rápida e gera menos entulho; a alvenaria avança em etapas úmidas, com cura entre elas.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Dois sistemas, duas lógicas de obra", "content": "Quem vai construir ou ampliar em Curitiba e na Região Metropolitana compara os mesmos dois caminhos: a alvenaria tradicional, de blocos ou tijolos com argamassa, e o steel frame, estrutura de perfis de aço galvanizado fechada com placas. Os dois entregam casa pronta e acabamento igual por dentro; o que muda é o caminho — peso, velocidade, entulho e a lista de materiais de cada etapa." },
+      { "title": "Fundação e peso: onde o steel frame alivia", "content": "A estrutura de aço com fechamentos leves pesa muito menos que paredes de alvenaria, e essa diferença aparece na fundação: projetos em steel frame costumam trabalhar com radier ou sapatas mais simples, definidos pelo engenheiro conforme o solo. Na alvenaria, o peso maior pede fundação proporcional. Em ampliações sobre laje ou sobre a casa existente, o peso reduzido do sistema leve costuma ser o fator decisivo da escolha." },
+      { "title": "Prazos de obra e entulho, em termos práticos", "content": "O steel frame monta por painéis: estrutura, fechamento externo, isolamento e drywall interno avançam em sequência seca, sem tempo de cura de argamassa, e a obra gera pouco entulho. A alvenaria avança por fiadas, com chapisco, reboco e tempos de secagem entre etapas, e produz mais resíduo para caçamba. Em termos gerais, obras equivalentes tendem a ser concluídas mais rápido no sistema a seco — o cronograma exato depende do projeto, da equipe e do clima de Curitiba, e deve ser confirmado com o responsável pela obra." },
+      { "title": "Materiais: o que entra em cada lista", "content": "No steel frame, a lista reúne perfis estruturais galvanizados, placas cimentícias ou OSB e membrana para fora, lã de isolamento, chapas de drywall para dentro, parafusos e fixações próprias do sistema. Na alvenaria, entram blocos ou tijolos, cimento, areia, argamassa, vergalhões e formas das vigas e pilares. Comparar só o material da parede engana: o comparativo justo soma fundação, estrutura, fechamento, isolamento e acabamento dos dois lados." },
+      { "title": "Como decidir e cotar com a KY", "content": "Leve ao responsável pelo projeto o tipo de obra (casa nova, ampliação ou anexo), o terreno e o prazo desejado: a decisão entre steel frame e alvenaria é técnica e local. Para o sistema a seco, envie a planta ou as medidas para a KY Drywall, na Rod. BR-277, 3641, no Cajuru, pelo (41) 3528-4232: a equipe confere perfis, placas, isolamento e chapas da sua lista e confirma retirada ou entrega programada junto com o atendimento." }
+    ],
+    "faq": [
+      { "question": "Steel frame é mais rápido que alvenaria?", "answer": "Em termos gerais, sim: a montagem é seca, por painéis, sem tempos de cura da alvenaria, e gera menos entulho. O cronograma exato depende do projeto, da equipe e do clima, e deve ser confirmado com o responsável pela obra." },
+      { "question": "A fundação do steel frame é mais simples?", "answer": "Costuma ser mais leve, porque a estrutura de aço com placas pesa menos que a alvenaria: radier ou sapatas definidos pelo engenheiro conforme o solo. Em ampliações sobre laje, o peso reduzido costuma decidir a escolha." },
+      { "question": "Quais materiais diferenciam os dois sistemas?", "answer": "O steel frame usa perfis galvanizados, placas cimentícias ou OSB com membrana, lã e drywall interno; a alvenaria usa blocos, cimento, areia, argamassa e aço de vigas e pilares. A KY cota a lista completa do sistema a seco pelo (41) 3528-4232." }
+    ]
+  },
   "b29": {
     "highlights": [
       "A lã mineral entre os montantes é o que separa a call do home office do barulho da sala.",
