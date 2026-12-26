@@ -47,7 +47,7 @@ const LASTMOD = {
   '/blog/b13': '2026-12-12',
   '/blog/b14': '2026-12-12',
 };
-const lastmodFor = route => LASTMOD[route]
+const lastmodFor = route => (route.startsWith('/drywall-em/') || route.startsWith('/regiao-metropolitana') || ['/servicos/drywall-preco-m2','/servicos/distribuidora-de-drywall','/servicos/comparar-lojas-de-drywall','/servicos/drywall','/servicos/forro-de-drywall','/servicos/drywall-gesso-e-fechamentos','/','/servicos'].includes(route) ? '2026-12-26' : undefined) || LASTMOD[route]
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_10.includes(route.split('/')[2])) ? '2026-12-21' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_9.includes(route.split('/')[2])) ? '2026-12-19' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_8.includes(route.split('/')[2])) ? '2026-12-18' : undefined)

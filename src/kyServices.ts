@@ -143,6 +143,10 @@ export const kyRows:Record<KyGroup,KyRow[]> = {
     ]
   ],
   "drywall": [
+    ["drywall-preco-m2","Drywall: preço por m²","paredes","Compare o custo dos materiais, instalação e frete conforme a composição de paredes, divisórias e forros.","Medidas, lista discriminada e endereço da obra","Existe um preço fixo de drywall por m²?","Não. Compare propostas com mesmo escopo e confirme as condições atuais da cotação."],
+    ["distribuidora-de-drywall","Distribuidora e loja de drywall","paredes","Consulte placas, perfis, acessórios e materiais para construção a seco na loja KY no Cajuru.","Referências, quantidades, etapa da obra e CEP","Onde cotar materiais de drywall?","Na KY, Rod. BR-277, 3641, Cajuru; confirme disponibilidade e transporte com a equipe."],
+    ["comparar-lojas-de-drywall","Como comparar lojas de drywall","paredes","Compare propostas de lojas especializadas e home centers pelo mesmo sistema e escopo.","Lista de referências, quantidades e condições de retirada ou entrega","Como comparar ofertas de drywall?","Compare referências, dimensões, quantidades e custo total; não apenas o preço unitário."],
+
     [
       "drywall",
       "Instalação de drywall",
