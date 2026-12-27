@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b33": {
+    "highlights": [
+      "Cozinha e área de serviço pedem chapa resistente à umidade (RU) nas áreas molhadas e chapa standard nas demais paredes.",
+      "Armários aéreos, bancada e coifa precisam de reforço previsto na estrutura antes do fechamento das chapas.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Cozinha em drywall: onde o sistema funciona bem", "content": "A cozinha é um dos ambientes mais reformados de casas e apartamentos em Curitiba, e o drywall resolve bem a criação de paredes novas, o fechamento de vãos e a passagem de instalações sem a sujeira da alvenaria. O segredo está em escolher a chapa certa para cada trecho: perto da pia, do tanque e do box da área de serviço, a umidade pede chapa resistente à umidade; nas demais paredes, a chapa standard cumpre o papel." },
+      { "title": "Chapa RU nas áreas molhadas e chapa standard no restante", "content": "A chapa RU, a verde, é indicada para ambientes sujeitos a umidade e respingos, como cozinha, banheiro e área de serviço. Ela não substitui a impermeabilização onde a norma pede, mas é a base correta para receber revestimento cerâmico nesses ambientes. Delimitar no projeto onde vai cada tipo de chapa evita comprar material errado e retrabalho na obra." },
+      { "title": "Reforços para armários, bancada e coifa", "content": "Armário aéreo cheio de louça, suporte de micro-ondas, coifa e bancada apoiada na parede concentram carga em poucos pontos. Esses reforços — peças de madeira tratada ou perfis adicionais entre montantes — são posicionados durante a montagem da estrutura, antes do fechamento. Liste na cotação tudo o que será pendurado na parede para a KY indicar os reforços junto com chapas e perfis." },
+      { "title": "Instalações de água, esgoto e gás dentro da parede", "content": "A parede de drywall acomoda tubulações de água e esgoto, eletrodutos e pontos de gás nos vãos entre montantes, com acesso facilitado para manutenção futura. O planejamento dos pontos — pia, máquina de lavar, lava-louças, cooktop — acontece antes da compra, porque define furos, reforços e a quantidade de material de cada trecho." },
+      { "title": "Lista de materiais da cozinha em drywall", "content": "A lista básica reúne guias e montantes, chapas RU e standard conforme o ambiente, parafusos, fita e massa para juntas, cantoneiras, lã de isolamento quando houver busca por conforto, e os reforços dos pontos de carga. Envie as medidas e os pontos previstos pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na loja do Cajuru, na Rod. BR-277, 3641, em Curitiba." }
+    ],
+    "faq": [
+      { "question": "Qual chapa de drywall usar na cozinha?", "answer": "Nas áreas molhadas e de respingo, como parede da pia e área de serviço, usa-se a chapa resistente à umidade (RU). Nas demais paredes da cozinha, a chapa standard atende. A KY ajuda a delimitar cada trecho na cotação." },
+      { "question": "Drywall aguenta armário de cozinha pendurado?", "answer": "Aguenta quando o reforço é previsto na estrutura durante a montagem, com peças entre os montantes nos pontos de fixação. Por isso os armários e a bancada entram no planejamento antes do fechamento das chapas." },
+      { "question": "Onde compro os materiais para a cozinha em drywall em Curitiba?", "answer": "Na KY Drywall, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie medidas e pontos previstos pelo WhatsApp ou ligue (41) 3528-4232 para conferir chapas, perfis, reforços e acabamentos." }
+    ]
+  },
+  "b34": {
+    "highlights": [
+      "A casa em steel frame segue uma ordem clara: fundação, estrutura, cobertura, fechamentos, instalações e acabamento.",
+      "Cada fase tem sua lista de materiais — comprar na ordem da obra evita estoque parado e falta de material.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Steel frame em etapas: por que a ordem importa", "content": "Construir uma casa em steel frame em Curitiba ou na Região Metropolitana é montar um kit preciso de perfis de aço galvanizado, placas e isolamentos. Como quase tudo chega cortado e conferido pelo projeto, a obra anda em etapas bem definidas — e a compra dos materiais acompanha essa ordem, fase a fase, sem desperdício." },
+      { "title": "Fase 1 — fundação leve e base nivelada", "content": "A leveza do steel frame permite fundações mais simples, como radier ou sapatas definidas pelo projeto estrutural e pelo estudo do solo. Sobre a base nivelada e impermeabilizada começa a montagem. É nesta fase que se confere o esquadro e o nível que vão guiar todos os painéis da casa." },
+      { "title": "Fase 2 — estrutura de perfis e cobertura", "content": "Os painéis de perfis galvanizados sobem aparafusados, com contraventamentos e ancoragens previstos no projeto. Em seguida entra a estrutura da cobertura, dimensionada para a telha escolhida — shingle, metálica ou outra prevista — e para as chuvas de Curitiba. Com a casa coberta, a obra fica protegida para as fases internas." },
+      { "title": "Fase 3 — fechamento externo e isolamento", "content": "Por fora, o fechamento usa placa cimentícia ou OSB com membrana de proteção, conforme o projeto. Nos vãos da estrutura entram a lã de vidro ou de rocha, responsáveis pelo conforto térmico e acústico da casa. Por dentro, as paredes recebem as chapas de drywall, com chapa RU nos ambientes molhados." },
+      { "title": "Fase 4 — instalações, acabamento e compra por fase", "content": "Com os fechamentos abertos de um lado, elétrica e hidráulica passam pelos vãos sem quebra-quebra; depois vêm o tratamento das juntas, a pintura e os revestimentos. Na KY, a cotação pode ser organizada por fase: perfis e ancoragens primeiro, placas e lãs na sequência, chapas e acabamentos por último. Envie o projeto pelo WhatsApp ou ligue (41) 3528-4232 para montar a lista de cada etapa." }
+    ],
+    "faq": [
+      { "question": "Quais são as etapas de uma casa em steel frame?", "answer": "Fundação leve, montagem da estrutura de perfis, cobertura, fechamento externo com isolamento, instalações internas, fechamento em drywall e acabamento. Cada etapa tem materiais próprios, cotados na ordem da obra." },
+      { "question": "Preciso comprar todos os materiais de uma vez?", "answer": "Não necessariamente. A compra por fases acompanha o cronograma: estrutura primeiro, depois fechamentos e isolamentos, e por fim chapas internas e acabamentos. A KY organiza a lista por etapa a partir do projeto." },
+      { "question": "Onde compro os materiais de steel frame em Curitiba?", "answer": "Na KY Drywall & Steel Frame, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie o projeto pelo WhatsApp ou ligue (41) 3528-4232 para cotar perfis, placas, lãs e chapas de cada fase." }
+    ]
+  },
   "b31": {
     "highlights": [
       "Antes da primeira chapa, o condomínio precisa autorizar a reforma e liberar o elevador de serviço.",

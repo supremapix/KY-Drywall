@@ -17,6 +17,7 @@ const EXPANSION_SLUGS_9 = ['moradias-augusta-curitiba','barro-preto-sao-jose-dos
 
 const EXPANSION_SLUGS_10 = ['conjunto-atenas-curitiba','moradias-belem-curitiba','vila-esperanca-curitiba','jardim-gabineto-curitiba','colonia-murici-sao-jose-dos-pinhais','colonia-zacarias-sao-jose-dos-pinhais','campo-largo-da-roseira-sao-jose-dos-pinhais','alto-da-cruz-colombo','jardim-parana-colombo','vila-nova-colombo','centro-araucaria','centro-campo-largo','jardim-esmeralda-campo-largo','centro-fazenda-rio-grande','jardim-greenfield-fazenda-rio-grande','centro-almirante-tamandare','jardim-holandes-piraquara','centro-piraquara','centro-quatro-barras','jardim-cecilia-campina-grande-do-sul','centro-campina-grande-do-sul','centro-mandirituba','centro-lapa'];
 
+const EXPANSION_SLUGS_12 = ['jardim-roseli-sao-jose-dos-pinhais','jardim-guarani-sao-jose-dos-pinhais','jardim-santa-ana-sao-jose-dos-pinhais','jardim-martinopolis-sao-jose-dos-pinhais','jardim-dom-bosco-sao-jose-dos-pinhais','jardim-santa-catarina-sao-jose-dos-pinhais','libanopolis-sao-jose-dos-pinhais','planta-virginia-sao-jose-dos-pinhais','mariental-lapa','agua-azul-lapa','sao-luiz-do-puruna-balsa-nova','areia-branca-dos-assis-mandirituba','espigao-das-antas-mandirituba','catanduvas-do-sul-contenda','trigolandia-pien','campina-dos-maias-pien','lageado-dos-vieiras-rio-negro','bateias-campo-largo','capelinha-adrianopolis','sete-barras-adrianopolis','barra-do-capivari-bocaiuva-do-sul','espirito-santo-campo-do-tenente','lagoinha-tijucas-do-sul','tabatinga-tijucas-do-sul'];
 const EXPANSION_SLUGS_11 = ['vila-autodromo-curitiba','conjunto-mercurio-curitiba','jardim-solitude-curitiba','vila-trindade-curitiba','vila-marumbi-curitiba','vila-sao-domingos-curitiba','roseira-de-sao-sebastiao-sao-jose-dos-pinhais','academia-sao-jose-dos-pinhais','cachoeira-sao-jose-dos-pinhais','campina-do-taquaral-sao-jose-dos-pinhais','dom-rodrigo-sao-jose-dos-pinhais','miringuava-sao-jose-dos-pinhais','centro-colombo','santa-terezinha-colombo','jardim-ana-rosa-colombo','vila-yara-colombo','jardim-dos-estados-piraquara','vila-juliana-piraquara','jardim-tropical-piraquara','guarituba-central-piraquara','sao-tiago-piraquara','vila-rosa-piraquara','parque-das-aguas-pinhais','borda-do-campo-piraquara'];
 
 const LASTMOD = {
@@ -29,7 +30,9 @@ const LASTMOD = {
   '/produtos': '2026-12-11',
   '/blog/b11': '2026-12-11',
   '/blog/b12': '2026-12-11',
-  '/blog': '2026-12-26',
+  '/blog': '2026-12-27',
+  '/blog/b33': '2026-12-27',
+  '/blog/b34': '2026-12-27',
   '/blog/b31': '2026-12-26',
   '/blog/b32': '2026-12-26',
   '/blog/b29': '2026-12-21',
@@ -52,6 +55,7 @@ const LASTMOD = {
   '/blog/b14': '2026-12-12',
 };
 const lastmodFor = route => (route.startsWith('/drywall-em/') || route.startsWith('/regiao-metropolitana') || ['/servicos/drywall-preco-m2','/servicos/distribuidora-de-drywall','/servicos/comparar-lojas-de-drywall','/servicos/drywall','/servicos/forro-de-drywall','/servicos/drywall-gesso-e-fechamentos','/','/servicos'].includes(route) ? '2026-12-26' : undefined) || LASTMOD[route]
+  || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_12.includes(route.split('/')[2])) ? '2026-12-27' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_11.includes(route.split('/')[2])) ? '2026-12-26' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_10.includes(route.split('/')[2])) ? '2026-12-21' : undefined)
   || (((route.startsWith('/drywall-em/') || route.startsWith('/steel-frame-em/')) && EXPANSION_SLUGS_9.includes(route.split('/')[2])) ? '2026-12-19' : undefined)
