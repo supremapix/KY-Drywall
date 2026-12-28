@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b35": {
+    "highlights": [
+      "O isolamento acústico da parede de drywall nasce da combinação: lã no vão, chapa nas duas faces e vedação dos encontros.",
+      "Chapa dupla e banda acústica nos perfis elevam o desempenho sem trocar o sistema.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Por que a parede de drywall pode isolar bem o som", "content": "A parede de drywall funciona como um sistema massa-mola-massa: as chapas dos dois lados são a massa, e o vão interno com lã funciona como mola que absorve a vibração. É esse conjunto — e não uma peça isolada — que segura a conversa do quarto ao lado, a TV da sala e o barulho do home office nas casas e apartamentos de Curitiba." },
+      { "title": "Lã de vidro ou lã de rocha no vão da parede", "content": "A lã preenche o vão entre os montantes e absorve a energia sonora que atravessa a primeira chapa. A escolha entre lã de vidro e lã de rocha, e a espessura do rolo ou da placa, acompanha a largura do perfil e o nível de silêncio buscado. Vão vazio, sem lã, deixa a parede oca e o som passa com muito mais facilidade." },
+      { "title": "Chapa dupla, banda acústica e vedação dos encontros", "content": "Duas chapas por face aumentam a massa do sistema e melhoram o resultado, principalmente nos sons graves. A banda acústica, fita aplicada nos perfis em contato com piso, teto e paredes, reduz a transmissão pela estrutura. E a vedação dos encontros — rodapé, batente e caixas de elétrica desencontradas entre as faces — fecha os caminhos por onde o som vazaria." },
+      { "title": "Onde o isolamento acústico mais faz diferença", "content": "Quarto de bebê e de casal, home office em apartamento, sala de TV, consultório e estúdio de gravação caseiro são os ambientes que mais pedem a parede reforçada. Em Curitiba, reformas de apartamentos nos bairros centrais e divisórias novas em sobrados geminados são os casos mais comuns atendidos na loja do Cajuru." },
+      { "title": "Lista de materiais da parede acústica e cotação na KY", "content": "A lista reúne guias e montantes, lã de vidro ou de rocha na espessura do perfil, chapas para as duas faces (simples ou duplas), banda acústica, parafusos, fita e massa de junta e selante para os encontros. Envie as medidas da parede e o ambiente pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba." }
+    ],
+    "faq": [
+      { "question": "Qual lã usar para isolamento acústico em drywall?", "answer": "Lã de vidro ou lã de rocha, na espessura compatível com o perfil da parede. As duas absorvem o som no vão interno; a KY indica a opção conforme a largura dos montantes e o ambiente, na cotação pelo (41) 3528-4232." },
+      { "question": "Chapa dupla melhora mesmo o isolamento?", "answer": "Melhora: mais massa nas faces reduz a passagem do som, sobretudo dos graves. Combinada com lã no vão e banda acústica nos perfis, a chapa dupla é o reforço mais usado em quartos e home offices." },
+      { "question": "Onde compro os materiais para parede acústica em Curitiba?", "answer": "Na KY Drywall, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie as medidas e o ambiente pelo WhatsApp ou ligue (41) 3528-4232 para conferir lãs, chapas, perfis e bandas acústicas." }
+    ]
+  },
+  "b36": {
+    "highlights": [
+      "A fundação do steel frame é definida pelo projeto estrutural e pelo solo: radier e sapatas são os caminhos mais comuns.",
+      "Base nivelada, impermeabilizada e com ancoragem correta é o que garante o prumo de todos os painéis da casa.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "A base decide o prumo da casa inteira", "content": "No steel frame, os painéis chegam à obra com medidas precisas do projeto — e é a fundação que recebe esse kit. Um radier fora de nível ou uma guia mal ancorada aparecem depois como porta que não fecha e junta que trinca. Por isso a fase da base, em Curitiba e na Região Metropolitana, merece a mesma atenção da estrutura de aço que vem em seguida." },
+      { "title": "Radier ou sapatas: quem define é o projeto e o solo", "content": "A leveza do sistema permite fundações mais simples que as da alvenaria: o radier, laje de concreto sobre o terreno preparado, é o caminho mais comum nas casas térreas; sapatas com vigas baldrame aparecem quando o solo ou o projeto pedem. A definição é sempre do engenheiro responsável, a partir do estudo do terreno — a KY fornece os materiais da estrutura a partir dessa base pronta." },
+      { "title": "Impermeabilização e guia de arranque", "content": "Sobre a base curada entra a impermeabilização dos trechos em contato com os perfis, que protege o aço galvanizado da umidade do concreto e do solo. A guia de arranque — o perfil de base onde os painéis são fixados — é alinhada e nivelada sobre essa camada, marcando o perímetro exato da casa antes do primeiro painel subir." },
+      { "title": "Ancoragem: química, mecânica e contraventamento inicial", "content": "Os painéis se ligam à fundação por ancoragens previstas no projeto: chumbadores químicos ou mecânicos, barras roscadas e conectores que travam a estrutura contra o vento. A quantidade e a posição de cada ancoragem vêm do cálculo estrutural, e conferir essa lista antes da concretagem evita furo improvisado depois que o radier está pronto." },
+      { "title": "Materiais da fase de base e cotação na KY", "content": "Da base, a lista que passa pela KY reúne guias de arranque, chumbadores e conectores de ancoragem, perfis dos primeiros painéis e os itens de proteção contra umidade indicados no projeto. Envie o projeto pelo WhatsApp ou ligue (41) 3528-4232 para montar a lista da estrutura na KY Drywall, na Rod. BR-277, 3641, no Cajuru, em Curitiba, com retirada ou entrega programada conforme o cronograma da obra." }
+    ],
+    "faq": [
+      { "question": "Steel frame precisa de fundação de concreto?", "answer": "Precisa de uma base definida pelo projeto estrutural — em geral radier ou sapatas com baldrame, mais leves que as da alvenaria porque a estrutura de aço com placas pesa menos. Quem define é o engenheiro, conforme o solo." },
+      { "question": "O que é a guia de arranque no steel frame?", "answer": "É o perfil de base fixado sobre a fundação impermeabilizada, onde os painéis da estrutura são montados. Ela marca o perímetro e o nível da casa, por isso alinhamento e ancoragem dessa guia são conferidos antes da montagem." },
+      { "question": "Onde compro os perfis e ancoragens do steel frame em Curitiba?", "answer": "Na KY Drywall & Steel Frame, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie o projeto pelo WhatsApp ou ligue (41) 3528-4232 para cotar guias, perfis, chumbadores e conectores." }
+    ]
+  },
   "b33": {
     "highlights": [
       "Cozinha e área de serviço pedem chapa resistente à umidade (RU) nas áreas molhadas e chapa standard nas demais paredes.",
