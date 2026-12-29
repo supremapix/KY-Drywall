@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b37": {
+    "highlights": [
+      "Forro mineral modular trabalha com placas removíveis sobre perfis T: manutenção de instalações sem quebrar o forro.",
+      "Placa, perfil, tirante e cantoneira formam um kit só — a lista nasce da modulação do ambiente.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "O que é o forro mineral modular", "content": "O forro mineral modular é o teto de placas removíveis apoiadas sobre uma grelha de perfis T aparentes, muito usado em escritórios, lojas, clínicas, escolas e áreas administrativas em Curitiba. As placas, em geral nas modulações usuais de mercado, podem ser retiradas uma a uma para acessar tubulações, dutos e cabeamentos que passam acima do forro — e recolocadas sem obra." },
+      { "title": "Placas minerais: absorção de som e acabamento", "content": "As placas de fibra mineral têm superfície perfurada ou texturizada que ajuda na absorção do som do ambiente, reduzindo o eco de salas de reunião, consultórios e salas de aula. A escolha do modelo acompanha o projeto: ambientes com mais umidade pedem placas adequadas ao uso, e áreas de circulação intensa pedem placas mais resistentes ao manuseio nas manutenções." },
+      { "title": "Perfis T, tirantes e cantoneiras: a grelha do forro", "content": "A estrutura do forro modular é a grelha de perfis T principais e secundários, suspensa por tirantes reguláveis fixados na laje ou na estrutura do telhado, com cantoneira de acabamento em todo o perímetro. É o nivelamento dessa grelha que garante placas alinhadas e teto sem degraus — por isso tirantes, buchas e reguladores entram na mesma lista das placas." },
+      { "title": "Manutenção e troca de placas sem parar o ambiente", "content": "A grande vantagem do sistema é a manutenção: uma placa manchada por vazamento antigo ou quebrada na mudança de uma luminária é trocada em minutos, sem desmontar o forro inteiro. Lojas e escritórios de Curitiba costumam manter algumas placas de reserva do mesmo lote para essas trocas, preservando a uniformidade da cor do teto." },
+      { "title": "Lista de materiais do forro modular e cotação na KY", "content": "A lista reúne placas minerais na modulação do projeto, perfis T principais e secundários, cantoneiras de perímetro, tirantes com reguladores e os fixadores da suspensão. Envie as medidas do ambiente e o uso do espaço pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba." }
+    ],
+    "faq": [
+      { "question": "Qual a diferença entre forro mineral modular e forro de drywall?", "answer": "O modular usa placas removíveis sobre perfis T aparentes, permitindo acessar as instalações acima do teto sem quebrar nada. O forro de drywall é uma superfície contínua de chapas, com acabamento liso e pintura, indicado quando se busca teto monolítico e sancas." },
+      { "question": "Forro mineral ajuda no barulho do escritório?", "answer": "Ajuda na absorção do som dentro do ambiente, reduzindo eco e reverberação de salas de reunião, consultórios e salas de aula. O modelo da placa influencia o resultado, e a KY indica as opções conforme o uso do espaço." },
+      { "question": "Onde compro placas e perfis de forro modular em Curitiba?", "answer": "Na KY Drywall, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie as medidas do ambiente pelo WhatsApp ou ligue (41) 3528-4232 para conferir placas, perfis T, tirantes e cantoneiras." }
+    ]
+  },
+  "b38": {
+    "highlights": [
+      "A chapa RF é a chapa rosa de drywall com núcleo reforçado para resistência ao fogo, usada onde o projeto exige compartimentação.",
+      "Rotas de fuga, shafts e paredes entre unidades são os usos mais comuns da chapa RF.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "O que é a chapa RF, a chapa rosa do drywall", "content": "A chapa RF é a chapa de gesso acartonado resistente ao fogo, reconhecida pela cor rosa do cartão. O núcleo dela recebe reforços que melhoram o comportamento da parede em situação de incêndio, segurando a integridade do fechamento por mais tempo. Ela tem as mesmas medidas e forma de instalação das demais chapas de drywall, mudando a função: proteger rotas e separar ambientes com exigência de fogo." },
+      { "title": "Onde a chapa RF é usada: compartimentação e rotas de fuga", "content": "Os usos mais comuns são paredes de rotas de fuga e escadas enclausuradas, shafts de instalações, paredes entre unidades autônomas — como apartamentos vizinhos e salas comerciais — e fechamentos de áreas técnicas. Em Curitiba, galpões, clínicas, escolas e prédios comerciais são os que mais pedem a chapa rosa nas reformas e construções novas." },
+      { "title": "Quem define a exigência: projeto e norma do ambiente", "content": "Quem determina onde vai chapa RF, em quantas camadas e com qual desempenho é o projeto aprovado do empreendimento, seguindo as normas de segurança contra incêndio aplicáveis ao uso do prédio. Por isso a compra começa pela leitura do projeto: trocar a chapa standard pela RF — ou o contrário — sem essa conferência muda o desempenho previsto para a parede." },
+      { "title": "Chapa RF combina com lã e chapa dupla", "content": "Nas paredes com exigência de fogo, a chapa RF costuma trabalhar em sistema: uma ou duas chapas por face, lã mineral no vão interno e vedação correta dos encontros e passagens de instalações. É o conjunto — chapa, perfil, lã e tratamento das juntas — que entrega o desempenho do projeto, e não a chapa isolada." },
+      { "title": "Lista de materiais com chapa RF e cotação na KY", "content": "A lista reúne chapas RF na quantidade de camadas do projeto, guias e montantes, lã mineral quando prevista, parafusos, fita e massa de junta e os itens de vedação dos encontros. Envie o projeto ou as medidas da parede pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba." }
+    ],
+    "faq": [
+      { "question": "A chapa rosa de drywall é à prova de fogo?", "answer": "Ela é resistente ao fogo: o núcleo reforçado retarda a perda de integridade da parede em incêndio, dentro do desempenho previsto para o sistema no projeto. O resultado depende do conjunto — camadas de chapa, lã no vão e vedação dos encontros." },
+      { "question": "Onde a chapa RF é obrigatória?", "answer": "Onde o projeto de segurança contra incêndio exige compartimentação: rotas de fuga, escadas enclausuradas, shafts e paredes entre unidades autônomas são os casos mais comuns. A definição é sempre do projeto aprovado do prédio." },
+      { "question": "Onde compro chapa RF rosa em Curitiba?", "answer": "Na KY Drywall, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie o projeto ou as medidas pelo WhatsApp ou ligue (41) 3528-4232 para conferir chapas RF, perfis, lãs e acessórios." }
+    ]
+  },
   "b35": {
     "highlights": [
       "O isolamento acústico da parede de drywall nasce da combinação: lã no vão, chapa nas duas faces e vedação dos encontros.",
