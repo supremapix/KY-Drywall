@@ -42,6 +42,44 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b39": {
+    "highlights": [
+      "A placa OSB contraventa o painel de steel frame e serve de base para o fechamento externo e interno.",
+      "A membrana hidrófuga (barreira de vapor e água) vai entre o OSB e o revestimento externo, deixando a parede respirar sem deixar a água entrar.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "O papel da placa OSB no painel de steel frame", "content": "No steel frame, os painéis de perfis galvanizados ganham rigidez com a placa OSB parafusada nas duas faces ou na face definida pelo projeto. Além de travar a estrutura contra o vento, o OSB cria a superfície contínua que recebe a membrana e o revestimento externo de um lado, e a chapa de drywall ou cimentícia do outro. Espessura e sentido de instalação seguem o projeto estrutural da obra." },
+      { "title": "Membrana hidrófuga: a vedação que deixa a parede respirar", "content": "Sobre o OSB externo entra a membrana hidrófuga, também chamada de barreira de água e vento: ela impede a passagem da água da chuva e do vento, mas permite a saída do vapor interno da parede. As faixas são aplicadas com sobreposição indicada pelo fabricante e fita própria nas emendas, cantos e passagens de tubulações — é esse cuidado que evita umidade presa dentro do fechamento." },
+      { "title": "A ordem certa das camadas do fechamento", "content": "De fora para dentro, o fechamento típico combina revestimento externo (como placa cimentícia, siding ou sistema EIFS, conforme o projeto), membrana, OSB, estrutura de perfis com o isolamento no vão e, por dentro, a chapa de drywall do acabamento. Trocar a ordem ou pular a membrana muda o comportamento da parede com a umidade de Curitiba, por isso a lista de materiais nasce da leitura do projeto." },
+      { "title": "Fixação: parafusos, espaçamento e juntas do OSB", "content": "O OSB é fixado com parafusos próprios para a estrutura metálica, nos espaçamentos do projeto, e as placas guardam a junta de dilatação indicada entre si e nos encontros com aberturas. Porta e janela recebem reforços e a vedação das esquadrias conversa com a membrana, para a água que entra pelo contorno não alcançar a estrutura nem o isolamento." },
+      { "title": "Lista de materiais do fechamento e cotação na KY", "content": "A lista reúne placas OSB na espessura do projeto, rolos de membrana hidrófuga e fitas de emenda, parafusos de fixação, perfis dos painéis e o revestimento externo escolhido. Envie o projeto pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba." }
+    ],
+    "faq": [
+      { "question": "Placa OSB pode ficar exposta à chuva no steel frame?", "answer": "Não é o acabamento final: o OSB é camada estrutural e de base, protegido pela membrana hidrófuga e pelo revestimento externo. Deixar o OSB exposto ao tempo reduz a vida útil do fechamento." },
+      { "question": "A membrana substitui a placa cimentícia?", "answer": "Não. A membrana é a barreira contra água e vento aplicada sobre o OSB; o revestimento externo — cimentícia, siding ou outro sistema do projeto — é quem dá o acabamento e a proteção mecânica da fachada." },
+      { "question": "Onde compro OSB e membrana para steel frame em Curitiba?", "answer": "Na KY Drywall & Steel Frame, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie o projeto pelo WhatsApp ou ligue (41) 3528-4232 para conferir placas OSB, membranas, fitas e perfis." }
+    ]
+  },
+  "b40": {
+    "highlights": [
+      "Consultório pede privacidade: parede com lã no vão, chapa dupla e vedação dos encontros segura a conversa entre salas.",
+      "Superfícies lisas e laváveis do drywall facilitam a rotina de higiene de clínicas e consultórios.",
+      "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+    ],
+    "sections": [
+      { "title": "Por que clínica e consultório usam tanto drywall", "content": "Clínicas, consultórios médicos e odontológicos e salas de atendimento em Curitiba mudam de layout com frequência: uma sala vira duas, a recepção cresce, entra um novo equipamento. O drywall permite criar e remover divisórias com obra limpa e rápida, sem o entulho da alvenaria, e com as instalações de elétrica, rede e gases passando pelo vão interno da parede." },
+      { "title": "Acústica: a privacidade entre uma sala e outra", "content": "A conversa do consultório não pode vazar para a sala de espera. A parede acústica combina lã de vidro ou de rocha no vão, chapa dupla nas faces de maior exigência, banda acústica nos perfis e vedação dos encontros e das caixas de elétrica desencontradas. É o mesmo sistema das paredes residenciais reforçadas, dimensionado para o sigilo que o atendimento de saúde exige." },
+      { "title": "Higiene: superfícies lisas, cantos e áreas molhadas", "content": "O acabamento liso e pintado do drywall facilita a limpeza diária das salas, e os trechos de pia, expurgo e banheiro pedem chapa resistente à umidade (RU) sob o revestimento, sem dispensar a impermeabilização onde ela é exigida. Rodapés e encontros bem vedados evitam acúmulo de sujeira nos cantos — detalhe que a vigilância sanitária observa na vistoria do espaço." },
+      { "title": "Instalações e reforços previstos antes do fechamento", "content": "Macas, armários, suportes de monitor, quadros e equipamentos de parede precisam de reforço posicionado na estrutura antes do fechamento das chapas. Pontos de água, esgoto, elétrica e rede também são definidos nessa fase, com as passagens vedadas para não comprometer a acústica. Listar tudo o que cada sala recebe é o que faz a lista de materiais sair certa da loja." },
+      { "title": "Lista de materiais da clínica e cotação na KY", "content": "A lista reúne guias e montantes, chapas standard e RU por ambiente, lã e banda acústica das salas de atendimento, parafusos, fita e massa de junta e os reforços dos equipamentos. Envie a planta ou as medidas pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba." }
+    ],
+    "faq": [
+      { "question": "Parede de drywall de consultório isola a conversa?", "answer": "Com o sistema certo, sim: lã no vão interno, chapa dupla, banda acústica nos perfis e vedação dos encontros formam a parede pensada para a privacidade entre consultório e sala de espera." },
+      { "question": "Drywall pode ser usado em área molhada de clínica?", "answer": "Pode, com a chapa resistente à umidade (RU) nos trechos de pia e banheiro e a impermeabilização onde ela é exigida. A definição acompanha o projeto e o uso de cada sala." },
+      { "question": "Onde compro materiais para montar clínica em drywall em Curitiba?", "answer": "Na KY Drywall, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie a planta ou as medidas pelo WhatsApp ou ligue (41) 3528-4232 para conferir chapas, perfis, lãs e reforços." }
+    ]
+  },
   "b37": {
     "highlights": [
       "Forro mineral modular trabalha com placas removíveis sobre perfis T: manutenção de instalações sem quebrar o forro.",
