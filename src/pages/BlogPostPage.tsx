@@ -42,6 +42,92 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b41": {
+      "highlights": [
+          "A trinca de junta quase nunca é defeito da chapa: é fita errada, massa aplicada de uma vez ou lixamento que comeu o papel da chapa.",
+          "Fita de papel microperfurada é o padrão das juntas retas; a fita telada (autoadesiva) agiliza reparos e encontros, mas pede massa adequada.",
+          "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+      ],
+      "sections": [
+          {
+              "title": "Por que a junta do drywall trinca",
+              "content": "A junta é o encontro de duas chapas sobre o mesmo montante. Se esse encontro é só preenchido com massa, sem fita, o movimento natural da estrutura — vibração, dilatação e assentamento da obra — abre a fissura exatamente na linha da emenda. O tratamento correto transforma as duas chapas em uma superfície contínua: fita embutida na primeira camada de massa, cobertura nas demãos seguintes e lixamento fino antes da pintura."
+          },
+          {
+              "title": "Fita de papel, fita telada e cantoneira: onde vai cada uma",
+              "content": "A fita de papel microperfurada é a indicada para juntas retas e cantos internos, porque acompanha a massa e resiste à tração do encontro. A fita telada autoadesiva é prática em reparos e em trechos curtos, desde que coberta com massa de junta compatível. Nos cantos externos, quem protege é a cantoneira — de PVC, metálica ou com fita — porque canto vivo de drywall sem reforço quebra no primeiro impacto de móvel ou carrinho."
+          },
+          {
+              "title": "Massa de junta: camadas, tempos e o erro de encher de uma vez",
+              "content": "O tratamento é feito em camadas: a primeira demão embute a fita e preenche o chanfro da chapa; a segunda alarga e nivela; a terceira, mais fina, faz o acabamento. Encher a junta de uma vez só faz a massa retrair ao secar e marcar a emenda sob a pintura. Respeitar a secagem entre demãos, indicada pelo fabricante da massa, é o que separa o acabamento invisível da junta fantasma que aparece contra a luz."
+          },
+          {
+              "title": "Lixamento e preparação para a pintura",
+              "content": "Com a massa seca, o lixamento usa lixa fina e movimentos longos, sem forçar sobre a fita nem sobre o papel da chapa — papel lixado levanta fibra e marca na pintura. Depois vem a limpeza do pó e o fundo preparador ou selador indicado para gesso acartonado, que uniformiza a absorção entre chapa e junta. É essa etapa que faz parede de drywall receber tinta como parede de alvenaria bem emassada."
+          },
+          {
+              "title": "Lista de materiais do tratamento de juntas e cotação na KY",
+              "content": "A lista reúne fita de papel microperfurada e/ou telada, cantoneiras dos cantos externos, massa de junta em quantidade compatível com os metros de emenda, lixas e desempenadeiras. Envie as medidas das paredes e forros pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba."
+          }
+      ],
+      "faq": [
+          {
+              "question": "Posso tratar a junta só com massa, sem fita?",
+              "answer": "Não é o recomendado: sem a fita embutida, a massa sozinha não resiste ao movimento do encontro das chapas e a trinca aparece na linha da junta. A fita é o reforço que faz as duas chapas trabalharem como uma superfície só."
+          },
+          {
+              "question": "Fita telada substitui a fita de papel em tudo?",
+              "answer": "Ela agiliza reparos e trechos curtos, mas a fita de papel microperfurada segue como padrão das juntas retas e cantos internos pelo desempenho no sistema. A escolha acompanha o tipo de junta e a massa que será usada na cobertura."
+          },
+          {
+              "question": "Onde compro fita, massa e cantoneira para drywall em Curitiba?",
+              "answer": "Na KY Drywall, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie as medidas das paredes pelo WhatsApp ou ligue (41) 3528-4232 para conferir fitas, massas, cantoneiras e lixas."
+          }
+      ]
+  },
+  "b42": {
+      "highlights": [
+          "No sobrado de steel frame, a laje seca entre pavimentos é o item que mais muda a lista: painéis, placa cimentícia ou OSB estrutural e o contrapiso do projeto.",
+          "A escada metálica nasce junto da estrutura, não depois: vão, reforços e fixações entram no projeto dos painéis do térreo.",
+          "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+      ],
+      "sections": [
+          {
+              "title": "O sobrado em steel frame: estrutura dos dois pavimentos",
+              "content": "O sobrado em steel frame empilha painéis de perfis galvanizados: os painéis do térreo recebem as cargas do pavimento superior e da cobertura, por isso montantes, vergas e contraventamentos seguem o projeto estrutural de cada nível. Em Curitiba, o sistema é escolhido para construir rápido e com obra limpa em lotes urbanos, mas a lista de materiais só sai certa quando separada por pavimento e por função — estrutura, laje, fechamento e cobertura."
+          },
+          {
+              "title": "Laje seca: o coração do sobrado",
+              "content": "Entre um pavimento e outro entra a laje seca: vigas de perfis ou treliças do projeto, fechadas por placa cimentícia, OSB estrutural ou painel definido pelo engenheiro, com o contrapiso e o revestimento do piso superior. É a laje que define conforto ao pisar e parte do isolamento de som entre os andares, com lã no vão quando o projeto pede. Subestimar a laje é o erro clássico de quem orça o sobrado como se fossem duas casas térreas empilhadas."
+          },
+          {
+              "title": "Escada metálica e aberturas entre pavimentos",
+              "content": "A escada do sobrado em steel frame costuma ser metálica, fixada na estrutura durante a montagem dos painéis, e o vão dela interrompe a laje — o que pede reforços e vergas previstos no projeto. Guarda-corpos, patamares e o encontro da escada com o piso superior também entram na lista desde o início, porque adaptar depois significa abrir fechamento já pronto."
+          },
+          {
+              "title": "Fechamentos por pavimento e ordem de compra",
+              "content": "Térreo e pavimento superior podem ter fechamentos diferentes: áreas molhadas do térreo pedem chapa RU e cimentícia nos trechos certos, enquanto os quartos do andar de cima trabalham com chapa standard e lã para acústica entre dormitórios. Comprar por etapas — estrutura e laje primeiro, fechamentos e acabamentos depois — mantém o canteiro organizado e evita chapa estocada sob o clima úmido de Curitiba."
+          },
+          {
+              "title": "Lista de materiais do sobrado e cotação na KY",
+              "content": "A lista reúne perfis estruturais dos dois pavimentos, componentes da laje seca do projeto, perfis e estrutura da escada, chapas por ambiente, lãs, parafusos e fixações de cada fase. Envie o projeto pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba."
+          }
+      ],
+      "faq": [
+          {
+              "question": "Sobrado em steel frame precisa de laje de concreto?",
+              "answer": "Não necessariamente: a laje seca, com vigas metálicas e fechamento em placa cimentícia, OSB estrutural ou painel do projeto, é a solução típica do sistema. Quem define a composição é o projeto estrutural, conforme vãos e cargas do sobrado."
+          },
+          {
+              "question": "A escada entra na lista de materiais do steel frame?",
+              "answer": "Entra desde o projeto: a escada metálica se fixa na estrutura, o vão dela interrompe a laje e pede reforços previstos. Deixar a escada para depois obriga a abrir fechamentos prontos e refazer encontros."
+          },
+          {
+              "question": "Onde compro materiais para sobrado em steel frame em Curitiba?",
+              "answer": "Na KY Drywall & Steel Frame, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie o projeto pelo WhatsApp ou ligue (41) 3528-4232 para conferir perfis, laje seca, chapas e fixações."
+          }
+      ]
+  },
   "b39": {
     "highlights": [
       "A placa OSB contraventa o painel de steel frame e serve de base para o fechamento externo e interno.",
