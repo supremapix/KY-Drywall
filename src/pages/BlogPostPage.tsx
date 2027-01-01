@@ -42,6 +42,92 @@ interface BlogPostContent {
 }
 
 const BLOG_CONTENT: Record<string, BlogPostContent> = {
+  "b43": {
+      "highlights": [
+          "Chapa em perfil fino de drywall pede parafuso ponta agulha; perfil estrutural de steel frame pede ponta broca — trocar um pelo outro fura errado e perde a rosca.",
+          "Bucha para drywall tem limite de carga por ponto: quadro leve, TV e armário aéreo pedem buchas e reforços diferentes.",
+          "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+      ],
+      "sections": [
+          {
+              "title": "Por que a fixação decide o acabamento do drywall",
+              "content": "No drywall e no steel frame, quem segura tudo é o parafuso: é ele que prende a chapa ao perfil, o painel à fundação e o fechamento à estrutura. Parafuso curto demais não alcança a rosca, parafuso longo demais fura a chapa além do papel, e parafuso de ponta errada não perfura o perfil estrutural. Em Curitiba, montar a lista de fixações junto das chapas e perfis evita a obra parada por causa de uma caixa de parafuso."
+          },
+          {
+              "title": "Ponta agulha, ponta broca e lentilha: onde vai cada parafuso",
+              "content": "O parafuso ponta agulha (TA) é o das chapas nos perfis leves de drywall, de parede e forro. O ponta broca (TB) perfura os perfis mais espessos do steel frame estrutural e das placas cimentícias e OSB. O parafuso lentilha, de cabeça larga e baixa, une perfil com perfil sem marcar a chapa que vem por cima. Já os parafusos de cobertura e de telha têm arruela de vedação própria, porque trabalham expostos à chuva."
+          },
+          {
+              "title": "Buchas para drywall: o que pode pendurar e onde reforçar",
+              "content": "Pendurar na chapa pede bucha própria para drywall — basculante, de expansão ou metálica, conforme o peso — e a carga se distribui por ponto, nunca concentrada em um parafuso só na chapa. TV grande, armário aéreo de cozinha e bancada suspensa pedem reforço dentro da parede, com travessa de madeira ou perfil previsto na montagem. Quem planeja o reforço antes de fechar a parede não precisa abrir o drywall depois."
+          },
+          {
+              "title": "Ancoragem do steel frame e parafusos da estrutura",
+              "content": "Na base do steel frame, os painéis se fixam ao radier ou à viga com chumbadores e parafusos de ancoragem definidos no projeto estrutural. Nas ligações entre painéis, vigas de laje seca e tesouras de cobertura entram os parafusos estruturais ponta broca nos espaçamentos do projeto. É a etapa em que quantidade e tipo não se estimam de cabeça: a lista nasce da leitura dos painéis e das ligações do projeto."
+          },
+          {
+              "title": "Lista de fixações e cotação na KY",
+              "content": "A lista reúne parafusos de chapa, de estrutura e de cobertura, buchas por tipo de carga, chumbadores da base e fitas e acessórios que acompanham a fixação. Envie as medidas da obra ou o projeto pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba."
+          }
+      ],
+      "faq": [
+          {
+              "question": "Posso usar o mesmo parafuso no drywall e no steel frame?",
+              "answer": "Não é o ideal: o drywall em perfil leve usa parafuso ponta agulha, enquanto o perfil estrutural do steel frame pede ponta broca, que perfura o aço mais espesso. Usar ponta agulha no estrutural não fura o perfil, e o ponta broca no perfil fino pode espanar a rosca."
+          },
+          {
+              "question": "Que bucha aguenta TV e armário na parede de drywall?",
+              "answer": "Depende do peso e do número de pontos: buchas basculantes e metálicas próprias para drywall atendem cargas maiores, distribuídas em vários pontos. Para TV grande e armário aéreo, o recomendado é o reforço interno previsto na montagem da parede, com travessa ou perfil no ponto da fixação."
+          },
+          {
+              "question": "Onde compro parafusos e fixações para drywall em Curitiba?",
+              "answer": "Na KY Drywall & Steel Frame, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie as medidas da obra pelo WhatsApp ou ligue (41) 3528-4232 para conferir parafusos, buchas, chumbadores e acessórios."
+          }
+      ]
+  },
+  "b44": {
+      "highlights": [
+          "A garagem em steel frame apoia a cobertura em estrutura leve própria, sem sobrecarregar a parede da casa existente.",
+          "O fechamento lateral pode repetir o padrão da casa — cimentícia, siding ou drywall externo do projeto — com a mesma lista lógica do steel frame.",
+          "Disponibilidade, preços, frete e prazo são confirmados no atendimento."
+      ],
+      "sections": [
+          {
+              "title": "Por que a garagem é a obra ideal para o steel frame",
+              "content": "Garagem, cobertura lateral e área de serviço coberta são obras de vão livre e pouca parede: exatamente onde o steel frame rende. Os painéis e pilares de perfis galvanizados pesam pouco, montam em dias e não exigem a fundação pesada de uma estrutura de concreto para um anexo desse porte. Em Curitiba, é a forma mais limpa de ganhar vaga coberta e área de apoio sem transformar o quintal em canteiro por meses."
+          },
+          {
+              "title": "Estrutura: pilares, vigas e o vão livre da cobertura",
+              "content": "A estrutura combina pilares e vigas de perfis estruturais dimensionados pelo projeto, com contraventamento para o vento e o vão livre que o carro pede, sem pilar no meio da vaga. Quando a cobertura encosta na casa, a ligação com a parede existente e o caimento para a água da chuva entram no desenho desde o início, com rufos e calhas previstos na lista de materiais."
+          },
+          {
+              "title": "Telhas e fechamento do telhado da garagem",
+              "content": "Sobre a estrutura vão as telhas definidas no projeto — metálicas, termoacústicas (sanduíche) ou shingle sobre base de OSB, conforme o padrão da casa e o nível de conforto térmico e de ruído de chuva desejado. A telha sanduíche é a escolha frequente em Curitiba para garagem colada nos quartos, porque reduz o barulho da chuva e o calor sob a cobertura."
+          },
+          {
+              "title": "Fechamentos laterais e portão: materiais de cada parte",
+              "content": "As laterais podem ficar abertas ou receber fechamento em placa cimentícia, siding ou painel do projeto, com a membrana e os acabamentos do steel frame. O portão — basculante, deslizante ou de enrolar — pede vergas e reforços próprios na estrutura, por isso entra na lista junto dos perfis, e não como compra separada no fim da obra."
+          },
+          {
+              "title": "Lista de materiais da garagem e cotação na KY",
+              "content": "A lista reúne perfis estruturais de pilares, vigas e cobertura, telhas e fixações, placas e membranas dos fechamentos, rufos, calhas e os parafusos de cada ligação. Envie as medidas da garagem pelo WhatsApp ou ligue (41) 3528-4232 para a KY conferir a lista completa na Rod. BR-277, 3641, no Cajuru, em Curitiba."
+          }
+      ],
+      "faq": [
+          {
+              "question": "Garagem em steel frame precisa de fundação de concreto?",
+              "answer": "Precisa de base — radier ou sapatas definidas pelo projeto, conforme o solo e o porte da cobertura — mas bem mais leve que a de uma garagem de alvenaria e concreto armado, porque a estrutura de perfis galvanizados pesa pouco. Quem dimensiona é o projeto estrutural."
+          },
+          {
+              "question": "Dá para fechar as laterais da garagem depois?",
+              "answer": "Dá, desde que a estrutura já nasça prevendo o fechamento: os painéis laterais entram com perfis, membrana e placa do projeto. Se a previsão não existir, o fechamento posterior pede reforços — por isso vale decidir na lista inicial, mesmo executando em duas etapas."
+          },
+          {
+              "question": "Onde compro materiais para garagem em steel frame em Curitiba?",
+              "answer": "Na KY Drywall & Steel Frame, na Rod. BR-277, 3641, no Cajuru, em Curitiba. Envie as medidas pelo WhatsApp ou ligue (41) 3528-4232 para conferir perfis, telhas, placas e fixações."
+          }
+      ]
+  },
   "b41": {
       "highlights": [
           "A trinca de junta quase nunca é defeito da chapa: é fita errada, massa aplicada de uma vez ou lixamento que comeu o papel da chapa.",
